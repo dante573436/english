@@ -168,11 +168,12 @@ function stats() {
   show(page("", [nav("Статистика"), el("div", { cls: "stat" },
     el("div", { cls: "nums" }, num(n, daysWord(n)), num(les, plural(les, "урок", "уроки", "уроків")), num(min, plural(min, "хвилина", "хвилини", "хвилин")), num(sum("all") ? pct(sum("ok") / sum("all")) : "—", "правильно з першого разу"),
       num(words, plural(words, "слово засвоєно", "слова засвоєно", "слів засвоєно") + " із " + all), num(cards.filter(k => !EX[k].word && P.cards[k].box >= 1).length, "речень засвоєно")),
-    el("div", { cls: "cal" }, ["пн", "вт", "ср", "чт", "пт", "сб", "нд"].map(x => el("div", { cls: "wd" }, x)), cells)), window.Sync && el("div", { cls: "row" }, btn("link", Sync.conf ? "Спільний прогрес: " + (Sync.error || "увімкнено") : "Спільний прогрес з іншим пристроєм", devices)), phrases.length ? el("p", { cls: "dim", id: "kept" }, keptText()) : null]));
+    el("div", { cls: "cal" }, ["пн", "вт", "ср", "чт", "пт", "сб", "нд"].map(x => el("div", { cls: "wd" }, x)), cells)), window.Sync && el("div", { cls: "row" }, btn("link", Sync.conf ? "Спільний прогрес: " + (Sync.error || (Sync.last ? "оновлено о " + clock(Sync.last) : "ще не оновлювався")) : "Спільний прогрес з іншим пристроєм", devices)), phrases.length ? el("p", { cls: "dim", id: "kept" }, keptText()) : null]));
 }
+const clock = t => new Date(t).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" });
 function devices() {
   const c = Sync.conf || {}, field = (name, value, type) => { const i = el("input", { type, value: value || "", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": name, placeholder: name }); return i; };
-  const repo = field("ім'я/сховище", c.repo, "text"), key = field("Ключ", c.key, "password"), info = el("p", { cls: "dim" }, Sync.error ? "Не вийшло: " + Sync.error : Sync.last ? "Востаннє о " + new Date(Sync.last).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" }) : "Прогрес зіллється: нічого не затреться ні тут, ні там."), go = btn("main", "Підключити", async () => {
+  const repo = field("ім'я/сховище", c.repo, "text"), key = field("Ключ", c.key, "password"), info = el("p", { cls: "dim" }, Sync.error ? "Не вийшло: " + Sync.error : Sync.last ? "Востаннє о " + clock(Sync.last) : "Прогрес зіллється: нічого не затреться ні тут, ні там."), go = btn("main", Sync.conf ? "Оновити зараз" : "Підключити", async () => {
     if (!/^[\w.-]+\/[\w.-]+$/.test(repo.value.trim()) || !key.value.trim()) { info.textContent = "Впиши сховище й ключ."; return; }
     if (voiceId(repo.value.toLowerCase().split("/")[1].trim()) === "3b97a6131a71a47f") { info.textContent = "Це сховище не можна: ключ із телефона відкрив би все, що в ньому. Зроби окреме."; return; }
     go.disabled = true; info.textContent = "Зливаю…"; Sync.conf = { repo: repo.value.trim(), key: key.value.trim() }; await share(); if (info.isConnected) devices();
@@ -219,7 +220,7 @@ function askExit(strict) {
 // ---- одна вправа. done({ok, skip}) викликається після «Далі». exam: "test" — стартовий тест, "exam" — екзамен без підказок
 function task(step, pos, all, done, exam, free) {
   const strict = exam === "exam", ex = step.ex ? EX[step.ex] : step.item, t = TOPIC[step.topic], lead = el("section", { cls: "lead" }), low = el("div", { cls: "low" }), note = el("div", { cls: "note", "aria-live": "polite" });
-  show(page("task", [free ? el("div", { cls: "top tally" }, el("span", {}, "Зроблено ", el("b", {}, String(free.all))), el("span", {}, "Правильно ", el("b", {}, free.all ? pct(free.ok / free.all) : "—")), el("span", {}, "Поспіль ", el("b", {}, String(free.row)))) : el("div", { cls: "top" }, el("span", {}, (pos + 1) + " із " + all), prog(pos / all)), lead, low], [exit(exam ? () => askExit(strict) : home), note]));
+  show(page("task", [free ? el("div", { cls: "top tally" }, el("span", {}, "Зроблено ", el("b", {}, String(free.all))), el("span", {}, "Правильно ", el("b", {}, free.all ? pct(free.ok / free.all) : "—")), el("span", {}, "Поспіль ", el("b", {}, String(free.row)))) : el("div", { cls: "top" }, el("span", {}, (pos + 1) + " із " + all), prog(pos / all)), lead, low], [exit(exam ? () => askExit(strict) : () => { home(); share(); }), note]));
   const me = screenNo, answered = done; let finished = false, typed = "", spoil = () => {}, gone = false;
   done = r => { if (gone) return; gone = true; answered(r); };      // подвійний клік по «Далі» не має зарахувати урок двічі
   const auto = (text, ms) => setTimeout(() => me === screenNo && !finished && !listening && speak(text), ms);
