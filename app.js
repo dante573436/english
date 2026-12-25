@@ -28,11 +28,20 @@ function save(as_is) {      // записи йдуть по черзі, щоб �
 async function load() {
   let a = null, b = null;
   try { b = JSON.parse(localStorage.getItem("progress")); } catch (e) { /* нема або зіпсоване */ }
-  try { a = await api("progress"); server = true; mic = await api("mic"); } catch (e) { if (!server) mic = HearNow ? { on: true, web: true } : { on: false, why: "Цей браузер не вміє слухати. На айфоні відкрий у Safari." }; else mic = { on: false, why: "Мікрофон не відповідає. Перезапусти програму." }; }
-  if (!server) { try { const r = await fetch("voice/pack.json"); pack = r.ok; if (pack) phrases = (await r.json()).list || []; } catch (e) { /* озвучених файлів поруч нема */ } if (navigator.serviceWorker && isSecureContext) navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(keepVoice).catch(() => {}); }
+  if (!/^(127\.0\.0\.1|localhost)$/.test(location.hostname)) mic = HearNow ? { on: true, web: true } : { on: false, why: "Цей браузер не вміє слухати. На айфоні відкрий у Safari." };
+  else try { a = await api("progress"); server = true; mic = await api("mic"); } catch (e) { if (!server) mic = HearNow ? { on: true, web: true } : { on: false, why: "Цей браузер не вміє слухати. На айфоні відкрий у Safari." }; else mic = { on: false, why: "Мікрофон не відповідає. Перезапусти програму." }; }
+  if (!server) phone();
   P = [a, b].filter(x => x && x.v === 1).sort((x, y) => y.updated - x.updated)[0] || blank(); upgrade(P);
 }
 
+// телефон: сторінка живе в його пам'яті, нова версія тягнеться збоку й стає на місце, поки ти на головному
+async function phone() {
+  const sw = navigator.serviceWorker; if (!sw || !isSecureContext) { try { pack = (await fetch("voice/pack.json")).ok; } catch (e) { /* озвучених файлів поруч нема */ } return; }
+  let had = !!sw.controller; sw.addEventListener("controllerchange", () => { if (had && app.querySelector(".page.home")) location.reload(); had = true; });
+  try { await sw.register("sw.js"); await sw.ready; } catch (e) { /* без пам'яті, лише з мережею */ }
+  try { const r = await fetch("voice/pack.json"); pack = r.ok; if (pack) phrases = (await r.json()).list || []; } catch (e) { /* голосу поки нема */ }
+  keepVoice();
+}
 // телефон: голос усіх уроків викачується наперед, щоб звучав і без інтернету
 let phrases = [], kept = 0;
 async function keepVoice() {
