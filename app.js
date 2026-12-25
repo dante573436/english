@@ -136,7 +136,7 @@ function home() {
     lead = [el("p", { cls: "dim" }, today ? "На сьогодні все, день зараховано. Далі буде" : cur && cur.retake ? "Урок по помилках з екзамену" : "Сьогодні"), title(ts[0].name), ts[1] && el("p", { cls: "then" }, "А потім " + ts[1].name), e && el("p", { cls: "sample", lang: "en" }, q[0], over(e.wrong[0], e.gap), q[1])];
     start = el("div", {}, el("div", { cls: "row" }, btn("main", today ? "Ще один урок" : "Урок на сьогодні", () => run(steps, true)), btn("side", "Вільний режим", freeHome), btn("side", "Короткий урок", () => run(lesson(P, true), true)), cur && cur.ready && btn("side", "Екзамен", () => examIntro(cur.step.id))), plan(steps));
   }
-  show(page("home", [nav("Головна"), el("section", { cls: "lead" }, lead), failed && el("p", { cls: "err" }, "Поступ не зберігся у файл. Перезапусти програму."), start], [
+  show(page("home", [nav("Головна"), el("section", { cls: "lead" }, lead), failed && el("p", { cls: "err" }, "Прогрес не зберігся у файл. Перезапусти програму."), start], [
     el("div", { cls: "top" }, "Англійська"), run7(),
     P.test && el("section", { cls: "block" }, el("h2", {}, "Рівень за тестом"), el("div", { cls: "lvl" }, el("b", {}, P.test.level), btn("link", "Пройти ще раз", test))),
     el("section", { cls: "block weak" }, el("h2", {}, P.test ? w.length ? "Слабкі місця" : "Усі теми міцні" : "Теми"), el("ul", {}, list.map(weakRow)))]));
@@ -156,16 +156,16 @@ function stats() {
   show(page("", [nav("Статистика"), el("div", { cls: "stat" },
     el("div", { cls: "nums" }, num(n, daysWord(n)), num(les, plural(les, "урок", "уроки", "уроків")), num(min, plural(min, "хвилина", "хвилини", "хвилин")), num(sum("all") ? pct(sum("ok") / sum("all")) : "—", "правильно з першого разу"),
       num(words, plural(words, "слово засвоєно", "слова засвоєно", "слів засвоєно") + " із " + all), num(cards.filter(k => !EX[k].word && P.cards[k].box >= 1).length, "речень засвоєно")),
-    el("div", { cls: "cal" }, ["пн", "вт", "ср", "чт", "пт", "сб", "нд"].map(x => el("div", { cls: "wd" }, x)), cells)), window.Sync && el("div", { cls: "row" }, btn("link", Sync.conf ? "Спільний поступ: " + (Sync.error || "увімкнено") : "Спільний поступ з іншим пристроєм", devices)), phrases.length ? el("p", { cls: "dim", id: "kept" }, keptText()) : null]));
+    el("div", { cls: "cal" }, ["пн", "вт", "ср", "чт", "пт", "сб", "нд"].map(x => el("div", { cls: "wd" }, x)), cells)), window.Sync && el("div", { cls: "row" }, btn("link", Sync.conf ? "Спільний прогрес: " + (Sync.error || "увімкнено") : "Спільний прогрес з іншим пристроєм", devices)), phrases.length ? el("p", { cls: "dim", id: "kept" }, keptText()) : null]));
 }
 function devices() {
   const c = Sync.conf || {}, field = (name, value, type) => { const i = el("input", { type, value: value || "", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": name, placeholder: name }); return i; };
-  const repo = field("ім'я/сховище", c.repo, "text"), key = field("Ключ", c.key, "password"), info = el("p", { cls: "dim" }, Sync.error ? "Не вийшло: " + Sync.error : Sync.last ? "Востаннє о " + new Date(Sync.last).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" }) : "Поступ зіллється: нічого не затреться ні тут, ні там."), go = btn("main", "Підключити", async () => {
+  const repo = field("ім'я/сховище", c.repo, "text"), key = field("Ключ", c.key, "password"), info = el("p", { cls: "dim" }, Sync.error ? "Не вийшло: " + Sync.error : Sync.last ? "Востаннє о " + new Date(Sync.last).toLocaleTimeString("uk-UA", { hour: "2-digit", minute: "2-digit" }) : "Прогрес зіллється: нічого не затреться ні тут, ні там."), go = btn("main", "Підключити", async () => {
     if (!/^[\w.-]+\/[\w.-]+$/.test(repo.value.trim()) || !key.value.trim()) { info.textContent = "Впиши сховище й ключ."; return; }
     if (voiceId(repo.value.toLowerCase().split("/")[1].trim()) === "3b97a6131a71a47f") { info.textContent = "Це сховище не можна: ключ із телефона відкрив би все, що в ньому. Зроби окреме."; return; }
     go.disabled = true; info.textContent = "Зливаю…"; Sync.conf = { repo: repo.value.trim(), key: key.value.trim() }; await share(); if (info.isConnected) devices();
   });
-  show(page("", [nav("Статистика"), el("section", { cls: "lead" }, title("Спільний поступ"), el("p", { cls: "uk" }, "Займаєшся на одному пристрої, продовжуєш на іншому."), el("p", { cls: "dim", style: "margin-top:16px;max-width:34em" }, "Сховище має бути окреме, закрите й порожнє, а ключ — лише до нього і зі строком дії. Ключ лежить на цьому пристрої.")), el("div", { cls: "form" }, repo, key)], [el("div", { cls: "top" }, "Англійська"),
+  show(page("", [nav("Статистика"), el("section", { cls: "lead" }, title("Спільний прогрес"), el("p", { cls: "uk" }, "Займаєшся на одному пристрої, продовжуєш на іншому."), el("p", { cls: "dim", style: "margin-top:16px;max-width:34em" }, "Сховище має бути окреме, закрите й порожнє, а ключ — лише до нього і зі строком дії. Ключ лежить на цьому пристрої.")), el("div", { cls: "form" }, repo, key)], [el("div", { cls: "top" }, "Англійська"),
     el("div", { cls: "note" }, el("div", { cls: "mid" }, info), el("div", { cls: "foot" }, Sync.conf && btn("link", "Вимкнути тут", () => { Sync.conf = null; devices(); }), go))]));
 }
 
@@ -418,7 +418,7 @@ function run(steps, isLesson) {
     for (const s of steps) { const id = s.talk || s.story; if (id) (P.seen = P.seen || {})[id] = Date.now(); }
     if (isLesson) { d.done++; P.lessons = (P.lessons || 0) + 1; }                                  // день зараховує урок, окреме тренування лише додає хвилини
     d.ok += ok; d.all += all; d.min += min; await save(); share();
-    show(page("", [el("div", { cls: "top" }, isLesson ? "Урок" : "Тренування"), el("section", { cls: "lead" }, title(isLesson ? "Урок пройдено" : "Готово"), el("div", { cls: "nums", style: "margin-top:48px" }, num(all ? pct(ok / all) : "—", "правильно з першого разу"), num(min, plural(min, "хвилина", "хвилини", "хвилин")))), failed && el("p", { cls: "err" }, "Поступ не зберігся у файл. Перезапусти програму.")], [exit(home), run7(),
+    show(page("", [el("div", { cls: "top" }, isLesson ? "Урок" : "Тренування"), el("section", { cls: "lead" }, title(isLesson ? "Урок пройдено" : "Готово"), el("div", { cls: "nums", style: "margin-top:48px" }, num(all ? pct(ok / all) : "—", "правильно з першого разу"), num(min, plural(min, "хвилина", "хвилини", "хвилин")))), failed && el("p", { cls: "err" }, "Прогрес не зберігся у файл. Перезапусти програму.")], [exit(home), run7(),
       el("div", { cls: "note" }, el("div", { cls: "mid" }), el("div", { cls: "foot" }, btn("main", "На головну", home)))]));
   };
   go(0);
