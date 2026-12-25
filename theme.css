@@ -1,0 +1,14 @@
+/* Кольори, шрифт, розміри. Розкладка — base.css */
+@font-face { font-family: Literata; src: url(fonts/Literata.woff2); font-weight: 200 900; font-style: normal; font-display: swap; }
+@font-face { font-family: Literata; src: url(fonts/Literata-Italic.woff2); font-weight: 200 900; font-style: italic; font-display: swap; }
+:root {
+  --bg: #171716; --raised: #232321; --hover: #2c2c29; --text: #ebe7de; --text-2: #aca79d; --text-3: #8c877e; --hair: #34332f;
+  --accent: #9cc2a0; --accent-hover: #b0d1b3; --accent-ink: #132016;   /* зелений олівець: правильне, головна кнопка */
+  --pencil: #e58a6f;                                                 /* червоний олівець: помилка */
+  --font: Literata, Georgia, serif;
+  --fs-s: 15px; --fs: 17px; --fs-l: 21px; --fs-title: 68px; --q-l: 64px; --q-m: 46px; --q-s: 34px;
+  --page-x: 88px; --page-y: 32px; --margin-w: 352px; --margin-x: 40px;
+  --r: 4px; --ease: cubic-bezier(.22, 1, .36, 1);
+}
+@media (max-width: 1360px) { :root { --page-x: 56px; --margin-w: 336px; --margin-x: 32px; } }
+@media (max-width: 860px) { :root { --page-x: 20px; --page-y: 8px; --margin-x: 20px; --fs-title: 38px; --q-l: 38px; --q-m: 30px; --q-s: 25px; --fs-l: 19px; } }
