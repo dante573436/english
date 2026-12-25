@@ -258,16 +258,22 @@ function task(step, pos, all, done, exam, free) {
     return b;
   }
   // на телефоні слухає сам телефон: натиснув — говориш, замовк або натиснув ще раз — готово
-  const EAR = { "not-allowed": "Нема доступу до мікрофона. Дозволь його в налаштуваннях телефона", "service-not-allowed": "Увімкни диктування: Параметри → Загальні → Клавіатура → Диктування", "audio-capture": "Мікрофон зайнятий іншою програмою", network: "Для розпізнавання потрібен інтернет", "no-speech": "Нічого не почув. Скажи ще раз." };
+  const EAR = { "not-allowed": "Нема доступу до мікрофона. Дозволь його в налаштуваннях телефона", "service-not-allowed": "Увімкни диктування: Параметри → Загальні → Клавіатура → Диктування", "audio-capture": "Мікрофон зайнятий іншою програмою", network: "Для розпізнавання потрібен інтернет", "no-speech": "Нічого не почув. Скажи ще раз.", aborted: "Айфон обірвав запис. Спробуй ще раз або скажи через клавіатуру" };
+  function byKeys(onText) {      // запасний шлях: диктування клавіатури телефона
+    if (low.querySelector("input")) return;
+    const i = el("input", { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", lang: "en", "aria-label": "Скажи через клавіатуру", placeholder: "Мікрофон на клавіатурі" }), go = () => { const t = i.value.trim(); if (t && !finished) { i.value = ""; onText(t); if (!finished && !i.isConnected) byKeys(onText); } };
+    i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); go(); } };
+    low.append(el("div", { cls: "keys" }, el("p", { cls: "dim" }, "Торкнись рядка, перемкни клавіатуру на англійську, натисни на ній мікрофон і скажи."), i, btn("side", "Готово", go)));
+  }
   function webEar(b, info, off, onText) {
     if (listening) return b.stopEar();
-    stopVoice(); let text = "", fail = "", over = false, begun = false; const ear = new HearNow(); ear.lang = "en-US"; ear.continuous = true; ear.interimResults = true;
+    stopVoice(); let text = "", fail = "", over = false, begun = false; const ear = new HearNow(); ear.lang = "en-US"; ear.continuous = !/iP(hone|ad|od)/.test(navigator.userAgent); ear.interimResults = true;
     let quiet; const finish = () => {
       if (over) return; over = true; clearTimeout(quiet); clearTimeout(slow); if (me !== screenNo || finished) return;
-      off(); b.disabled = false; if (text.trim()) onText(text.trim()); else info.textContent = EAR[fail] || (fail ? "Мікрофон не спрацював: " + fail : EAR["no-speech"]);
+      off(); b.disabled = false; if (text.trim()) onText(text.trim()); else { info.textContent = EAR[fail] || (fail ? "Мікрофон не спрацював: " + fail : EAR["no-speech"]); if (fail && fail !== "no-speech") byKeys(onText); }
     };
     const stop = () => { b.disabled = true; try { ear.stop(); } catch (e) { /* уже зупинився */ } setTimeout(finish, 1500); };
-    const slow = setTimeout(() => { if (!begun) { fail = fail || "телефон не відповів, спробуй ще раз"; try { ear.abort(); } catch (e) { /* не почався */ } finish(); } }, 6000);
+    const slow = setTimeout(() => { if (!begun) { fail = fail || "телефон не відповів, спробуй ще раз"; try { ear.abort(); } catch (e) { /* не почався */ } finish(); } }, 30000);      // спершу людина читає вікно з дозволом, тож не поспішаємо
     ear.onstart = () => { begun = true; };
     ear.onresult = e => { begun = true; text = Array.from(e.results, x => x[0].transcript).join(" ").replace(/\s+/g, " "); clearTimeout(quiet); quiet = setTimeout(stop, 2500); };
     ear.onerror = e => { fail = e.error; }; ear.onend = finish;
