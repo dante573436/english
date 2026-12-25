@@ -7,7 +7,7 @@ function el(tag, props, ...kids) {
   for (const [k, v] of Object.entries(props || {})) { if (k.startsWith("on")) e[k] = v; else if (k === "cls") e.className = v; else if (typeof v === "boolean") e[k] = v; else e.setAttribute(k, v); }
   e.append(...kids.flat(Infinity).filter(k => k !== null && k !== undefined && k !== false)); return e;
 }
-function show(...kids) { screenNo++; keys = null; mute = null; stopVoice(); if (listening) { listening = false; api("listen/stop", {}).catch(() => {}); } app.replaceChildren(...kids.filter(Boolean)); scrollTo(0, 0); }
+function show(...kids) { screenNo++; keys = null; mute = null; stopVoice(); if (listening) { listening = false; hush(); } app.replaceChildren(...kids.filter(Boolean)); scrollTo(0, 0); }
 const pct = x => Math.round(x * 100) + "%";
 const plural = (n, a, b, c) => n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c;
 
@@ -16,16 +16,19 @@ async function api(path, body) {
   const r = await fetch("api/" + path, body === undefined ? { cache: "no-store" } : { method: "POST", body: JSON.stringify(body) });
   if (!r.ok) throw new Error(r.status); return r.json();
 }
+let HearNow = window.SpeechRecognition || window.webkitSpeechRecognition;      // розпізнавання самого телефона
+let hush = () => api("listen/stop", {}).catch(() => {});
 let failed = false, saving = null, dirty = false;
 function save(as_is) {      // записи йдуть по черзі, щоб старіший не ліг поверх новішого
   if (!as_is) P.updated = Date.now();
-  try { localStorage.setItem("progress", JSON.stringify(P)); } catch (e) { /* пам'ять браузера вимкнена */ }
+  let kept = true; try { localStorage.setItem("progress", JSON.stringify(P)); } catch (e) { kept = false; }
+  if (!server) { failed = !kept; return Promise.resolve(); }      // телефон: файла нема, прогрес живе в пам'яті браузера
   dirty = true; return saving = saving || (async () => { while (dirty) { dirty = false; try { await api("progress", P); failed = false; } catch (e) { failed = true; } } saving = null; })();
 }
 async function load() {
   let a = null, b = null;
   try { b = JSON.parse(localStorage.getItem("progress")); } catch (e) { /* нема або зіпсоване */ }
-  try { a = await api("progress"); server = true; mic = await api("mic"); } catch (e) { mic = { on: false, why: "Мікрофон працює лише в програмі на ноуті." }; }
+  try { a = await api("progress"); server = true; mic = await api("mic"); } catch (e) { if (!server) mic = HearNow ? { on: true, web: true } : { on: false, why: "Цей браузер не вміє слухати. На айфоні відкрий у Safari." }; else mic = { on: false, why: "Мікрофон не відповідає. Перезапусти програму." }; }
   if (!server) { try { const r = await fetch("voice/pack.json"); pack = r.ok; if (pack) phrases = (await r.json()).list || []; } catch (e) { /* озвучених файлів поруч нема */ } if (navigator.serviceWorker && isSecureContext) navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(keepVoice).catch(() => {}); }
   P = [a, b].filter(x => x && x.v === 1).sort((x, y) => y.updated - x.updated)[0] || blank(); upgrade(P);
 }
@@ -136,7 +139,7 @@ function home() {
     lead = [el("p", { cls: "dim" }, today ? "На сьогодні все, день зараховано. Далі буде" : cur && cur.retake ? "Урок по помилках з екзамену" : "Сьогодні"), title(ts[0].name), ts[1] && el("p", { cls: "then" }, "А потім " + ts[1].name), e && el("p", { cls: "sample", lang: "en" }, q[0], over(e.wrong[0], e.gap), q[1])];
     start = el("div", {}, el("div", { cls: "row" }, btn("main", today ? "Ще один урок" : "Урок на сьогодні", () => run(steps, true)), btn("side", "Вільний режим", freeHome), btn("side", "Короткий урок", () => run(lesson(P, true), true)), cur && cur.ready && btn("side", "Екзамен", () => examIntro(cur.step.id))), plan(steps));
   }
-  show(page("home", [nav("Головна"), el("section", { cls: "lead" }, lead), failed && el("p", { cls: "err" }, "Прогрес не зберігся у файл. Перезапусти програму."), start], [
+  show(page("home", [nav("Головна"), el("section", { cls: "lead" }, lead), failed && el("p", { cls: "err" }, server ? "Прогрес не зберігся у файл. Перезапусти програму." : "Прогрес не зберігся: у телефоні нема місця."), start], [
     el("div", { cls: "top" }, "Англійська"), run7(),
     P.test && el("section", { cls: "block" }, el("h2", {}, "Рівень за тестом"), el("div", { cls: "lvl" }, el("b", {}, P.test.level), btn("link", "Пройти ще раз", test))),
     el("section", { cls: "block weak" }, el("h2", {}, P.test ? w.length ? "Слабкі місця" : "Усі теми міцні" : "Теми"), el("ul", {}, list.map(weakRow)))]));
@@ -217,7 +220,7 @@ function task(step, pos, all, done, exam, free) {
   const side = (mid, ...foot) => note.replaceChildren(el("div", { cls: "mid" }, mid), el("div", { cls: "foot" }, foot));
   function end(ok, extra, skip) {
     if (finished) return; finished = true;
-    if (listening) { listening = false; api("listen/stop", {}).catch(() => {}); }
+    if (listening) { listening = false; hush(); }
     const right = ex.en || (ex.q && ex.q.includes("___") ? ex.q.split("___").length === 3 ? ex.ok.split(" … ").reduce((s, x) => s.replace("___", x), ex.q) : ex.q.replace("___", ex.ok) : ex.ok), r = { ok, skip };
     spoil(ok, right);
     const b = btn("main", "Далі", () => done(r)), whole = !skip && (!ok || step.kind !== "gap" && step.kind !== "ask");
@@ -231,6 +234,7 @@ function task(step, pos, all, done, exam, free) {
     const b = el("button", { cls: "mic", "aria-label": "Говорити" }, svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>', 36));
     const off = () => { listening = false; b.classList.remove("on"); b.setAttribute("aria-label", "Говорити"); };
     if (!mic.on) { info.textContent = mic.why; b.disabled = true; return b; }
+    if (mic.web) { b.onclick = () => webEar(b, info, off, onText); return b; }
     b.onclick = async () => {
       stopVoice(); b.disabled = true;
       try {
@@ -243,6 +247,24 @@ function task(step, pos, all, done, exam, free) {
       } catch (e) { off(); b.disabled = false; info.textContent = "Мікрофон не спрацював: " + e.message; }
     };
     return b;
+  }
+  // на телефоні слухає сам телефон: натиснув — говориш, замовк або натиснув ще раз — готово
+  const EAR = { "not-allowed": "Нема доступу до мікрофона. Дозволь його в налаштуваннях телефона", "service-not-allowed": "Увімкни диктування: Параметри → Загальні → Клавіатура → Диктування", "audio-capture": "Мікрофон зайнятий іншою програмою", network: "Для розпізнавання потрібен інтернет", "no-speech": "Нічого не почув. Скажи ще раз." };
+  function webEar(b, info, off, onText) {
+    if (listening) return b.stopEar();
+    stopVoice(); let text = "", fail = "", over = false, begun = false; const ear = new HearNow(); ear.lang = "en-US"; ear.continuous = true; ear.interimResults = true;
+    let quiet; const finish = () => {
+      if (over) return; over = true; clearTimeout(quiet); clearTimeout(slow); if (me !== screenNo || finished) return;
+      off(); b.disabled = false; if (text.trim()) onText(text.trim()); else info.textContent = EAR[fail] || (fail ? "Мікрофон не спрацював: " + fail : EAR["no-speech"]);
+    };
+    const stop = () => { b.disabled = true; try { ear.stop(); } catch (e) { /* уже зупинився */ } setTimeout(finish, 1500); };
+    const slow = setTimeout(() => { if (!begun) { fail = fail || "телефон не відповів, спробуй ще раз"; try { ear.abort(); } catch (e) { /* не почався */ } finish(); } }, 6000);
+    ear.onstart = () => { begun = true; };
+    ear.onresult = e => { begun = true; text = Array.from(e.results, x => x[0].transcript).join(" ").replace(/\s+/g, " "); clearTimeout(quiet); quiet = setTimeout(stop, 2500); };
+    ear.onerror = e => { fail = e.error; }; ear.onend = finish;
+    hush = () => { over = true; clearTimeout(quiet); clearTimeout(slow); try { ear.abort(); } catch (e) { /* уже зупинився */ } }; b.stopEar = stop;
+    listening = true; b.classList.add("on"); b.setAttribute("aria-label", "Готово"); info.textContent = "Слухаю. Договориш — натисни або просто замовкни";
+    try { ear.start(); } catch (e) { fail = e.message; finish(); }
   }
   const heardBox = (...kids) => low.replaceChildren(el("div", { cls: "answer", lang: "en" }, el("h2", { lang: "uk" }, "Почуто"), kids));
   const kind = {
@@ -418,7 +440,7 @@ function run(steps, isLesson) {
     for (const s of steps) { const id = s.talk || s.story; if (id) (P.seen = P.seen || {})[id] = Date.now(); }
     if (isLesson) { d.done++; P.lessons = (P.lessons || 0) + 1; }                                  // день зараховує урок, окреме тренування лише додає хвилини
     d.ok += ok; d.all += all; d.min += min; await save(); share();
-    show(page("", [el("div", { cls: "top" }, isLesson ? "Урок" : "Тренування"), el("section", { cls: "lead" }, title(isLesson ? "Урок пройдено" : "Готово"), el("div", { cls: "nums", style: "margin-top:48px" }, num(all ? pct(ok / all) : "—", "правильно з першого разу"), num(min, plural(min, "хвилина", "хвилини", "хвилин")))), failed && el("p", { cls: "err" }, "Прогрес не зберігся у файл. Перезапусти програму.")], [exit(home), run7(),
+    show(page("", [el("div", { cls: "top" }, isLesson ? "Урок" : "Тренування"), el("section", { cls: "lead" }, title(isLesson ? "Урок пройдено" : "Готово"), el("div", { cls: "nums", style: "margin-top:48px" }, num(all ? pct(ok / all) : "—", "правильно з першого разу"), num(min, plural(min, "хвилина", "хвилини", "хвилин")))), failed && el("p", { cls: "err" }, server ? "Прогрес не зберігся у файл. Перезапусти програму." : "Прогрес не зберігся: у телефоні нема місця.")], [exit(home), run7(),
       el("div", { cls: "note" }, el("div", { cls: "mid" }), el("div", { cls: "foot" }, btn("main", "На головну", home)))]));
   };
   go(0);
