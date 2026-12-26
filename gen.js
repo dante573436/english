@@ -60,12 +60,27 @@ const PATTERNS = {
 };
 const rnd = a => a[Math.random() * a.length | 0];
 const reI = s => s.replace(/\bi\b/g, "I").replace(/\benglish\b/g, "English");
+// чому саме так — для складених речень
+function genWhy(name, v, w, m) {
+  const [s, be] = w, one = w[2] === 2, who = `${s} — це ${w[9]}`, d = one ? "does" : "do", b = v.f[0], was = be === "are" ? "were" : "was";
+  if (name === "now") return `Відбувається просто зараз, тому дві частини: ${be} і дія з -ing. ${cap(who)}, тому саме ${be}. Разом: ${m === "?" ? be + " " + s : s + " " + be + (m === "-" ? " not" : "")} ${v.f[2]}.`;
+  if (name === "usual") return m === "+" ? one ? `Щодня — це звичка. ${cap(who)}, хтось один, тому до дії йде s: ${s} ${v.f[1]}.` : `Щодня — це звичка. ${cap(who)}, тому дія без s: ${s} ${b}. Буква s буває лише про він, вона.` : `${m === "?" ? "Питання про дію починає помічник" : "Щоб сказати «не» про дію, перед not потрібен помічник"}. ${cap(who)}, тому ${d}. Сама дія після нього проста, без s: ${b}.`;
+  if (name === "past") return m === "+" ? `Вчора — минуле, тому ${v.f[3]}, а не ${b}. Форма однакова для всіх: і я, і він.` : `Минуле вже сидить у did, тому дія лишається простою: ${b}, а не ${v.f[3] === b ? v.f[2] : v.f[3]}.`;
+  if (name === "will") return `Завтра — майбутнє, його показує will. Після will дія завжди проста: ${b}, без to, без s і без -ing.`;
+  if (name === "going") return `«${cap(w[7])}» — це ${be} going to і проста дія: ${b}. ${cap(who)}, тому ${be}.${m === "?" ? " У питанні воно стає на початок." : ""}`;
+  if (name === "ever") return `${m === "?" ? "«Чи колись» — ever" : "«Ніколи в житті» — never"}, а з ним ${one ? "has" : "have"} і особлива форма дії: ${v.f[4]}. ${cap(who)}, тому ${one ? "has" : "have"}.`;
+  if (name === "can") return `Can — «${w[6]}». Після нього дія завжди проста: ${b}, без to і без s, хто б це не робив.`;
+  if (name === "should") return `Should — «варто». Після нього дія завжди проста: ${b}, без to і без s.`;
+  if (name === "must") return `«${cap(w[8])}» — ${one && m === "+" ? "has" : "have"} to і проста дія: ${b}. ${m === "+" ? cap(who) + ", тому " + (one ? "has" : "have") + "." : cap(who) + ", тому помічник " + d + ", а після нього завжди have."}`;
+  if (name === "want") return `Want просить після себе to і просту дію: to ${b}. ${cap(who)}, тому ${m === "+" ? one ? "wants, з s" : "want, без s" : "помічник " + d + ", а після нього просто want"}.`;
+  return m === "?" ? `Минуле вже сидить у did, тому use to без d, а далі проста дія: ${b}.` : `«Раніше так було, тепер ні» — used to і проста дія: ${b}, без -ing.`;
+}
 function make(name, v, w, m) {
   const [topic, [en, uk, gap, own]] = PATTERNS[name](v, w, m), alt = [...new Set([...own, ...twins(v).flatMap(t => { const r = PATTERNS[name](t, w, m)[1]; return [r[0], ...r[3]]; })])].filter(x => x !== en), end = m === "?" ? "?" : ".", full = reI(cap(en)) + end, first = en.startsWith(gap + " "), g = first ? cap(gap) : gap;
   // хибні варіанти: інші форми того самого слова, що тут точно не підходять
   const pool = ["am", "is", "are"].includes(gap) ? ["am", "is", "are", "do", "does"] : ["do", "does"].includes(gap) ? ["do", "does", "is", "are"] : [...(name === "usual" ? v.f.filter(x => x !== v.f[3]) : v.f), "to " + v.f[0], (name === "usual" && w[2] === 2 ? "are " : "is ") + v.f[2]];
   const wrong = shuffle([...new Set(pool)].filter(x => x !== gap)).slice(0, 3).map(x => first ? cap(x) : x);
-  return { id: ["g", name, v.f[0], w[0], m].join(":"), en: full, uk: smooth(cap(uk)) + end, gap: g, wrong, alt: alt.map(x => reI(cap(x)) + end), topic, gen: true };
+  return { id: ["g", name, v.f[0], w[0], m].join(":"), en: full, uk: smooth(cap(uk)) + end, gap: g, wrong, alt: alt.map(x => reI(cap(x)) + end), topic, gen: true, why: genWhy(name, v, w, m) };
 }
 const genCount = () => VERBS.length * WHO.length * Object.keys(PATTERNS).reduce((n, k) => n + (k === "ever" || k === "used" ? 2 : 3), 0);
 const PT = Object.fromEntries(Object.keys(PATTERNS).map(n => [n, make(n, VERBS[0], WHO[0], "+").topic]));      // зразок → тема

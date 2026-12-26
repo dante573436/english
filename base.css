@@ -58,6 +58,10 @@ del { text-decoration: none; color: var(--text-3); background: linear-gradient(v
 .opts .dim { font-size: var(--fs-s); } .opts button:disabled { color: var(--text-3); }
 .opts.two, .opts.list { grid-template-columns: 1fr 1fr; justify-content: stretch; } .opts.two button { font-size: 22px; } .opts.one { grid-template-columns: 1fr; } .opts.one button { font-size: 24px; min-height: 56px; padding: 8px 0; }
 .opts.list { grid-template-columns: repeat(3, 1fr); } .opts.list button { font-size: 24px; flex-direction: column; gap: 0; } .opts.list .dim { font-size: var(--fs); }
+.why.own { color: var(--text); } .note details .why { margin-top: 12px; }
+.voiced { display: inline-flex; align-items: center; gap: 10px; } .voiced svg, .sound svg { flex: none; color: var(--accent); }
+.right.voiced { text-align: left; min-height: 44px; justify-self: start; }
+.hearable { display: flex; align-items: center; gap: 4px; min-width: 0; } .opts .sound { min-width: 44px; justify-content: center; align-items: center; padding: 0; }
 .opts .good { color: var(--accent) !important; } .opts .bad span + span { background: linear-gradient(var(--pencil), var(--pencil)) 0 58%/100% 2px no-repeat; }
 .words { display: flex; flex-wrap: wrap; gap: 10px; min-height: 56px; } .words button { padding: 8px 16px; min-height: 48px; font-size: 22px; border-radius: var(--r); background: var(--raised); } .words button:hover:not(:disabled) { background: var(--hover); }
 .words.line { min-height: 80px; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--hair); align-items: flex-end; } .words.line button { background: none; padding: 8px 6px; font-size: 32px; line-height: 1.2; }

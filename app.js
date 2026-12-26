@@ -184,6 +184,7 @@ function devices() {
 
 // ---- курс і екзамени
 const topicList = ids => el("ul", { cls: "marks" }, ids.map(id => el("li", {}, el("span", {}, TOPIC[id].name), el("span", {}, pct(strength(P, id))))));
+const sound = () => svg('<path d="M4 10v4h3.5L12 18V6L7.5 10zM15.5 9.5a3.5 3.5 0 0 1 0 5M18 7a7 7 0 0 1 0 10"/>', 24);
 const tick = () => svg('<path d="M5 13l4 5L20 6"/>', 20);
 const examName = s => s.kind === "level" ? s.name : "Екзамен: " + s.name;
 function course() {
@@ -228,15 +229,20 @@ function task(step, pos, all, done, exam, free) {
   const label = text => lead.append(el("p", { cls: "dim" }, (step.review ? "Повторення. " : "") + text));
   const big = (text, ...kids) => { const q = el("p", { cls: "q" + (text.length > 110 ? " s" : text.length > 42 ? " m" : "") }, ...(kids.length ? kids : [text])); lead.append(q); return q; };
   const side = (mid, ...foot) => note.replaceChildren(el("div", { cls: "mid" }, mid), el("div", { cls: "foot" }, foot));
+  // пояснення після кожної помилки, хоч десятої; у тесті — завжди. Вимова й слух — не про правило
+  function reason(ok, skip, right) {
+    if (skip) return []; const own = ex.topic && TOPIC[ex.topic], ear = ["say", "echo", "hear"].includes(step.kind); if (!ex.id || !own) return [ex.why && el("p", { cls: "why" }, ex.why)]; if (ok || ear) return [];
+    return [...(typed ? slips(typed, right, ex.gap) : []).map(x => el("p", { cls: "why own" }, x)), ex.why && el("p", { cls: "why" }, ex.why), !strict && el("details", {}, el("summary", { cls: "link" }, "Нагадати правило"), own.rule.map(x => el("p", { cls: "why" }, x)))];
+  }
   function end(ok, extra, skip) {
     if (finished) return; finished = true;
     if (listening) { listening = false; hush(); }
     const right = ex.en || (ex.q && ex.q.includes("___") ? ex.q.split("___").length === 3 ? ex.ok.split(" … ").reduce((s, x) => s.replace("___", x), ex.q) : ex.q.replace("___", ex.ok) : ex.ok), r = { ok, skip };
     spoil(ok, right);
     const b = btn("main", "Далі", () => done(r)), whole = !skip && (!ok || step.kind !== "gap" && step.kind !== "ask");
-    side([skip ? el("p", { cls: "dim" }, "Пропущено, на результат не впливає") : el("p", { cls: "verdict" + (ok ? "" : " no") }, ok ? "Правильно" : "Неправильно"), whole && el("p", { cls: "right" }, right), whole && (ex.word || step.kind === "hear" || step.kind === "echo") && ex.uk && el("p", { cls: "dim" }, ex.uk), extra, ex.why && el("p", { cls: "why" }, ex.why)],
-      !skip && btn("link", "Послухати", () => speak(right)), !ok && !skip && !strict && step.kind === "type" && btn("link", "Мій варіант теж правильний", () => { P.mine = [...(P.mine || []), { id: step.ex || ex.id, text: typed, at: Date.now() }].slice(-200); done({ ok: true }); }), b);
-    b.focus({ preventScroll: innerWidth > 860 }); keys = null;
+    side([skip ? el("p", { cls: "dim" }, "Пропущено, на результат не впливає") : el("p", { cls: "verdict" + (ok ? "" : " no") }, ok ? "Правильно" : "Неправильно"), whole && el("button", { cls: "right voiced", lang: "en", title: "Послухати", "aria-label": "Послухати: " + right, onclick: () => speak(right) }, el("span", {}, right), sound()), whole && (ex.word || step.kind === "hear" || step.kind === "echo") && ex.uk && el("p", { cls: "dim" }, ex.uk), extra, ...reason(ok, skip, right)],
+      !skip && !whole && btn("link", "Послухати", () => speak(right)), !ok && !skip && !strict && step.kind === "type" && btn("link", "Мій варіант теж правильний", () => { P.mine = [...(P.mine || []), { id: step.ex || ex.id, text: typed, at: Date.now() }].slice(-200); done({ ok: true }); }), b);
+    b.focus({ preventScroll: innerWidth > 860 }); keys = null; if (!ok && !skip && !strict && ex.word) speak(right);      // схибив на слові — одразу почуй, як воно звучить
   }
   const dunno = () => exam && btn("link", "Не знаю", () => { low.querySelectorAll("button,input").forEach(x => x.disabled = true); end(false); });
   // мікрофон: натиснув — говориш, натиснув ще раз — onText(почуте)
@@ -307,10 +313,10 @@ function task(step, pos, all, done, exam, free) {
     },
     words() {
       const b = btn("main", "Запам'ятав, далі", () => done(null));
-      lead.append(title("Нові слова", "small")); low.append(el("div", { cls: "opts list" }, step.ids.map(id => el("button", { onclick: () => speak(EX[id].en) }, el("span", {}, EX[id].en), el("span", { cls: "dim" }, EX[id].uk)))));
-      side(el("p", { cls: "dim" }, "Натисни на слово, щоб почути."), b); b.focus({ preventScroll: true });
+      lead.append(title("Нові слова", "small")); low.append(el("div", { cls: "opts list" }, step.ids.map(id => el("button", { title: "Послухати", onclick: () => speak(EX[id].en) }, el("span", { cls: "voiced", lang: "en" }, EX[id].en, sound()), el("span", { cls: "dim" }, EX[id].uk)))));
+      side(el("p", { cls: "dim" }, "Натисни на динамік або слово, щоб почути."), b); b.focus({ preventScroll: true });
     },
-    pick() { const set = CONTENT.words.find(w => w.id === ex.topic).ex; label("Як це буде англійською?"); big(ex.uk); side(null, dunno()); kind.choice([ex.en, ...shuffle(set.filter(e => e.id !== ex.id)).slice(0, 3).map(e => e.en)]); },
+    pick() { const set = CONTENT.words.find(w => w.id === ex.topic).ex; label("Як це буде англійською?"); big(ex.uk); side(null, dunno()); kind.choice([ex.en, ...shuffle(set.filter(e => e.id !== ex.id)).slice(0, 3).map(e => e.en)]); low.querySelectorAll(".opts > button").forEach(x => { const cell = el("div", { cls: "hearable" }); x.replaceWith(cell); cell.append(x, el("button", { cls: "sound", "aria-label": "Послухати " + x.val, title: "Послухати", onclick: () => speak(x.val) }, sound())); }); },
     ask() { label(STORY[step.story].name); big(ex.q); side(!strict && el("details", {}, el("summary", { cls: "link" }, "Показати текст"), el("p", { cls: "why" }, STORY[step.story].text)), btn("link", "Послухати ще раз", () => speak(STORY[step.story].text)), dunno()); kind.choice([ex.ok, ...ex.wrong]); },
     line() {
       const l = step.line, b = btn("main", "Відповісти", () => done(null)), uk = btn("link", "Показати переклад", () => uk.replaceWith(el("p", { cls: "uk" }, l.uk)));
@@ -370,7 +376,7 @@ function task(step, pos, all, done, exam, free) {
       mixed.forEach(w => { const x = el("button", { onclick: () => finished || move(x) }, w); pool.append(x); });
       const mine = () => [...line.children].map(x => x.textContent).join(" ");
       spoil = (ok, right) => { const m = mine(); if (ok) low.replaceChildren(el("p", { cls: "answer done-ok", lang: "en" }, right)); else if (m) low.replaceChildren(el("p", { cls: "answer", lang: "en" }, fixed(m, right))); };
-      b.onclick = () => { if (!finished) end(same(mine(), ex)); };
+      b.onclick = () => { if (!finished) { typed = mine(); end(same(typed, ex)); } };
       label("Склади речення"); big(ex.uk); low.append(line, pool); side(el("p", { cls: "dim" }, "Натискай слова по порядку. Натиснеш ще раз — вернеться."), dunno(), b);
     },
     echo() { kind.say(true); },

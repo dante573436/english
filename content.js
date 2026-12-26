@@ -122,7 +122,8 @@ const CONTENT = {
       "are",
       "be"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Українською «я втомлений», а англійською обов'язково «я є втомлений». Про себе це «є» завжди am: I am. Is і are до I не ставлять ніколи."
     },
     {
      "id": "be1",
@@ -136,7 +137,8 @@ const CONTENT = {
      ],
      "alt": [
       "She is home"
-     ]
+     ],
+     "why": "She — це вона, одна людина. Про когось одного «є» — це is: she is, he is. Are — коли їх кілька."
     },
     {
      "id": "be2",
@@ -148,7 +150,8 @@ const CONTENT = {
       "am",
       "be"
      ],
-     "alt": []
+     "alt": [],
+     "why": "We — це ми, нас кілька. Коли кілька, «є» — це are: we are. Is — лише про одного."
     },
     {
      "id": "be3",
@@ -160,7 +163,8 @@ const CONTENT = {
       "am",
       "has"
      ],
-     "alt": []
+     "alt": [],
+     "why": "He — це він, один. Про одного кажуть is: he is. Has — це «має», а він не «має брата», він сам і є брат."
     },
     {
      "id": "be4",
@@ -172,7 +176,8 @@ const CONTENT = {
       "Do",
       "Am"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питання: слово «є» стає на початок. You — це ти, а з you завжди are, навіть коли людина одна. Do сюди не можна: do питає про дію, а «голодний» — не дія."
     },
     {
      "id": "be5",
@@ -186,7 +191,8 @@ const CONTENT = {
      ],
      "alt": [
       "They do not come from Canada"
-     ]
+     ],
+     "why": "They — це вони, їх кілька, тому are. Українською «вони не з Канади», а англійською «вони є не з Канади»: без are речення нема. Not стає після are."
     },
     {
      "id": "be6",
@@ -200,7 +206,8 @@ const CONTENT = {
      ],
      "alt": [
       "Today it is cold"
-     ]
+     ],
+     "why": "«Сьогодні холодно» англійською — «воно є холодно»: it is cold. It — одне, тому is. Has — це «має», тут ніхто нічого не має."
     },
     {
      "id": "be7",
@@ -212,7 +219,8 @@ const CONTENT = {
       "is",
       "are"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Про себе «є» — завжди am. Щоб заперечити, постав not після нього: I am not. Do not кажуть лише з діями, а «готовий» — не дія."
     },
     {
      "id": "be8",
@@ -224,7 +232,8 @@ const CONTENT = {
       "Do",
       "Am"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питання: «є» на початок. You завжди з are — і «ти», і «ви». Do не годиться, бо «брати» — не дія."
     },
     {
      "id": "be9",
@@ -239,7 +248,8 @@ const CONTENT = {
      "alt": [
       "My mom is a teacher",
       "My mum is a teacher"
-     ]
+     ],
+     "why": "Моя мама — одна людина, її можна замінити на «вона». Вона — she is, тож і my mother is. Has — «має», а вона не має вчительку, вона нею є."
     },
     {
      "id": "be10",
@@ -253,7 +263,8 @@ const CONTENT = {
      ],
      "alt": [
       "These are not my keys"
-     ]
+     ],
+     "why": "Keys — це ключі, їх кілька: буква s на кінці це показує. These — «ці». Кілька — завжди are. Is було б про один ключ: this key is."
     },
     {
      "id": "be11",
@@ -269,7 +280,8 @@ const CONTENT = {
       "I am twenty-seven years old",
       "I am 27",
       "I am 27 years old"
-     ]
+     ],
+     "why": "Вік англійською не «мають», а ним «є»: дослівно «я є двадцять сім». Про себе — am. Have тут звучить як «я маю двадцять сім»."
     },
     {
      "id": "be12",
@@ -281,7 +293,8 @@ const CONTENT = {
       "does",
       "has"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Вона одна, тому is. У питанні «є» стає перед «вона»: why is she. Does не можна, бо «сумна» — не дія, а який хто є."
     },
     {
      "id": "be13",
@@ -295,7 +308,8 @@ const CONTENT = {
      ],
      "alt": [
       "We come from Ukraine"
-     ]
+     ],
+     "why": "«З» у значенні «звідки ти родом» — це from. Of — це «чий, чого», in — «в», out — «назовні». Ми — we, тому поряд are."
     }
    ]
   },
@@ -431,7 +445,8 @@ const CONTENT = {
       "I get up at five",
       "I wake up at five o'clock.",
       "I get up at five o'clock"
-     ]
+     ],
+     "why": "I — це я. Коли дію робиш ти сам, вона без жодних закінчень: I wake. Буква s (wakes) з'являється лише про він, вона, воно."
     },
     {
      "id": "present1",
@@ -445,7 +460,8 @@ const CONTENT = {
      ],
      "alt": [
       "My brother sells clothing"
-     ]
+     ],
+     "why": "Мій брат — один, це «він». Коли дію робить хтось один, до неї додають s: he sells, my brother sells. Is сюди не ліпи: воно з'єднується лише з дією на -ing."
     },
     {
      "id": "present2",
@@ -457,7 +473,8 @@ const CONTENT = {
       "Are",
       "Is"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питання про дію починають із do: воно каже «зараз буде питання». You — ти, тому do. Does — лише про він, вона. Are не можна, бо play — це дія."
     },
     {
      "id": "present3",
@@ -469,7 +486,8 @@ const CONTENT = {
       "is",
       "has"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Щоб сказати «не робить», перед not потрібен помічник. Про він, вона це does: he does not. Сама дія після нього без s: drink. Do not — це про я, ти, ми, вони."
     },
     {
      "id": "present4",
@@ -481,7 +499,8 @@ const CONTENT = {
       "living",
       "are live"
      ],
-     "alt": []
+     "alt": [],
+     "why": "We — ми, нас кілька, тому дія без s: we live. Lives — лише про одного: he lives. Are біля звичайної дії не ставлять."
     },
     {
      "id": "present5",
@@ -498,7 +517,8 @@ const CONTENT = {
       "She calls me often",
       "She often rings me",
       "She often telephones me"
-     ]
+     ],
+     "why": "She — вона, одна, тому до дії додаємо s: calls. She call — найчастіша помилка: загубилась s. Is тут зайве."
     },
     {
      "id": "present6",
@@ -510,7 +530,8 @@ const CONTENT = {
       "are",
       "is"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питаєш про дію — потрібен помічник do. Ти — you, тому do, а не does. Порядок: де + do + ти + працюєш."
     },
     {
      "id": "present7",
@@ -525,7 +546,8 @@ const CONTENT = {
      "alt": [
       "I never come late",
       "I never arrive late"
-     ]
+     ],
+     "why": "Late — «той, що спізнюється», це не дія, а стан, тому потрібне «є». Про себе — am. Do чи have тут не працюють. Never стає одразу після am."
     },
     {
      "id": "present8",
@@ -539,7 +561,8 @@ const CONTENT = {
      ],
      "alt": [
       "My friend lives on Bali"
-     ]
+     ],
+     "why": "Мій друг — один, тобто «він». До дії додаємо s: lives. Is live не буває: is дружить лише з дією на -ing."
     },
     {
      "id": "present9",
@@ -557,7 +580,8 @@ const CONTENT = {
       "The store opens at nine o'clock",
       "The store opens at nine.",
       "The store opens at nine o'clock."
-     ]
+     ],
+     "why": "Магазин — одна річ, це «воно» (it). З одним до дії йде s: opens. Is open означало б «є відчинений», а тут саме відчиняється."
     },
     {
      "id": "present10",
@@ -571,7 +595,8 @@ const CONTENT = {
      ],
      "alt": [
       "They do not eat any meat"
-     ]
+     ],
+     "why": "They — вони, кілька, тому помічник do: they do not. Does — про одного. Самого not мало, а are не можна, бо eat — дія."
     },
     {
      "id": "present11",
@@ -587,7 +612,8 @@ const CONTENT = {
       "Is she learning English",
       "Does she study English",
       "Is she studying English"
-     ]
+     ],
+     "why": "Питання про дію: спершу помічник. Вона — одна, тому does. Букву s помічник забрав собі, тож далі просто learn, без s."
     },
     {
      "id": "present12",
@@ -603,7 +629,8 @@ const CONTENT = {
       "I usually eat lunch at home",
       "Usually I have lunch at home",
       "Usually I eat lunch at home"
-     ]
+     ],
+     "why": "I — я, тому дія без закінчень: have. Has — це про він, вона. Am біля звичайної дії не ставлять. Have lunch — «обідати», дослівно «мати обід»."
     },
     {
      "id": "present13",
@@ -615,7 +642,8 @@ const CONTENT = {
       "forgetting",
       "is forget"
      ],
-     "alt": []
+     "alt": [],
+     "why": "He — він, один, тому дія з s: forgets. Слово always (завжди) підказує, що це звичка, а звички кажуть саме так, без is і без -ing."
     }
    ]
   },
@@ -745,7 +773,8 @@ const CONTENT = {
      ],
      "alt": [
       "I have got a friend in Italy"
-     ]
+     ],
+     "why": "Кажеш про друга вперше, і це «якийсь один друг» — a. Friend починається з приголосного, тому a, а не an. The було б, якби ми вже знали, про якого друга мова."
     },
     {
      "id": "articles1",
@@ -761,7 +790,8 @@ const CONTENT = {
       "Please close the door",
       "Shut the door, please",
       "Please shut the door"
-     ]
+     ],
+     "why": "Обидва розуміють, які саме двері: ті, що тут. Коли зрозуміло, який саме предмет, кажуть the. A door — це «якісь двері, будь-які»."
     },
     {
      "id": "articles2",
@@ -775,7 +805,8 @@ const CONTENT = {
      ],
      "alt": [
       "She eats an apple"
-     ]
+     ],
+     "why": "Якесь одне яблуко — потрібне a. Але apple починається з голосного звука, а «а епл» важко вимовити, тому додають n: an apple."
     },
     {
      "id": "articles3",
@@ -787,7 +818,8 @@ const CONTENT = {
       "an",
       "one"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Ти шукаєш не якісь ключі, а ті самі, свої, — тому the. A й an узагалі не можна: вони про одну річ, а ключів кілька."
     },
     {
      "id": "articles4",
@@ -804,7 +836,8 @@ const CONTENT = {
       "This was a good idea",
       "It was a nice idea",
       "That was a nice idea"
-     ]
+     ],
+     "why": "«Одна з хороших ідей» — a. Дивись на слово, що йде одразу після: good починається з приголосного, тому a, а не an."
     },
     {
      "id": "articles5",
@@ -816,7 +849,8 @@ const CONTENT = {
       "An",
       "Some"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Сонце одне, усі знають, яке, тому завжди the sun. A sun — це «якесь одне із сонць»."
     },
     {
      "id": "articles6",
@@ -831,7 +865,8 @@ const CONTENT = {
      "alt": [
       "I waited an hour",
       "I was waiting for an hour"
-     ]
+     ],
+     "why": "Година — hour, але h тут не читається: звучить «ауер», тобто з голосного. Тому an. Важить те, як слово звучить, а не як пишеться."
     },
     {
      "id": "articles7",
@@ -845,7 +880,8 @@ const CONTENT = {
      ],
      "alt": [
       "He has bought a car. The car is old"
-     ]
+     ],
+     "why": "Перший раз — a car, якась машина. Другий раз ми вже знаємо, яка: та, що він купив. Тому the car. Так завжди: спершу a, далі the."
     },
     {
      "id": "articles8",
@@ -857,7 +893,8 @@ const CONTENT = {
       "the",
       "some"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Коли кажеш, ким хтось працює, перед професією ставлять a: a doctor, дослівно «вона є один із лікарів». Українською цього слова нема, тому його й забувають."
     },
     {
      "id": "articles9",
@@ -871,7 +908,8 @@ const CONTENT = {
      ],
      "alt": [
       "I love coffee"
-     ]
+     ],
+     "why": "Ти любиш каву взагалі, будь-яку, а не якусь одну чашку. Коли щось узагалі, не ставимо нічого: ні a, ні the."
     },
     {
      "id": "articles10",
@@ -883,7 +921,8 @@ const CONTENT = {
       "any",
       "many"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Якась одна парасоля — a, але umbrella починається з голосного звука («амбрела»), тому an."
     },
     {
      "id": "articles11",
@@ -901,7 +940,8 @@ const CONTENT = {
       "Where is the toilet here",
       "Where is the bathroom here",
       "Where is the restroom here"
-     ]
+     ],
+     "why": "Ти питаєш про той туалет, що є в цьому закладі, тобто зрозуміло, який, — the. A toilet — «якийсь туалет десь»."
     },
     {
      "id": "articles12",
@@ -915,7 +955,8 @@ const CONTENT = {
      ],
      "alt": [
       "He is an honest person"
-     ]
+     ],
+     "why": "У слові honest буква h не читається: «онест». Звучить із голосного, тому an. Дивимось на слово одразу після, а не на man."
     },
     {
      "id": "articles13",
@@ -931,7 +972,8 @@ const CONTENT = {
       "The moon is big today",
       "Tonight the moon is big",
       "Today the moon is big"
-     ]
+     ],
+     "why": "Місяць на небі один, усі знають, який, — завжди the moon. Те саме, що й the sun."
     }
    ]
   },
@@ -1053,7 +1095,8 @@ const CONTENT = {
      "alt": [
       "On the table there is a cup",
       "There is a cup on the desk"
-     ]
+     ],
+     "why": "«На столі є чашка» — починаємо з there. Чашка одна, тому is. Якби чашок було кілька, було б there are. Have — це «мати», а стіл чашку не «має»."
     },
     {
      "id": "there1",
@@ -1070,7 +1113,8 @@ const CONTENT = {
       "Is there a bank around here",
       "Is there a bank close by",
       "Is there a bank here"
-     ]
+     ],
+     "why": "Питаєш, чи є щось десь: is стає на початок, перед there. Банк один, тому is, а не are. Does — лише для питань про дію."
     },
     {
      "id": "there2",
@@ -1090,7 +1134,8 @@ const CONTENT = {
       "The city has many cafes",
       "The city has a lot of cafes",
       "In the city there are many cafes"
-     ]
+     ],
+     "why": "Кав'ярень багато — отже are. Дивись на те, чого є: cafes — кілька, тому there are. Have кажуть, коли хтось щось має."
     },
     {
      "id": "there3",
@@ -1105,7 +1150,8 @@ const CONTENT = {
      "alt": [
       "There is not anything in the fridge",
       "The fridge is empty"
-     ]
+     ],
+     "why": "Коли кажеш, що десь щось є або нема, починай із there. It — це «воно» про щось уже відоме, а тут ми вперше кажемо, що там лежить."
     },
     {
      "id": "there4",
@@ -1120,7 +1166,8 @@ const CONTENT = {
      "alt": [
       "How many people are in the room",
       "How many people are here in the room"
-     ]
+     ],
+     "why": "Питання «скільки їх є»: there нікуди не дівається, лише стає після are: are there. They — «вони», а тут треба саме «є»."
     },
     {
      "id": "there5",
@@ -1136,7 +1183,8 @@ const CONTENT = {
       "No problem",
       "There are no problems",
       "No problems"
-     ]
+     ],
+     "why": "Перед предметом «нема, жодного» — це no: no problem. Not ставлять після «є»: there is not a problem. None кажуть саме, без предмета далі."
     },
     {
      "id": "there6",
@@ -1153,7 +1201,8 @@ const CONTENT = {
       "There was a park next to the house",
       "Near the house there was a park",
       "There was a park near my house"
-     ]
+     ],
+     "why": "Парк був колись — потрібне минуле: замість is кажемо was. Парк один, тому was, а не were. Had — це «мав»."
     },
     {
      "id": "there7",
@@ -1171,7 +1220,8 @@ const CONTENT = {
       "There are no seats available",
       "There are no empty seats",
       "No free seats"
-     ]
+     ],
+     "why": "Seats — предмет, а перед предметом «жодних» — це no. None стоїть лише саме, без слова після. Any просило б not: there are not any seats."
     },
     {
      "id": "there8",
@@ -1186,7 +1236,8 @@ const CONTENT = {
      "alt": [
       "In my family there are three people",
       "There are three of us in my family"
-     ]
+     ],
+     "why": "Людей троє, кілька, тому are. Українською «у моїй сім'ї», і рука тягнеться до have, але тут «є троє людей»: there are."
     },
     {
      "id": "there9",
@@ -1201,7 +1252,8 @@ const CONTENT = {
      "alt": [
       "Under the bed there is something",
       "Something is under the bed"
-     ]
+     ],
+     "why": "Під ліжком щось є — починаємо з there. It is something — це вже «воно є чимось», інше значення."
     },
     {
      "id": "there10",
@@ -1219,7 +1271,8 @@ const CONTENT = {
       "Is there still any coffee",
       "Is there still some coffee",
       "Is there still coffee"
-     ]
+     ],
+     "why": "«Чи є ще кава?» — is, а за ним there. Слово there обов'язкове: саме воно означає «є десь»."
     },
     {
      "id": "there11",
@@ -1236,7 +1289,8 @@ const CONTENT = {
       "Yesterday there were many people",
       "Yesterday there were a lot of people",
       "There were lots of people yesterday"
-     ]
+     ],
+     "why": "Учора — минуле, а людей багато. Про кількох у минулому кажуть were: there were. Was — про одного, are — про зараз."
     },
     {
      "id": "there12",
@@ -1256,7 +1310,8 @@ const CONTENT = {
       "Soon it will rain",
       "It will soon rain",
       "It is about to rain"
-     ]
+     ],
+     "why": "Will — це майбутнє, а після нього слово завжди в найпростішому вигляді. Для is, am, are найпростіший вигляд — be. Тому will be."
     },
     {
      "id": "there13",
@@ -1271,7 +1326,8 @@ const CONTENT = {
      "alt": [
       "Here there is nothing to do",
       "There is not anything to do here"
-     ]
+     ],
+     "why": "В англійському реченні «не» буває лише одне. Is тут без not, тому саме nothing (нічого) робить заперечення. Anything було б після not: there is not anything."
     }
    ]
   },
@@ -1406,7 +1462,8 @@ const CONTENT = {
       "I have much work",
       "I have plenty of work",
       "I have a lot of work to do"
-     ]
+     ],
+     "why": "A lot of — «багато», і підходить до всього. Many — лише до того, що рахують поштучно, а роботу (work) поштучно не рахують. A few теж тільки для поштучного."
     },
     {
      "id": "quantity1",
@@ -1422,7 +1479,8 @@ const CONTENT = {
       "We do not have a lot of time",
       "We have little time",
       "We have not got much time"
-     ]
+     ],
+     "why": "Час не порахуєш поштучно: не скажеш «три часи». Для такого — much. Many — для того, що рахують: many friends."
     },
     {
      "id": "quantity2",
@@ -1440,7 +1498,8 @@ const CONTENT = {
       "How much does this cost",
       "How much is that",
       "How much does that cost"
-     ]
+     ],
+     "why": "«Скільки коштує» — це how much, бо йдеться про гроші, а їх як купу не рахують поштучно. Просто запам'ятай цілим: How much is it?"
     },
     {
      "id": "quantity3",
@@ -1454,7 +1513,8 @@ const CONTENT = {
      ],
      "alt": [
       "How many brothers have you got"
-     ]
+     ],
+     "why": "Братів можна порахувати: один, два, три. Тому many. Much — для того, що не рахують: час, вода, гроші."
     },
     {
      "id": "quantity4",
@@ -1472,7 +1532,8 @@ const CONTENT = {
       "Do you have questions",
       "Have you got a question",
       "Do you have some questions"
-     ]
+     ],
+     "why": "У питаннях «якісь, хоч які-небудь» — це any. Much не можна, бо питання рахують поштучно, а a — лише про одне, тут questions кілька."
     },
     {
      "id": "quantity5",
@@ -1488,7 +1549,8 @@ const CONTENT = {
       "I need a little water",
       "I need a bit of water",
       "I need a little bit of water"
-     ]
+     ],
+     "why": "Воду поштучно не рахують, тому a (одна) і many не можна. «Трохи, якоїсь» у звичайному реченні — some. Any чекає питання або not."
     },
     {
      "id": "quantity6",
@@ -1505,7 +1567,8 @@ const CONTENT = {
       "I have only a few friends here",
       "I only have a few friends here",
       "Here I have few friends"
-     ]
+     ],
+     "why": "Друзів рахують, тому few — «мало». Little теж «мало», але для того, що не рахують: little time."
     },
     {
      "id": "quantity7",
@@ -1524,7 +1587,8 @@ const CONTENT = {
       "No money is left",
       "We have no money left",
       "I have no money left"
-     ]
+     ],
+     "why": "Перед предметом «зовсім нема» — це no: no money. Not стояло б з is і просило б any: there is not any money. None — лише без слова після."
     },
     {
      "id": "quantity8",
@@ -1536,7 +1600,8 @@ const CONTENT = {
       "lot",
       "more"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Каву як напій не рахують, тому «забагато» — too much. Too many — про поштучне: too many people. A lot після too не ставлять."
     },
     {
      "id": "quantity9",
@@ -1550,7 +1615,8 @@ const CONTENT = {
      ],
      "alt": [
       "How long do you sleep"
-     ]
+     ],
+     "why": "Години рахують: одна, дві, вісім. Тому many. How much — для того, що не рахують. How long — окреме питання, без слова hours."
     },
     {
      "id": "quantity10",
@@ -1568,7 +1634,8 @@ const CONTENT = {
       "I have got a few ideas",
       "I have got some ideas",
       "I have a couple of ideas"
-     ]
+     ],
+     "why": "A few — «кілька», для того, що рахують: ideas. A little — «трохи», для того, що не рахують: молоко, час."
     },
     {
      "id": "quantity11",
@@ -1586,7 +1653,8 @@ const CONTENT = {
       "There is a little bit of milk left",
       "There is still some milk left",
       "A little milk is left"
-     ]
+     ],
+     "why": "Молоко поштучно не рахують, тому a little — «трохи». A few — «кілька», і лише для поштучного: a few ideas."
     },
     {
      "id": "quantity12",
@@ -1603,7 +1671,8 @@ const CONTENT = {
       "He does not have friends here",
       "He has not got any friends here",
       "Here he does not have any friends"
-     ]
+     ],
+     "why": "Коли в реченні вже є not, «жодних» — це any. No було б другим «не», а англійською «не» буває лише одне. Some — для звичайних речень без not."
     },
     {
      "id": "quantity13",
@@ -1620,7 +1689,8 @@ const CONTENT = {
       "Buy bread, please",
       "Please buy bread",
       "Get some bread, please"
-     ]
+     ],
+     "why": "Хліб англійською не рахують поштучно, тому не a bread. «Трохи, якогось» — some bread. Many й few теж лише для поштучного."
     }
    ]
   },
@@ -1752,7 +1822,8 @@ const CONTENT = {
       "I am now working",
       "I am working at the moment",
       "Right now I am working"
-     ]
+     ],
+     "why": "Now — зараз. Те, що відбувається в цю мить, складається з двох частин: am + дія з -ing. Am тут уже стоїть, бракує -ing: working."
     },
     {
      "id": "continuous1",
@@ -1764,7 +1835,8 @@ const CONTENT = {
       "does",
       "done"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питаємо, що робиш саме зараз. Are вже є, отже дія має бути з -ing: doing. Без -ing друга половина загублена."
     },
     {
      "id": "continuous2",
@@ -1779,7 +1851,8 @@ const CONTENT = {
      "alt": [
       "She is speaking on the phone",
       "She is on the phone"
-     ]
+     ],
+     "why": "Вона зараз говорить: «є» + talking. Вона одна, тому is. Does не дружить з -ing: воно йде лише з простою дією, does she talk."
     },
     {
      "id": "continuous3",
@@ -1797,7 +1870,8 @@ const CONTENT = {
       "They are not asleep",
       "They are not asleep now",
       "Now they are not sleeping"
-     ]
+     ],
+     "why": "Зараз не сплять: are not + дія з -ing. Якщо бачиш am, is або are перед дією, на кінці дії має бути -ing."
     },
     {
      "id": "continuous4",
@@ -1809,7 +1883,8 @@ const CONTENT = {
       "rains",
       "rained"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Look — «дивись»: це відбувається просто зараз. Is уже стоїть, отже rain отримує -ing: raining."
     },
     {
      "id": "continuous5",
@@ -1821,7 +1896,8 @@ const CONTENT = {
       "knowing",
       "knows"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Know (знати) — не процес, на нього не можна подивитись. Такі слова з -ing не кажуть, навіть коли це зараз: просто I know. Без s, бо я."
     },
     {
      "id": "continuous6",
@@ -1833,7 +1909,8 @@ const CONTENT = {
       "is",
       "does"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Laughing — з -ing, отже перед ним має бути «є». Ти — you, тому are. Do ходить лише з простою дією: do you laugh."
     },
     {
      "id": "continuous7",
@@ -1848,7 +1925,8 @@ const CONTENT = {
      "alt": [
       "We are waiting for our friend",
       "We are waiting for the friend"
-     ]
+     ],
+     "why": "Чекаємо зараз: are + waiting. Після are дія обов'язково з -ing."
     },
     {
      "id": "continuous8",
@@ -1862,7 +1940,8 @@ const CONTENT = {
      ],
      "alt": [
       "Who sings"
-     ]
+     ],
+     "why": "Is уже стоїть, тому дія з -ing: singing. Who sings теж буває, але без is, і це вже «хто взагалі співає»."
     },
     {
      "id": "continuous9",
@@ -1878,7 +1957,8 @@ const CONTENT = {
       "He is looking for work",
       "He is searching for a job",
       "He is searching for work"
-     ]
+     ],
+     "why": "Він шукає зараз, у ці дні: is + looking. He is look не буває: після is дія завжди з -ing."
     },
     {
      "id": "continuous10",
@@ -1894,7 +1974,8 @@ const CONTENT = {
       "This week I am not working",
       "I do not work this week",
       "This week I do not work"
-     ]
+     ],
+     "why": "This week — цього тижня, тимчасово. Це теж «зараз», просто ширше. Am not вже є, додаємо working."
     },
     {
      "id": "continuous11",
@@ -1906,7 +1987,8 @@ const CONTENT = {
       "listens",
       "listened"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Питаєш про цю мить: are + ти + listening. Are на початку вимагає -ing на кінці дії."
     },
     {
      "id": "continuous12",
@@ -1918,7 +2000,8 @@ const CONTENT = {
       "gets",
       "got"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Темнішає просто зараз, на очах: is + getting. Після is дія з -ing. Get тут означає «ставати»."
     },
     {
      "id": "continuous13",
@@ -1933,7 +2016,8 @@ const CONTENT = {
      "alt": [
       "She is thirsty",
       "She wants something to drink"
-     ]
+     ],
+     "why": "Want (хотіти) з -ing не кажуть, навіть коли хоче зараз. Тому проста форма. Вона одна, тому з s: wants."
     }
    ]
   },
@@ -2062,7 +2146,8 @@ const CONTENT = {
       "Yesterday I went to bed early",
       "I went to sleep early yesterday",
       "Yesterday I went to sleep early"
-     ]
+     ],
+     "why": "Yesterday — вчора, тож дія минула. Go у минулому має свою форму: went. Goed не існує. Gone — інша форма, самостійно не ходить, лише з have."
     },
     {
      "id": "past1",
@@ -2083,7 +2168,8 @@ const CONTENT = {
       "Have you watched this film",
       "Did you see this movie?",
       "Have you watched this movie"
-     ]
+     ],
+     "why": "Минуле вже сидить у did. Двічі його не показують, тому дія повертається в звичайний вигляд: see. Did you saw — дві минулі форми, зайве."
     },
     {
      "id": "past2",
@@ -2099,7 +2185,8 @@ const CONTENT = {
       "We bought tickets last week",
       "Last week we bought tickets",
       "Last week we bought the tickets"
-     ]
+     ],
+     "why": "Last week — минулого тижня. Buy у минулому — bought, це треба просто запам'ятати. Слова buyed не існує."
     },
     {
      "id": "past3",
@@ -2117,7 +2204,8 @@ const CONTENT = {
       "I did not know that",
       "I did not know this",
       "I did not know it"
-     ]
+     ],
+     "why": "Заперечення в минулому — did not. Do not — це про зараз. Was not не годиться, бо know — дія, а was замінює лише «є»."
     },
     {
      "id": "past4",
@@ -2133,7 +2221,8 @@ const CONTENT = {
       "She arrived two days ago",
       "Two days ago she came",
       "Two days ago she arrived"
-     ]
+     ],
+     "why": "Ago — «тому», отже минуле. Come у минулому — came. Просто come — це про звичку, а вона вже прийшла."
     },
     {
      "id": "past5",
@@ -2145,7 +2234,8 @@ const CONTENT = {
       "did",
       "are"
      ],
-     "alt": []
+     "alt": [],
+     "why": "«Де ти був» — тут нема дії, лише «є», тільки в минулому. Для are це were. You завжди з were, навіть коли людина одна. Did потрібне лише з дією."
     },
     {
      "id": "past6",
@@ -2163,7 +2253,8 @@ const CONTENT = {
       "He lost all of his money",
       "He has lost all the money",
       "He has lost all his money"
-     ]
+     ],
+     "why": "Він уже загубив, це минуле. Lose має свою форму: lost. Losed не існує."
     },
     {
      "id": "past7",
@@ -2178,7 +2269,8 @@ const CONTENT = {
      "alt": [
       "That was very funny",
       "It was really funny"
-     ]
+     ],
+     "why": "«Було» про одне (it) — was. Were — про кількох і про you. Did не можна, бо «смішно» — не дія."
     },
     {
      "id": "past8",
@@ -2192,7 +2284,8 @@ const CONTENT = {
      ],
      "alt": [
       "I met him in Kiev"
-     ]
+     ],
+     "why": "Минуле. Meet має свою форму: met. Meeted не існує. Просто запам'ятай пару: meet — met."
     },
     {
      "id": "past9",
@@ -2209,7 +2302,8 @@ const CONTENT = {
       "At what time did you wake up",
       "What time did you get up",
       "When did you get up"
-     ]
+     ],
+     "why": "Питання про дію в минулому починає помічник did. Далі дія звичайна: wake. Do питало б про звичку, а were не дружить із дією."
     },
     {
      "id": "past10",
@@ -2223,7 +2317,8 @@ const CONTENT = {
      ],
      "alt": [
       "He said nothing"
-     ]
+     ],
+     "why": "Did not уже показало, що це минуле, тому дія звичайна: say. Did not said — минуле двічі, так не можна."
     },
     {
      "id": "past11",
@@ -2239,7 +2334,8 @@ const CONTENT = {
       "We were playing all night",
       "We played the whole night",
       "We played all night long"
-     ]
+     ],
+     "why": "All night — всю ніч, і це вже закінчилось. Play — звичайне слово, просто додаємо -ed: played."
     },
     {
      "id": "past12",
@@ -2255,7 +2351,8 @@ const CONTENT = {
       "She gave me some good advice",
       "She gave me a good piece of advice",
       "She gave me a piece of good advice"
-     ]
+     ],
+     "why": "Вона вже дала, це минуле. Give має свою форму: gave. Gived не існує, а given самостійно не ходить, лише з have."
     },
     {
      "id": "past13",
@@ -2276,7 +2373,8 @@ const CONTENT = {
       "I was home because I was ill",
       "I was home because I got ill",
       "I was home because I got sick"
-     ]
+     ],
+     "why": "Because — «бо, тому що»: далі йде причина. So — «тому», після нього йде наслідок. But — «але», although — «хоча»."
     }
    ]
   },
@@ -2396,7 +2494,8 @@ const CONTENT = {
      "alt": [
       "I am planning to move to Bali",
       "I am moving to Bali"
-     ]
+     ],
+     "why": "«Збираюсь» — це цілий вираз: am going to + дія. Am уже стоїть, тому саме going. Без -ing воно розвалюється."
     },
     {
      "id": "future1",
@@ -2410,7 +2509,8 @@ const CONTENT = {
      ],
      "alt": [
       "I am going to help you"
-     ]
+     ],
+     "why": "Після will дія у найпростішому вигляді: help. Ні to, ні -ing, ні s. Will уже все сказало про майбутнє."
     },
     {
      "id": "future2",
@@ -2425,7 +2525,8 @@ const CONTENT = {
      "alt": [
       "What are you planning to do tomorrow",
       "What are you doing tomorrow"
-     ]
+     ],
+     "why": "«Збираєшся» — are going to. У ньому сидить «є», і в питанні воно йде перед «ти». You — отже are. Do чи will з going to не поєднують."
     },
     {
      "id": "future3",
@@ -2440,7 +2541,8 @@ const CONTENT = {
      "alt": [
       "I think that he will win",
       "I think he is going to win"
-     ]
+     ],
+     "why": "«Він виграє», припущення про майбутнє — will + проста дія. Is чи does перед win не дають майбутнього."
     },
     {
      "id": "future4",
@@ -2455,7 +2557,8 @@ const CONTENT = {
      "alt": [
       "She is not going to come",
       "She is not coming"
-     ]
+     ],
+     "why": "Після will (і will not) дія завжди проста: come. Навіть про «вона» без s, бо will однакове для всіх."
     },
     {
      "id": "future5",
@@ -2473,7 +2576,8 @@ const CONTENT = {
       "In the morning we will play",
       "We will be playing in the morning",
       "We are playing in the morning"
-     ]
+     ],
+     "why": "Вираз «збираємось» — going to, далі дія. To тут обов'язкове: воно з'єднує going з дією play."
     },
     {
      "id": "future6",
@@ -2490,7 +2594,8 @@ const CONTENT = {
       "I will ring you later",
       "Later I will call you",
       "I will give you a call later"
-     ]
+     ],
+     "why": "Після will дія проста: call. To потрібне після going, а після will — ніколи."
     },
     {
      "id": "future7",
@@ -2504,7 +2609,8 @@ const CONTENT = {
      ],
      "alt": [
       "Are you going to be there"
-     ]
+     ],
+     "why": "Will + найпростіша форма. Для слів am, is, are найпростіша форма — be. Тому will you be, а не will you are."
     },
     {
      "id": "future8",
@@ -2521,7 +2627,8 @@ const CONTENT = {
       "It is going to be sunny tomorrow",
       "Tomorrow it is going to be sunny",
       "Tomorrow will be sunny"
-     ]
+     ],
+     "why": "Після will «є» перетворюється на be. It will is не буває: is — це про зараз, а will — про майбутнє."
     },
     {
      "id": "future9",
@@ -2536,7 +2643,8 @@ const CONTENT = {
      "alt": [
       "I will not give up",
       "I do not intend to give up"
-     ]
+     ],
+     "why": "Am not going to — «не збираюсь». Після am стоїть саме going, з -ing. Give up — «здаватись»."
     },
     {
      "id": "future10",
@@ -2552,7 +2660,8 @@ const CONTENT = {
       "I promise that I will not forget",
       "I promise not to forget",
       "I will not forget, I promise"
-     ]
+     ],
+     "why": "Обіцянка на майбутнє — will, заперечення — will not. Do not — це про звичку: «я зазвичай не забуваю»."
     },
     {
      "id": "future11",
@@ -2566,7 +2675,8 @@ const CONTENT = {
      ],
      "alt": [
       "We are going to buy the tickets"
-     ]
+     ],
+     "why": "Going просить після себе to і просту дію: going to buy. Без to «збираємось» не працює."
     },
     {
      "id": "future12",
@@ -2584,7 +2694,8 @@ const CONTENT = {
       "When are you coming back",
       "When are you going to come back",
       "When will you get back"
-     ]
+     ],
+     "why": "Питаєш про майбутнє — помічник will, і він стоїть перед «ти». Do — про звичку, did — про минуле."
     },
     {
      "id": "future13",
@@ -2602,7 +2713,8 @@ const CONTENT = {
       "I will take fish, please",
       "I will have the fish",
       "I will take the fish"
-     ]
+     ],
+     "why": "У кафе вирішуєш щойно, на місці, тому will. А після will дія проста: have. Has і having після нього не бувають."
     }
    ]
   },
@@ -2722,7 +2834,8 @@ const CONTENT = {
       "more cheap",
       "cheapest"
      ],
-     "alt": []
+     "alt": [],
+     "why": "«Дешевший» — cheap + er: cheaper. Коротким словам more не треба, -er уже й означає «більш»."
     },
     {
      "id": "compare1",
@@ -2736,7 +2849,8 @@ const CONTENT = {
      ],
      "alt": [
       "My room is larger than yours"
-     ]
+     ],
+     "why": "«Ніж» після порівняння — than. Then схоже на вигляд, але це «потім». As кажуть, коли однаково: as big as."
     },
     {
      "id": "compare2",
@@ -2750,7 +2864,8 @@ const CONTENT = {
      ],
      "alt": [
       "This is the best day of the week"
-     ]
+     ],
+     "why": "«Найкращий» — the best. Good міняється по-своєму: good, better, best. Better — «кращий» із двох, а тут один з усіх."
     },
     {
      "id": "compare3",
@@ -2762,7 +2877,8 @@ const CONTENT = {
       "more easy",
       "easiest"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Easy — коротке слово, тому -er, а y міняється на i: easier. More easy не кажуть. Easiest — «найлегший», а тут порівнюємо дві мови."
     },
     {
      "id": "compare4",
@@ -2777,7 +2893,8 @@ const CONTENT = {
      "alt": [
       "It is worse today than yesterday",
       "It is worse today than it was yesterday"
-     ]
+     ],
+     "why": "«Гірший» — worse. Bad міняється по-своєму: bad, worse, worst. Badder не існує, а worst — «найгірший»."
     },
     {
      "id": "compare5",
@@ -2792,7 +2909,8 @@ const CONTENT = {
      "alt": [
       "This is the most expensive restaurant in the city",
       "This is the most expensive restaurant in town"
-     ]
+     ],
+     "why": "Expensive — довге слово, до нього -est не ліплять, а ставлять the most: «найдорожчий». More — «дорожчий», лише проти когось одного."
     },
     {
      "id": "compare6",
@@ -2808,7 +2926,8 @@ const CONTENT = {
       "He is as tall as I am",
       "He is just as tall as me",
       "He is the same height as me"
-     ]
+     ],
+     "why": "«Такий самий, як» — as … as, з двох боків, а слово між ними просте: tall. Taller уже просить than: taller than me."
     },
     {
      "id": "compare7",
@@ -2820,7 +2939,8 @@ const CONTENT = {
       "much more than",
       "many"
      ],
-     "alt": []
+     "alt": [],
+     "why": "«Більше часу» — more time. Most — «найбільше», many — просто «багато», ще й лише для того, що рахують."
     },
     {
      "id": "compare8",
@@ -2834,7 +2954,8 @@ const CONTENT = {
      ],
      "alt": [
       "He plays better than I do"
-     ]
+     ],
+     "why": "«Краще» — better, це від good, запам'ятай окремо. More good не існує. Best — «найкраще»."
     },
     {
      "id": "compare9",
@@ -2850,7 +2971,8 @@ const CONTENT = {
       "It is easier than it seems",
       "This is easier than it looks",
       "This is easier than it seems"
-     ]
+     ],
+     "why": "Easier — «легше», після нього завжди than, «ніж». Then — це «потім», їх постійно плутають."
     },
     {
      "id": "compare10",
@@ -2865,7 +2987,8 @@ const CONTENT = {
      "alt": [
       "The summer is warmer than the spring",
       "Summer is warmer than the spring"
-     ]
+     ],
+     "why": "Warm — коротке слово: warmer, «тепліший». Warmest — «найтепліший», а тут порівнюємо лише дві пори року."
     },
     {
      "id": "compare11",
@@ -2884,7 +3007,8 @@ const CONTENT = {
       "It was the worst movie of the year.",
       "This was the worst movie of the year",
       "That was the worst movie of the year"
-     ]
+     ],
+     "why": "Найгірший з усіх за рік — the worst. Worse — «гірший» з двох. The перед пропуском підказує, що буде «най-»."
     },
     {
      "id": "compare12",
@@ -2903,7 +3027,8 @@ const CONTENT = {
       "Speak up a bit",
       "Talk a little louder",
       "Talk a bit louder"
-     ]
+     ],
+     "why": "«Трохи голосніше» — порівнюємо з тим, як було. Loud коротке: louder. Без more."
     },
     {
      "id": "compare13",
@@ -2915,7 +3040,8 @@ const CONTENT = {
       "The most",
       "Much"
      ],
-     "alt": []
+     "alt": [],
+     "why": "«Чим більше, тим краще» — the more…, the better. The стоїть в обох половинах, такий уже зразок: запам'ятай цілим."
     }
    ]
   },
@@ -3062,7 +3188,8 @@ const CONTENT = {
       "The game starts at six o'clock.",
       "The game begins at six o'clock",
       "The match starts at six o'clock"
-     ]
+     ],
+     "why": "Точна година — at: at six. On — для дня, in — для місяця й року."
     },
     {
      "id": "prepositions1",
@@ -3080,7 +3207,8 @@ const CONTENT = {
       "We will see each other on Monday",
       "Let's meet on Monday",
       "We will meet on Monday"
-     ]
+     ],
+     "why": "День тижня — on: on Monday. In — для місяця, at — для години."
     },
     {
      "id": "prepositions2",
@@ -3092,7 +3220,8 @@ const CONTENT = {
       "at",
       "to"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Місяць — in: in June. On було б із днем: on Monday, on the fifth of June."
     },
     {
      "id": "prepositions3",
@@ -3106,7 +3235,8 @@ const CONTENT = {
      ],
      "alt": [
       "The keys are on the desk"
-     ]
+     ],
+     "why": "Ключі лежать на поверхні стола, зверху, — on. In — усередині, at — просто «біля, у тому місці»."
     },
     {
      "id": "prepositions4",
@@ -3120,7 +3250,8 @@ const CONTENT = {
      ],
      "alt": [
       "He is waiting in the airport"
-     ]
+     ],
+     "why": "Просто «в тому місці», де чекають, — at: at the airport. To — лише коли рухаєшся туди."
     },
     {
      "id": "prepositions5",
@@ -3136,7 +3267,8 @@ const CONTENT = {
       "I do not sleep well at night",
       "I sleep poorly at night",
       "At night I sleep badly"
-     ]
+     ],
+     "why": "At night — «вночі». Це треба запам'ятати цілим, бо інші частини дня з in: in the morning, in the evening."
     },
     {
      "id": "prepositions6",
@@ -3151,7 +3283,8 @@ const CONTENT = {
      "alt": [
       "We live in a small city",
       "We live in a little town"
-     ]
+     ],
+     "why": "Місто — велике місце, ми всередині нього, тому in. On — на поверхні."
     },
     {
      "id": "prepositions7",
@@ -3166,7 +3299,8 @@ const CONTENT = {
      "alt": [
       "She listens to music",
       "She is listening to the music"
-     ]
+     ],
+     "why": "Listen завжди тягне за собою to: listen to music. Українською «слухати музику» без «до», тому to й забувають."
     },
     {
      "id": "prepositions8",
@@ -3178,7 +3312,8 @@ const CONTENT = {
       "in",
       "at"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Кіт під столом — under. On було б «на столі», in — «усередині»."
     },
     {
      "id": "prepositions9",
@@ -3190,7 +3325,8 @@ const CONTENT = {
       "at",
       "to"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Рік — in: in 1999. On — для дня, at — для години."
     },
     {
      "id": "prepositions10",
@@ -3209,7 +3345,8 @@ const CONTENT = {
       "We will meet at the entrance",
       "See you at the entrance",
       "Let's meet next to the entrance"
-     ]
+     ],
+     "why": "Точка, де зустрічаємось, — at: at the entrance. On — «на поверхні», for — «для»."
     },
     {
      "id": "prepositions11",
@@ -3224,7 +3361,8 @@ const CONTENT = {
      "alt": [
       "The painting is on the wall",
       "There is a picture on the wall"
-     ]
+     ],
+     "why": "Картина висить на поверхні стіни — on. Українською теж «на стіні». In the wall — це замурована всередині."
     },
     {
      "id": "prepositions12",
@@ -3240,7 +3378,8 @@ const CONTENT = {
       "He is walking to work",
       "He goes to work",
       "He is on his way to work"
-     ]
+     ],
+     "why": "Іде туди, рух у напрямку, — to: go to work. At work — «на роботі», коли вже там."
     },
     {
      "id": "prepositions13",
@@ -3255,7 +3394,8 @@ const CONTENT = {
      "alt": [
       "The store is between the bank and the pharmacy",
       "The store is between the bank and the pharmacy."
-     ]
+     ],
+     "why": "Між двома речами — between: банк і аптека. Among — серед багатьох. Under — під, behind — позаду."
     }
    ]
   },
@@ -3398,7 +3538,8 @@ const CONTENT = {
       "Who phoned you",
       "Who rang you",
       "Who was calling you"
-     ]
+     ],
+     "why": "Питаєш, хто саме це зробив, — помічник не потрібен: who стає на місце того, хто діє. Це минуле, тому called. Did call тут зайве."
     },
     {
      "id": "wh1",
@@ -3414,7 +3555,8 @@ const CONTENT = {
       "Why are you late",
       "Why did you come late",
       "Why did you arrive late"
-     ]
+     ],
+     "why": "Late — не дія, тому потрібне «є», але в минулому: were. You завжди з were. Did потрібне лише для дії."
     },
     {
      "id": "wh2",
@@ -3426,7 +3568,8 @@ const CONTENT = {
       "of",
       "at"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Чекати на когось — wait for. У питанні what тікає вперед, а for лишається в самому кінці. Без нього виходить «що ти чекаєш» без «на»."
     },
     {
      "id": "wh3",
@@ -3438,7 +3581,8 @@ const CONTENT = {
       "long",
       "many"
      ],
-     "alt": []
+     "alt": [],
+     "why": "How often — «як часто». Much, many — про кількість, long — про тривалість."
     },
     {
      "id": "wh4",
@@ -3453,7 +3597,8 @@ const CONTENT = {
      "alt": [
       "How much time will it take",
       "How long is it going to take"
-     ]
+     ],
+     "why": "How long — «як довго». How often — «як часто», how many просить після себе предмет."
     },
     {
      "id": "wh5",
@@ -3475,7 +3620,8 @@ const CONTENT = {
       "Whom did you talk to",
       "With whom did you talk",
       "With whom did you speak"
-     ]
+     ],
+     "why": "Говорити з кимось — talk to. Who пішло вперед, а to лишилось у кінці. Talk about — це вже «про що»."
     },
     {
      "id": "wh6",
@@ -3489,7 +3635,8 @@ const CONTENT = {
      ],
      "alt": [
       "What has happened"
-     ]
+     ],
+     "why": "«Що сталося»: what саме й «діє», тому did не потрібне. Минуле, отже happened."
     },
     {
      "id": "wh7",
@@ -3506,7 +3653,8 @@ const CONTENT = {
       "Whose car is that",
       "Whose is this car",
       "Who does this car belong to"
-     ]
+     ],
+     "why": "Whose — «чия». Who's звучить так само, але це who is, «хто є». Who — просто «хто»."
     },
     {
      "id": "wh8",
@@ -3518,7 +3666,8 @@ const CONTENT = {
       "is",
       "has"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Live — дія, тому потрібен помічник. Вона одна — does. S він уже забрав, тож далі просто live."
     },
     {
      "id": "wh9",
@@ -3535,7 +3684,8 @@ const CONTENT = {
       "When does the game begin",
       "What time does the game begin",
       "When does the match start"
-     ]
+     ],
+     "why": "Does уже стоїть і забрав букву s собі, тому дія проста: start. Does starts — s двічі, зайва."
     },
     {
      "id": "wh10",
@@ -3552,7 +3702,8 @@ const CONTENT = {
       "What color do you like",
       "Which color do you like",
       "Which color do you like?"
-     ]
+     ],
+     "why": "Вибираєш із кількох кольорів — which, «який саме». Who — про людей, how — «як»."
     },
     {
      "id": "wh11",
@@ -3569,7 +3720,8 @@ const CONTENT = {
       "Who has done this",
       "Who did that",
       "Who has done it"
-     ]
+     ],
+     "why": "«Хто це зробив»: питаємо, хто діяв, тож помічника нема, одразу минула форма від do — did. Do — про зараз."
     },
     {
      "id": "wh12",
@@ -3583,7 +3735,8 @@ const CONTENT = {
      ],
      "alt": [
       "What are you thinking of"
-     ]
+     ],
+     "why": "Думати про щось — think about. What пішло на початок, а about лишилось у кінці."
     },
     {
      "id": "wh13",
@@ -3599,7 +3752,8 @@ const CONTENT = {
       "Why didn't he come",
       "Why has he not come",
       "Why hasn't he come"
-     ]
+     ],
+     "why": "Did уже показує минуле, тому дія проста: come. Did he came — минуле двічі, так не можна."
     }
    ]
   },
@@ -3725,7 +3879,8 @@ const CONTENT = {
       "I lost my keys",
       "I have lost the keys",
       "I lost the keys"
-     ]
+     ],
+     "why": "Have + особлива форма дії. Lose — lost. Загубив раніше, а важливо зараз: ключів досі нема. Losed не існує."
     },
     {
      "id": "perfect1",
@@ -3739,7 +3894,8 @@ const CONTENT = {
      ],
      "alt": [
       "Have you ever been in Bali"
-     ]
+     ],
+     "why": "Have you ever — «чи ти колись». Після have потрібна особлива форма: для «бути» це been. Was після have не ставлять."
     },
     {
      "id": "perfect2",
@@ -3758,7 +3914,8 @@ const CONTENT = {
       "She left already",
       "She is already gone",
       "She has gone already"
-     ]
+     ],
+     "why": "Вона одна, тому has, а не have. Is не годиться: «пішла» збирається з has + left. Did не дружить з already left."
     },
     {
      "id": "perfect3",
@@ -3777,7 +3934,8 @@ const CONTENT = {
       "I have not finished it yet",
       "I am not finished yet",
       "I did not finish yet"
-     ]
+     ],
+     "why": "Yet — «ще» в запереченні, стоїть у кінці: not finished yet. Already — «вже», для звичайних речень. Still стояло б раніше, не в кінці."
     },
     {
      "id": "perfect4",
@@ -3789,7 +3947,8 @@ const CONTENT = {
       "during",
       "from"
      ],
-     "alt": []
+     "alt": [],
+     "why": "«Протягом десяти років» — for: далі йде, скільки часу. Since — «відколи», далі йде момент: since 2015."
     },
     {
      "id": "perfect5",
@@ -3803,7 +3962,8 @@ const CONTENT = {
      ],
      "alt": [
       "He has never seen an ocean"
-     ]
+     ],
+     "why": "Has never + особлива форма: see — seen. Saw — просте минуле, після has воно не ходить."
     },
     {
      "id": "perfect6",
@@ -3817,7 +3977,8 @@ const CONTENT = {
      ],
      "alt": [
       "I have been living here since 2015"
-     ]
+     ],
+     "why": "Since — «відколи», бо 2015 — це момент, коли почалось. For — коли кажеш, скільки тривало: for ten years."
     },
     {
      "id": "perfect7",
@@ -3831,7 +3992,8 @@ const CONTENT = {
      ],
      "alt": [
       "I just ate"
-     ]
+     ],
+     "why": "Have just — «щойно». Після have форма eaten. Ate — просте минуле, воно без have: I ate."
     },
     {
      "id": "perfect8",
@@ -3848,7 +4010,8 @@ const CONTENT = {
       "Did you eat already",
       "Have you eaten already",
       "Did you already eat"
-     ]
+     ],
+     "why": "Після have дія в особливій формі: eat — eaten. Ate ходить саме, без have."
     },
     {
      "id": "perfect9",
@@ -3864,7 +4027,8 @@ const CONTENT = {
       "He just called",
       "He has just phoned",
       "He has just rung"
-     ]
+     ],
+     "why": "Just — «щойно», стоїть між has і дією. Yet — у кінці, з not. Ever — «колись», у питаннях."
     },
     {
      "id": "perfect10",
@@ -3880,7 +4044,8 @@ const CONTENT = {
       "We have never met before",
       "We have never met each other",
       "We never met"
-     ]
+     ],
+     "why": "Have never + особлива форма: meet — met. Meet проста, після have не годиться."
     },
     {
      "id": "perfect11",
@@ -3898,7 +4063,8 @@ const CONTENT = {
       "She broke an arm",
       "She has broken her hand",
       "She broke her hand"
-     ]
+     ],
+     "why": "Has + особлива форма: break — broken. Broke — просте минуле, без has: she broke."
     },
     {
      "id": "perfect12",
@@ -3912,7 +4078,8 @@ const CONTENT = {
      ],
      "alt": [
       "How long have you waited"
-     ]
+     ],
+     "why": "«Скільки вже чекаєш» — почав раніше й досі чекаєш: have been waiting. Після have «бути» має форму been."
     },
     {
      "id": "perfect13",
@@ -3931,7 +4098,8 @@ const CONTENT = {
       "This is the best coffee that I have ever drunk",
       "It is the best coffee I have ever drunk",
       "This is the best coffee I have ever tasted"
-     ]
+     ],
+     "why": "Ever — «будь-коли»: найкраща кава з усіх, що я колись пив. Never — «ніколи», і вийшло б навпаки. Yet — «ще», у кінці."
     }
    ]
   },
@@ -4059,7 +4227,8 @@ const CONTENT = {
      "alt": [
       "You should get more sleep",
       "You ought to sleep more"
-     ]
+     ],
+     "why": "Should — «варто, слід», і одразу проста дія: should sleep. Must і так без to, тому must to не буває. Ought і have просили б to."
     },
     {
      "id": "modals1",
@@ -4077,7 +4246,8 @@ const CONTENT = {
       "I must get up early",
       "I need to wake up early",
       "I need to get up early"
-     ]
+     ],
+     "why": "Have to — «мушу, доводиться», це одне ціле. Без to have означає просто «маю»."
     },
     {
      "id": "modals2",
@@ -4095,7 +4265,8 @@ const CONTENT = {
       "May I ask you a question",
       "Could I ask a question",
       "Could I ask you a question"
-     ]
+     ],
+     "why": "Після can дія проста: ask. To і -ing після can, must, should не ставлять ніколи."
     },
     {
      "id": "modals3",
@@ -4110,7 +4281,8 @@ const CONTENT = {
      "alt": [
       "You do not need to come",
       "You need not come"
-     ]
+     ],
+     "why": "Do not have to — «не обов'язково, можеш не приходити». Must not — «заборонено». І do не можна ставити перед must, should чи can."
     },
     {
      "id": "modals4",
@@ -4129,7 +4301,8 @@ const CONTENT = {
       "You may not smoke here",
       "Smoking is forbidden here",
       "It is forbidden to smoke here"
-     ]
+     ],
+     "why": "Must not — «заборонено». Do not have to — «не обов'язково», а палити тут саме не можна. Not стає після must."
     },
     {
      "id": "modals5",
@@ -4147,7 +4320,8 @@ const CONTENT = {
       "He is probably asleep",
       "Maybe he is sleeping",
       "Perhaps he is sleeping"
-     ]
+     ],
+     "why": "«Мабуть, спить» — ти майже впевнений: must be + sleeping. Перед sleeping обов'язково «є», а після must воно має форму be."
     },
     {
      "id": "modals6",
@@ -4167,7 +4341,8 @@ const CONTENT = {
       "Could you talk slower",
       "Can you talk more slowly",
       "Can you talk slower"
-     ]
+     ],
+     "why": "Could you — ввічливе «чи не могли б ви». Після could дія проста: speak."
     },
     {
      "id": "modals7",
@@ -4179,7 +4354,8 @@ const CONTENT = {
       "has to",
       "should"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Минуле від must і have to — had to: «мусила». Саме must минулого не має."
     },
     {
      "id": "modals8",
@@ -4195,7 +4371,8 @@ const CONTENT = {
       "You should not believe him",
       "You must not trust him",
       "You must not believe him"
-     ]
+     ],
+     "why": "Після should одразу not: should not. Do сюди не треба: should сам собі помічник."
     },
     {
      "id": "modals9",
@@ -4209,7 +4386,8 @@ const CONTENT = {
      ],
      "alt": [
       "I do not know how to swim"
-     ]
+     ],
+     "why": "Після cannot дія проста: swim. Без to і без -ing."
     },
     {
      "id": "modals10",
@@ -4227,7 +4405,8 @@ const CONTENT = {
       "Perhaps we will have to wait",
       "We may need to wait",
       "We might need to wait"
-     ]
+     ],
+     "why": "Might — «можливо». Після нього дія проста, тому have, а не has чи had."
     },
     {
      "id": "modals11",
@@ -4244,7 +4423,8 @@ const CONTENT = {
       "Do you know how to drive",
       "Do you know how to drive a car",
       "Do you drive"
-     ]
+     ],
+     "why": "«Вмієш, можеш» — can. У питанні воно стає на початок. Are не можна, бо drive — дія без -ing."
     },
     {
      "id": "modals12",
@@ -4258,7 +4438,8 @@ const CONTENT = {
      ],
      "alt": [
       "She cannot be home"
-     ]
+     ],
+     "why": "Cannot be — «не може бути, щоб». Після can слово «є» має форму be. Без to."
     },
     {
      "id": "modals13",
@@ -4273,7 +4454,8 @@ const CONTENT = {
      "alt": [
       "Must I pay now",
       "Do I need to pay now"
-     ]
+     ],
+     "why": "«Чи мушу» — do I have to. Після do дія проста: have. Must і should із do не поєднують."
     }
    ]
   },
@@ -4390,7 +4572,8 @@ const CONTENT = {
      "alt": [
       "I will call you if I win",
       "If I win, I will phone you"
-     ]
+     ],
+     "why": "Після if майбутнє кажуть без will: if I win, хоч мова про потім. Will живе в другій половині: I will call."
     },
     {
      "id": "first1",
@@ -4406,7 +4589,8 @@ const CONTENT = {
       "If it rains, we will stay home",
       "We will stay at home if it rains",
       "We will stay home if it rains"
-     ]
+     ],
+     "why": "Після if — без will. Дощ — it, один, тому s: rains. Українською «якщо піде», тому рука й тягнеться до will."
     },
     {
      "id": "first2",
@@ -4430,7 +4614,8 @@ const CONTENT = {
       "When I arrive, I will text you",
       "I will write you when I arrive",
       "I will write when I come"
-     ]
+     ],
+     "why": "Після when, як і після if, will не ставлять: when I arrive. Майбутнє вже показане в першій половині: I will write."
     },
     {
      "id": "first3",
@@ -4445,7 +4630,8 @@ const CONTENT = {
      "alt": [
       "If you lose, what will you do",
       "What are you going to do if you lose"
-     ]
+     ],
+     "why": "Will стоїть у тій половині, де наслідок: «що ти робитимеш». Would — про вигадане, а програти справді можна."
     },
     {
      "id": "first4",
@@ -4462,7 +4648,8 @@ const CONTENT = {
       "If you do not hurry up, we will be late",
       "We will be late if you do not hurry up",
       "Unless you hurry, we will be late"
-     ]
+     ],
+     "why": "Після if will не ставлять, тому do not, а не will not. Did not — про минуле або вигадане."
     },
     {
      "id": "first5",
@@ -4480,7 +4667,8 @@ const CONTENT = {
       "Wait until I am finished",
       "Wait until I am done",
       "Wait for me to finish"
-     ]
+     ],
+     "why": "Після until («доки») — без will: until I finish. Те саме правило, що й для if та when."
     },
     {
      "id": "first6",
@@ -4496,7 +4684,8 @@ const CONTENT = {
       "I will come if I have time",
       "If there is time, I will come",
       "I will come if there is time"
-     ]
+     ],
+     "why": "Після if — без will: if I have time. Will сидить у другій половині: I will come."
     },
     {
      "id": "first7",
@@ -4513,7 +4702,8 @@ const CONTENT = {
       "She will get upset if you forget",
       "If you forget, she will get upset",
       "She will be sad if you forget"
-     ]
+     ],
+     "why": "Після if проста форма без will: if you forget. Будеш засмучена — це наслідок, тому will be там."
     },
     {
      "id": "first8",
@@ -4532,7 +4722,8 @@ const CONTENT = {
       "If you see her, say hello to her",
       "If you see her, give her my regards",
       "If you see her, send my regards"
-     ]
+     ],
+     "why": "Після if — без will: if you see. Навіть якщо побачиш її завтра."
     },
     {
      "id": "first9",
@@ -4552,7 +4743,8 @@ const CONTENT = {
       "I will go to bed when the game is over",
       "I will go to sleep when the game ends",
       "When the game is over, I will go to sleep"
-     ]
+     ],
+     "why": "Після when — без will. Гра одна, це it, тому s: ends."
     },
     {
      "id": "first10",
@@ -4566,7 +4758,8 @@ const CONTENT = {
      ],
      "alt": [
       "If I am tired, I will not come"
-     ]
+     ],
+     "why": "Після if — без will, тому «є» лишається звичайним: про себе am. Will be стояло б у другій половині."
     },
     {
      "id": "first11",
@@ -4582,7 +4775,8 @@ const CONTENT = {
       "It will be easier if you learn this",
       "If you learn it, it will be easier",
       "It will be easier if you learn it"
-     ]
+     ],
+     "why": "Після if — без will: learn. Наслідок окремо: it will be easier."
     },
     {
      "id": "first12",
@@ -4601,7 +4795,8 @@ const CONTENT = {
       "Call me before you go",
       "Call before you go",
       "Call me before leaving"
-     ]
+     ],
+     "why": "Before («перш ніж») працює як if і when: без will після нього. Before you leave."
     },
     {
      "id": "first13",
@@ -4620,7 +4815,8 @@ const CONTENT = {
       "You will not know if you do not try",
       "Unless you try, you will never know",
       "You will not find out if you do not try"
-     ]
+     ],
+     "why": "Після if — без will: if you do not try. А do not просить просту дію: try."
     }
    ]
   },
@@ -4743,7 +4939,8 @@ const CONTENT = {
       "I was asleep when you called",
       "When you called, I was asleep",
       "I was sleeping when you phoned"
-     ]
+     ],
+     "why": "Дія тривала, коли сталась інша: was + sleeping. Was уже стоїть, тож дія з -ing. Slept — без was."
     },
     {
      "id": "pastcont1",
@@ -4757,7 +4954,8 @@ const CONTENT = {
      ],
      "alt": [
       "What were you doing at eight o'clock?"
-     ]
+     ],
+     "why": "Doing — з -ing, отже перед ним потрібне «є», у минулому. You — завжди were. Did ходить лише з простою дією."
     },
     {
      "id": "pastcont2",
@@ -4775,7 +4973,8 @@ const CONTENT = {
       "When we went out, it was raining",
       "It was raining when we went outside",
       "It was raining when we came out"
-     ]
+     ],
+     "why": "Дощ — it, один, і це минуле, тому was. Were — про кількох. Did не дружить з -ing."
     },
     {
      "id": "pastcont3",
@@ -4789,7 +4988,8 @@ const CONTENT = {
      ],
      "alt": [
       "They did not listen"
-     ]
+     ],
+     "why": "Were not + дія з -ing: listening. Після were просту дію не ставлять."
     },
     {
      "id": "pastcont4",
@@ -4812,7 +5012,8 @@ const CONTENT = {
       "While I was cooking, he watched a movie",
       "While I cooked, he watched a movie",
       "When I was cooking, he was watching a movie"
-     ]
+     ],
+     "why": "While — «поки», після нього дія, що тривала. During теж «під час», але просить предмет: during the film. For — «протягом»."
     },
     {
      "id": "pastcont5",
@@ -4833,7 +5034,8 @@ const CONTENT = {
       "While I was walking home, I saw him",
       "I was on my way home when I saw him",
       "I was on my way home and saw him"
-     ]
+     ],
+     "why": "Ішов — тривало, побачив — одна мить. Мить кажуть простим минулим: saw. Seen саме не ходить."
     },
     {
      "id": "pastcont6",
@@ -4848,7 +5050,8 @@ const CONTENT = {
      "alt": [
       "Did she cry",
       "Has she been crying"
-     ]
+     ],
+     "why": "Was на початку, отже дія з -ing: crying. Проста форма cry пішла б з did."
     },
     {
      "id": "pastcont7",
@@ -4862,7 +5065,8 @@ const CONTENT = {
      ],
      "alt": [
       "We were just speaking about you"
-     ]
+     ],
+     "why": "Were + talking: саме цієї миті говорили. Just стоїть посередині й нічого не міняє."
     },
     {
      "id": "pastcont8",
@@ -4883,7 +5087,8 @@ const CONTENT = {
       "I was having breakfast at seven o'clock.",
       "I was eating breakfast at seven o'clock",
       "I had breakfast at seven o'clock"
-     ]
+     ],
+     "why": "О сьомій дія тривала: was + having. Had — без was."
     },
     {
      "id": "pastcont9",
@@ -4902,7 +5107,8 @@ const CONTENT = {
       "When he was skiing, he broke his leg",
       "He broke his leg skiing",
       "He broke his leg when skiing"
-     ]
+     ],
+     "why": "Зламав — одна мить посеред довгої дії. Мить — просте минуле: broke. Катання тривало, тому там was skiing."
     },
     {
      "id": "pastcont10",
@@ -4921,7 +5127,8 @@ const CONTENT = {
       "They were arguing when I walked in",
       "They were quarrelling when I came in",
       "They were quarreling when I came in"
-     ]
+     ],
+     "why": "They — вони, кілька, минуле — were. Was — про одного. Arguing з -ing просить саме were, а не did."
     },
     {
      "id": "pastcont11",
@@ -4937,7 +5144,8 @@ const CONTENT = {
       "I was not asleep, I was thinking",
       "I did not sleep, I was thinking",
       "I was thinking, I was not sleeping"
-     ]
+     ],
+     "why": "Was + -ing в обох половинах: sleeping, thinking. Одна дія проти іншої, обидві тривали."
     },
     {
      "id": "pastcont12",
@@ -4951,7 +5159,8 @@ const CONTENT = {
      ],
      "alt": [
       "Where were you going yesterday evening"
-     ]
+     ],
+     "why": "Were you + дія з -ing: going. Went не ходить після were."
     },
     {
      "id": "pastcont13",
@@ -4968,7 +5177,8 @@ const CONTENT = {
       "The birds were singing and the sun was shining",
       "The sun shone and the birds sang",
       "The sun was shining and the birds sang"
-     ]
+     ],
+     "why": "Was + shining: сонце світило, це тривало. Після was дія з -ing."
     }
    ]
   },
@@ -5097,7 +5307,8 @@ const CONTENT = {
       "I used to work at the railway",
       "I once worked on the railway",
       "I worked on the railway before"
-     ]
+     ],
+     "why": "«Раніше робив, тепер ні» — used to + проста дія. Am used to — зовсім інше: «я звик»."
     },
     {
      "id": "usedto1",
@@ -5115,7 +5326,8 @@ const CONTENT = {
       "We used to live next door",
       "We used to live close to each other",
       "We lived nearby before"
-     ]
+     ],
+     "why": "Після used to («раніше») дія проста: live. -ing буває лише після be used to, «звик»."
     },
     {
      "id": "usedto2",
@@ -5130,7 +5342,8 @@ const CONTENT = {
      "alt": [
       "She smoked before",
       "She used to be a smoker"
-     ]
+     ],
+     "why": "Used to + проста дія: smoke. «Раніше курила, тепер ні»."
     },
     {
      "id": "usedto3",
@@ -5146,7 +5359,8 @@ const CONTENT = {
       "Did you play football before",
       "Did you use to play soccer",
       "Have you played football before"
-     ]
+     ],
+     "why": "Did уже показує минуле, тому used втрачає d: use to. Те саме, що did go, а не did went."
     },
     {
      "id": "usedto4",
@@ -5164,7 +5378,8 @@ const CONTENT = {
       "I have got used to getting up early",
       "I got used to waking up early",
       "I have got used to waking up early"
-     ]
+     ],
+     "why": "Am used to — «я звик до». Після нього дія з -ing: getting. А used to без am — «раніше», і там дія проста."
     },
     {
      "id": "usedto5",
@@ -5183,7 +5398,8 @@ const CONTENT = {
       "There was a cinema here once",
       "There was once a cinema here",
       "Here there used to be a cinema"
-     ]
+     ],
+     "why": "There used to be — «раніше був». Після used to «є» має форму be."
     },
     {
      "id": "usedto6",
@@ -5198,7 +5414,8 @@ const CONTENT = {
      "alt": [
       "He never used to drink coffee",
       "He did not drink coffee before"
-     ]
+     ],
+     "why": "Did not забирає минуле собі, тому use to, без d."
     },
     {
      "id": "usedto7",
@@ -5213,7 +5430,8 @@ const CONTENT = {
      "alt": [
       "I just cannot get used to the cold",
       "I still cannot get used to the cold"
-     ]
+     ],
+     "why": "«Звикнути» — get used to. Після cannot дія проста: get. Used лишається з d, бо тут воно означає «звиклий»."
     },
     {
      "id": "usedto8",
@@ -5229,7 +5447,8 @@ const CONTENT = {
       "I was afraid of dogs before",
       "I used to be scared of dogs",
       "I was scared of dogs before"
-     ]
+     ],
+     "why": "Used to + проста форма. Для «є» це be: used to be afraid."
     },
     {
      "id": "usedto9",
@@ -5245,7 +5464,8 @@ const CONTENT = {
       "She got used to working at night",
       "She has got used to working at night",
       "She is used to working nights"
-     ]
+     ],
+     "why": "Is used to — «вона звикла». Тут після to дія з -ing: working. Підказка — is перед used."
     },
     {
      "id": "usedto10",
@@ -5260,7 +5480,8 @@ const CONTENT = {
      "alt": [
       "Where did you live before",
       "Where were you living before"
-     ]
+     ],
+     "why": "Did вже є, тому use to, без d. Порядок: де + did + ти + use to + жив."
     },
     {
      "id": "usedto11",
@@ -5275,7 +5496,8 @@ const CONTENT = {
      "alt": [
       "We used to meet every day",
       "We saw each other every day before"
-     ]
+     ],
+     "why": "Used to + проста дія: see. «Раніше бачились щодня»."
     },
     {
      "id": "usedto12",
@@ -5294,7 +5516,8 @@ const CONTENT = {
       "You will be used to it soon",
       "You will soon get used to this",
       "You will get used to this soon"
-     ]
+     ],
+     "why": "Will + проста дія: get. Get used to — «звикнути»."
     },
     {
      "id": "usedto13",
@@ -5310,7 +5533,8 @@ const CONTENT = {
       "He used to play guitar",
       "He played the guitar before",
       "He played guitar before"
-     ]
+     ],
+     "why": "Used to + проста дія: play. «Раніше грав». Без -ing, бо перед used нема is."
     }
    ]
   },
@@ -5428,7 +5652,8 @@ const CONTENT = {
       "This is the boy that helped me",
       "He is the guy that helped me",
       "This is the man who helped me"
-     ]
+     ],
+     "why": "«Який» про людину — who. Which — про речі, whose — «чий», what так не вживають."
     },
     {
      "id": "relative1",
@@ -5451,7 +5676,8 @@ const CONTENT = {
       "The movie which I saw was boring",
       "The movie I watched was boring",
       "The movie that I watched was boring"
-     ]
+     ],
+     "why": "The film I saw — «фільм, який я бачив»; слово «який» можна викинути. Дія звичайна, минула: saw. Seen саме не ходить."
     },
     {
      "id": "relative2",
@@ -5469,7 +5695,8 @@ const CONTENT = {
       "This is the city I was born in",
       "This is the city in which I was born",
       "This is the town I was born in"
-     ]
+     ],
+     "why": "«Де» про місце — where: місто, де я народився. Which замінює саму річ, а тут треба «в якому»."
     },
     {
      "id": "relative3",
@@ -5486,7 +5713,8 @@ const CONTENT = {
       "I know someone whose son lives in Prague",
       "I know somebody whose son lives in Prague",
       "I know the man whose son lives in Prague"
-     ]
+     ],
+     "why": "Whose — «чий»: чий син живе. Who's — це who is, «хто є», лише звучить так само."
     },
     {
      "id": "relative4",
@@ -5504,7 +5732,8 @@ const CONTENT = {
       "All that I need is some rest",
       "Everything I need is rest",
       "The only thing I need is rest"
-     ]
+     ],
+     "why": "Need роблю я, тому без s: all I need — «усе, що мені треба». Is далі стосується вже слова all."
     },
     {
      "id": "relative5",
@@ -5523,7 +5752,8 @@ const CONTENT = {
       "The book that you gave me is wonderful",
       "The book you gave me is excellent",
       "The book you gave me is amazing"
-     ]
+     ],
+     "why": "The book you gave me — «книжка, яку ти дав». Дав — минуле: gave. Given саме не ходить."
     },
     {
      "id": "relative6",
@@ -5541,7 +5771,8 @@ const CONTENT = {
       "The people that live here are very friendly",
       "The people living here are very friendly",
       "People living here are very friendly"
-     ]
+     ],
+     "why": "Люди — who. Which — про речі. People тут кілька, тому live без s."
     },
     {
      "id": "relative7",
@@ -5558,7 +5789,8 @@ const CONTENT = {
       "This is the key that opens this door",
       "This is the key which opens this door",
       "Here is the key to this door"
-     ]
+     ],
+     "why": "Ключ — річ, тому that (або which). Who — лише про людей, what після предмета не ставлять."
     },
     {
      "id": "relative8",
@@ -5575,7 +5807,8 @@ const CONTENT = {
       "The woman living next door is a doctor",
       "The woman who lives nearby is a doctor",
       "The woman that lives nearby is a doctor"
-     ]
+     ],
+     "why": "Жінка — людина, тому who. Which — про речі, whose — «чия»."
     },
     {
      "id": "relative9",
@@ -5590,7 +5823,8 @@ const CONTENT = {
      "alt": [
       "That is what I need",
       "It is what I need"
-     ]
+     ],
+     "why": "What — «те, що», два слова в одному. That просило б перед собою предмет: the thing that I need."
     },
     {
      "id": "relative10",
@@ -5608,7 +5842,8 @@ const CONTENT = {
       "I am looking for work that I can do from home",
       "I am looking for work I can do from home",
       "I am looking for a job that can be done from home"
-     ]
+     ],
+     "why": "Робота — річ, перед нами предмет job, тому that. What не ставлять після предмета, where не підходить: роблю її саму."
     },
     {
      "id": "relative11",
@@ -5625,7 +5860,8 @@ const CONTENT = {
       "The restaurant where we ate is closed",
       "The restaurant we ate at has closed",
       "The restaurant we ate in has closed"
-     ]
+     ],
+     "why": "Ресторан, де їли, — місце, тому where. Which замінило б саму річ: which we liked."
     },
     {
      "id": "relative12",
@@ -5641,7 +5877,8 @@ const CONTENT = {
       "Do you remember the day we met",
       "Do you remember the day that we met",
       "Do you remember the day we first met"
-     ]
+     ],
+     "why": "День, коли — when. Where — про місце. What після предмета не ставлять."
     },
     {
      "id": "relative13",
@@ -5663,7 +5900,8 @@ const CONTENT = {
       "This is a friend whom I trust",
       "This is the friend I trust",
       "This is the friend that I trust"
-     ]
+     ],
+     "why": "A friend I trust — «друг, якому я довіряю». Слово friend уже сказане, тому him удруге не треба."
     }
    ]
   },
@@ -5793,7 +6031,8 @@ const CONTENT = {
       "much",
       "so much"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Too — «надто»: too late, надто пізно. Стоїть перед словом. Enough — «досить», much сюди не пасує."
     },
     {
      "id": "quantwords1",
@@ -5805,7 +6044,8 @@ const CONTENT = {
       "so",
       "such"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Enough після «який» стає позаду: strong enough, «досить сильний». Too й so стояли б перед strong."
     },
     {
      "id": "quantwords2",
@@ -5819,7 +6059,8 @@ const CONTENT = {
      ],
      "alt": [
       "We have got enough money"
-     ]
+     ],
+     "why": "Перед предметом enough стоїть спереду: enough money, «досить грошей». Too просило б ще much: too much money."
     },
     {
      "id": "quantwords3",
@@ -5838,7 +6079,8 @@ const CONTENT = {
       "This was such a good day",
       "It was such a lovely day",
       "It was such a great day"
-     ]
+     ],
+     "why": "Such — коли далі є предмет: such a good day. So — коли предмета нема: so good."
     },
     {
      "id": "quantwords4",
@@ -5852,7 +6094,8 @@ const CONTENT = {
      ],
      "alt": [
       "I got so tired"
-     ]
+     ],
+     "why": "Далі лише «який», без предмета, тому so: so tired. Such просить предмет: such a day."
     },
     {
      "id": "quantwords5",
@@ -5868,7 +6111,8 @@ const CONTENT = {
       "There are too many people",
       "Here there are too many people",
       "It is too crowded here"
-     ]
+     ],
+     "why": "Людей рахують, тому too many. Too much — для того, що не рахують: too much work."
     },
     {
      "id": "quantwords6",
@@ -5882,7 +6126,8 @@ const CONTENT = {
      ],
      "alt": [
       "The coffee is too hot to drink"
-     ]
+     ],
+     "why": "Too hot to drink — «надто гаряча, щоб пити». «Щоб» перед дією тут — to."
     },
     {
      "id": "quantwords7",
@@ -5902,7 +6147,8 @@ const CONTENT = {
       "He speaks so fast that I do not understand him",
       "He speaks so fast that I cannot understand him",
       "He talks so fast that I cannot understand"
-     ]
+     ],
+     "why": "So … that — «так …, що». Далі «швидко», без предмета, тому so. Too потребувало б to, а such — предмета."
     },
     {
      "id": "quantwords8",
@@ -5917,7 +6163,8 @@ const CONTENT = {
      "alt": [
       "You drive too fast",
       "You are going too fast"
-     ]
+     ],
+     "why": "Too fast — «надто швидко». Enough стояло б після: fast enough. Very much перед fast не кажуть."
     },
     {
      "id": "quantwords9",
@@ -5932,7 +6179,8 @@ const CONTENT = {
      "alt": [
       "She is old enough to make decisions",
       "She is mature enough to decide"
-     ]
+     ],
+     "why": "Enough стає після «який»: old enough, «досить доросла». Перед ним — помилка, хоч українською саме так."
     },
     {
      "id": "quantwords10",
@@ -5947,7 +6195,8 @@ const CONTENT = {
      "alt": [
       "That was so funny",
       "This was so funny"
-     ]
+     ],
+     "why": "Далі «смішно», предмета нема, тому so. Such a просило б предмет: such a funny film."
     },
     {
      "id": "quantwords11",
@@ -5962,7 +6211,8 @@ const CONTENT = {
      "alt": [
       "He has got too much work",
       "He has too much work to do"
-     ]
+     ],
+     "why": "Work поштучно не рахують, тому too much. Many — для поштучного."
     },
     {
      "id": "quantwords12",
@@ -5976,7 +6226,8 @@ const CONTENT = {
      ],
      "alt": [
       "This is such a long day"
-     ]
+     ],
+     "why": "Далі є предмет — day, він один, тому such a. So a не буває: so — лише перед «який» без предмета."
     },
     {
      "id": "quantwords13",
@@ -5992,7 +6243,8 @@ const CONTENT = {
       "There is not enough light",
       "Here there is not enough light",
       "It is not light enough here"
-     ]
+     ],
+     "why": "Перед предметом light — enough: «досить світла». Many — лише для поштучного."
     }
    ]
   },
@@ -6108,7 +6360,8 @@ const CONTENT = {
       "If I had the money, I would travel",
       "I would travel if I had money",
       "I would travel if I had the money"
-     ]
+     ],
+     "why": "Вигадуємо те, чого нема, — після if беремо минулу форму: had. Would живе в другій половині, після if його не ставлять."
     },
     {
      "id": "second1",
@@ -6127,7 +6380,8 @@ const CONTENT = {
       "In your place, I would rest",
       "If I were you, I would get some rest",
       "If I were you, I would have a rest"
-     ]
+     ],
+     "why": "«На твоєму місці» — if I were you. У вигаданому кажуть were навіть про себе. Запам'ятай цілим."
     },
     {
      "id": "second2",
@@ -6142,7 +6396,8 @@ const CONTENT = {
      "alt": [
       "If you won a million, what would you do",
       "What would you do if you won one million"
-     ]
+     ],
+     "why": "Мільйон вигаданий, тому після if минула форма: won. Would уже стоїть у питанні, вдруге після if не треба."
     },
     {
      "id": "second3",
@@ -6163,7 +6418,8 @@ const CONTENT = {
       "If he had known, he would have told us",
       "If he had known, he would have told me",
       "If he had known, he would have said"
-     ]
+     ],
+     "why": "Він не знає, ми вигадуємо, тому минула форма: knew. Would — лише в другій половині: he would tell."
     },
     {
      "id": "second4",
@@ -6179,7 +6435,8 @@ const CONTENT = {
       "I would live by the ocean if I could",
       "If I could, I would live near the ocean",
       "If I could, I would live by the ocean"
-     ]
+     ],
+     "why": "Після if вигадане — минула форма. Від can це could: «якби міг»."
     },
     {
      "id": "second5",
@@ -6197,7 +6454,8 @@ const CONTENT = {
       "If it was not for the rain, we would go for a walk",
       "If it were not raining, we would be walking",
       "If it were not for the rain, we would be walking"
-     ]
+     ],
+     "why": "Вигаданий наслідок — would + проста дія: would go. Will — про те, що справді може статись, а дощ іде вже зараз."
     },
     {
      "id": "second6",
@@ -6213,7 +6471,8 @@ const CONTENT = {
       "If you asked, she would agree",
       "She would have agreed if you had asked",
       "If you had asked, she would have agreed"
-     ]
+     ],
+     "why": "Після if — минула форма: asked. «Погодилась би» — would agree, воно вже є в першій половині."
     },
     {
      "id": "second7",
@@ -6231,7 +6490,8 @@ const CONTENT = {
       "If I was not working, I would be bored",
       "If I did not work, I would get bored",
       "I would get bored if I did not work"
-     ]
+     ],
+     "why": "Вигадане після if — минуле, тож заперечення did not. Would not — лише у половині з наслідком."
     },
     {
      "id": "second8",
@@ -6247,7 +6507,8 @@ const CONTENT = {
       "If I was rich, I would buy a boat",
       "I would buy a boat if I were rich",
       "I would buy a boat if I was rich"
-     ]
+     ],
+     "why": "«Купив би» — would + проста дія: would buy. Will buy — коли це справді станеться."
     },
     {
      "id": "second9",
@@ -6263,7 +6524,8 @@ const CONTENT = {
       "If you could choose, where would you live",
       "Where would you live if you had a choice",
       "Where would you live if you had the choice"
-     ]
+     ],
+     "why": "«Де б ти жив» — вигадане, тому would. Will питало б про справжній план."
     },
     {
      "id": "second10",
@@ -6280,7 +6542,8 @@ const CONTENT = {
       "If I spoke fluent English, I would move",
       "I would move if I spoke fluent English",
       "If I were fluent in English, I would move"
-     ]
+     ],
+     "why": "Після if вигадане — минула форма: spoke. Would move — у другій половині."
     },
     {
      "id": "second11",
@@ -6297,7 +6560,8 @@ const CONTENT = {
       "He would help if he had the time",
       "He would have helped if he had had time",
       "If he had had time, he would have helped"
-     ]
+     ],
+     "why": "Після if — минула форма: had. Часу насправді нема. Would стоїть у першій половині: would help."
     },
     {
      "id": "second12",
@@ -6311,7 +6575,8 @@ const CONTENT = {
      ],
      "alt": [
       "You would feel better if you did not smoke"
-     ]
+     ],
+     "why": "Після would дія проста: feel. Минула форма лише після if: did not smoke."
     },
     {
      "id": "second13",
@@ -6326,7 +6591,8 @@ const CONTENT = {
      "alt": [
       "I would not do this",
       "I would not do it"
-     ]
+     ],
+     "why": "Після would (і would not) дія проста: do. Без to, без -ing."
     }
    ]
   },
@@ -6461,7 +6727,8 @@ const CONTENT = {
       "Someone stole the car",
       "Somebody stole the car",
       "They stole the car"
-     ]
+     ],
+     "why": "Машину вкрали: вона сама нічого не робила. Тоді «є» + особлива форма: was stolen. Stole — «вкрав», коли кажуть, хто."
     },
     {
      "id": "passive1",
@@ -6477,7 +6744,8 @@ const CONTENT = {
       "This is made in Italy",
       "It was made in Italy",
       "This was made in Italy"
-     ]
+     ],
+     "why": "«Зроблено» — is made. Make після is не ставлять: воно каже, хто робить."
     },
     {
      "id": "passive2",
@@ -6492,7 +6760,8 @@ const CONTENT = {
      "alt": [
       "My friend wrote this book",
       "This book was written by a friend of mine"
-     ]
+     ],
+     "why": "«Ким» — by: written by my friend. With — «чим» або «з ким», from — «звідки»."
     },
     {
      "id": "passive3",
@@ -6509,7 +6778,8 @@ const CONTENT = {
       "The flight was canceled",
       "The flight has been canceled",
       "The flight was canceled."
-     ]
+     ],
+     "why": "Рейс один, минуле: was + cancelled. Has просило б been, а did — просту дію й того, хто скасував."
     },
     {
      "id": "passive4",
@@ -6524,7 +6794,8 @@ const CONTENT = {
      "alt": [
       "Tomorrow the money will be sent",
       "They will send the money tomorrow"
-     ]
+     ],
+     "why": "Після will «є» має форму be: will be sent, «буде відправлено»."
     },
     {
      "id": "passive5",
@@ -6542,7 +6813,8 @@ const CONTENT = {
       "I have been invited to the wedding",
       "They invited me to a wedding",
       "They invited me to the wedding"
-     ]
+     ],
+     "why": "Мене запросили: was + invited. Форма на -ed, бо запрошував не я."
     },
     {
      "id": "passive6",
@@ -6559,7 +6831,8 @@ const CONTENT = {
       "People speak English here",
       "Here they speak English",
       "Here English is spoken"
-     ]
+     ],
+     "why": "«Говорять» без того, хто саме: is spoken. Spoke — «говорив», коли відомо хто."
     },
     {
      "id": "passive7",
@@ -6577,7 +6850,8 @@ const CONTENT = {
       "They have not cleaned the room yet",
       "The room still has not been cleaned",
       "The room is not cleaned yet"
-     ]
+     ],
+     "why": "Has + been + особлива форма: «ще не прибрали». Після has «бути» — це been."
     },
     {
      "id": "passive8",
@@ -6598,7 +6872,8 @@ const CONTENT = {
       "Last month the apartment was sold",
       "They sold the apartment last month",
       "Last month they sold the apartment"
-     ]
+     ],
+     "why": "Sell має свою форму: sold. Selled не існує. Was sold — «була продана»."
     },
     {
      "id": "passive9",
@@ -6615,7 +6890,8 @@ const CONTENT = {
       "Does coffee grow here? No, it is brought here",
       "Is coffee grown here? No, it is brought here",
       "Does coffee grow here? No, they import it"
-     ]
+     ],
+     "why": "Її привозять, вона сама не їде: is imported. Після is — форма на -ed."
     },
     {
      "id": "passive10",
@@ -6633,7 +6909,8 @@ const CONTENT = {
       "They have not asked me yet",
       "Nobody has asked me yet",
       "I still have not been asked"
-     ]
+     ],
+     "why": "Have not been + особлива форма: asked. Asking означало б, що питав ти сам."
     },
     {
      "id": "passive11",
@@ -6657,7 +6934,8 @@ const CONTENT = {
       "The door opens at eight o'clock",
       "They open the doors at eight o'clock",
       "They open the door at eight o'clock"
-     ]
+     ],
+     "why": "Дверей кілька — are, і їх відчиняють: are opened. Is — про одне, а be саме, без will чи must, не ходить."
     },
     {
      "id": "passive12",
@@ -6673,7 +6951,8 @@ const CONTENT = {
       "We have been warned about the storm",
       "They warned us about the storm",
       "We were warned about a storm"
-     ]
+     ],
+     "why": "We — кілька, минуле — were. Warned — «попереджені», нас хтось попередив."
     },
     {
      "id": "passive13",
@@ -6692,7 +6971,8 @@ const CONTENT = {
       "We must solve the problem",
       "We need to solve the problem",
       "We have to solve the problem"
-     ]
+     ],
+     "why": "Після must «є» має форму be: must be solved, «має бути вирішена». Solve само — це коли хтось вирішує."
     }
    ]
   },
@@ -6830,7 +7110,8 @@ const CONTENT = {
       "I like to cook",
       "I love cooking",
       "I love to cook"
-     ]
+     ],
+     "why": "Після enjoy дія завжди з -ing: enjoy cooking. Після одних слів іде -ing, після інших — to; enjoy з перших."
     },
     {
      "id": "gerund1",
@@ -6844,7 +7125,8 @@ const CONTENT = {
      ],
      "alt": [
       "I have decided to stay"
-     ]
+     ],
+     "why": "Після decide — to: decided to stay. Так кажуть про рішення й плани: want to, hope to, plan to."
     },
     {
      "id": "gerund2",
@@ -6862,7 +7144,8 @@ const CONTENT = {
       "He gave up smoking",
       "He has quit smoking",
       "He has given up smoking"
-     ]
+     ],
+     "why": "Stop + -ing — «кинути робити»: stopped smoking. Stopped to smoke — навпаки: зупинився, щоб закурити."
     },
     {
      "id": "gerund3",
@@ -6879,7 +7162,8 @@ const CONTENT = {
       "She speaks well in public, but she is afraid",
       "She is good at speaking in public, but she is scared",
       "She speaks well in public, but she is scared"
-     ]
+     ],
+     "why": "Після маленьких слів at, in, of, for, without дія лише з -ing: good at speaking."
     },
     {
      "id": "gerund4",
@@ -6895,7 +7179,8 @@ const CONTENT = {
       "Would you mind opening the window",
       "Do you mind opening a window",
       "Would you mind opening a window"
-     ]
+     ],
+     "why": "Після mind — -ing: do you mind opening, «чи не проти відчинити». To після mind не буває."
     },
     {
      "id": "gerund5",
@@ -6911,7 +7196,8 @@ const CONTENT = {
       "I hope I will see you soon",
       "I hope that I will see you soon",
       "I hope I see you soon"
-     ]
+     ],
+     "why": "Після hope — to: hope to see. Це про майбутнє, як і want to, plan to."
     },
     {
      "id": "gerund6",
@@ -6929,7 +7215,8 @@ const CONTENT = {
       "Avoid playing while tired",
       "Avoid playing while you are tired",
       "Do not play when you are tired"
-     ]
+     ],
+     "why": "Після avoid («уникати») — -ing: avoid playing."
     },
     {
      "id": "gerund7",
@@ -6945,7 +7232,8 @@ const CONTENT = {
       "Thanks for helping me",
       "Thank you for your help",
       "Thanks for your help"
-     ]
+     ],
+     "why": "For — маленьке слово, після таких дія з -ing: thank you for helping."
     },
     {
      "id": "gerund8",
@@ -6959,7 +7247,8 @@ const CONTENT = {
      ],
      "alt": [
       "I cannot afford a car"
-     ]
+     ],
+     "why": "Після afford («дозволити собі») — to: afford to buy."
     },
     {
      "id": "gerund9",
@@ -6977,7 +7266,8 @@ const CONTENT = {
       "She has finished reading a book",
       "She finished the book",
       "She has finished the book"
-     ]
+     ],
+     "why": "Після finish — -ing: finished reading. Як і з enjoy та stop."
     },
     {
      "id": "gerund10",
@@ -6991,7 +7281,8 @@ const CONTENT = {
      ],
      "alt": [
       "He has agreed to help me"
-     ]
+     ],
+     "why": "Після agree («погодитись») — to: agreed to help. Як decide й hope."
     },
     {
      "id": "gerund11",
@@ -7009,7 +7300,8 @@ const CONTENT = {
       "I miss walks along the sea",
       "I miss walking near the sea",
       "I miss my walks by the sea"
-     ]
+     ],
+     "why": "Після miss («сумувати за») — -ing: miss walking."
     },
     {
      "id": "gerund12",
@@ -7024,7 +7316,8 @@ const CONTENT = {
      "alt": [
       "She left without saying bye",
       "She went away without saying goodbye"
-     ]
+     ],
+     "why": "Without («без») — маленьке слово, після нього дія з -ing: without saying."
     },
     {
      "id": "gerund13",
@@ -7042,7 +7335,8 @@ const CONTENT = {
       "That is hard to explain",
       "It is hard to explain it",
       "This is difficult to explain"
-     ]
+     ],
+     "why": "It is hard + to: «важко пояснити». Після «легко, важко, приємно» дія йде з to."
     }
    ]
   },
@@ -7171,7 +7465,8 @@ const CONTENT = {
      "alt": [
       "He said that he was busy",
       "He said he is busy"
-     ]
+     ],
+     "why": "Переказуєш чужі слова — час відступає на крок назад: він сказав «I am busy», а ти кажеш he was busy."
     },
     {
      "id": "reported1",
@@ -7189,7 +7484,8 @@ const CONTENT = {
       "She told me she was going to come",
       "She told me she will come",
       "She told me that she will come"
-     ]
+     ],
+     "why": "Tell — «сказати комусь», і одразу хто: told me. Said одразу з людиною не ставлять: треба said to me."
     },
     {
      "id": "reported2",
@@ -7205,7 +7501,8 @@ const CONTENT = {
       "He asked me where I lived",
       "He asked where I live",
       "He asked me where I live"
-     ]
+     ],
+     "why": "Переказане питання — вже не питання: порядок звичайний, where I lived, і без did."
     },
     {
      "id": "reported3",
@@ -7223,7 +7520,8 @@ const CONTENT = {
       "They said that they cannot help",
       "They told me they could not help",
       "They said they were not able to help"
-     ]
+     ],
+     "why": "Can у переказі стає could: «we cannot» перетворюється на they could not."
     },
     {
      "id": "reported4",
@@ -7235,7 +7533,8 @@ const CONTENT = {
       "waiting",
       "that wait"
      ],
-     "alt": []
+     "alt": [],
+     "why": "Попросити когось щось зробити: ask + кого + to + дія. Asked me to wait."
     },
     {
      "id": "reported5",
@@ -7250,7 +7549,8 @@ const CONTENT = {
      "alt": [
       "He said not to worry",
       "He told me to not worry"
-     ]
+     ],
+     "why": "Попросити НЕ робити: not to + дія. Not стоїть перед to."
     },
     {
      "id": "reported6",
@@ -7266,7 +7566,8 @@ const CONTENT = {
       "I thought that you were sleeping",
       "I thought you were asleep",
       "I thought that you were asleep"
-     ]
+     ],
+     "why": "Після I thought час теж відступає: are стає were. You завжди з were."
     },
     {
      "id": "reported7",
@@ -7284,7 +7585,8 @@ const CONTENT = {
       "She asked me whether I was hungry",
       "She asked if I am hungry",
       "She asked me if I am hungry"
-     ]
+     ],
+     "why": "«Чи» в переказаному питанні — if. That — «що», для звичайних речень, а do тут не потрібне."
     },
     {
      "id": "reported8",
@@ -7302,7 +7604,8 @@ const CONTENT = {
       "He said he has already eaten",
       "He said that he has already eaten",
       "He said he already ate"
-     ]
+     ],
+     "why": "Сталось ще раніше, ніж він сказав: had + особлива форма. «I have eaten» у переказі — he had eaten."
     },
     {
      "id": "reported9",
@@ -7320,7 +7623,8 @@ const CONTENT = {
       "She said that she called me",
       "She said she had phoned me",
       "She told me she had called me"
-     ]
+     ],
+     "why": "Had + особлива форма: called. Дзвонила раніше, ніж сказала про це."
     },
     {
      "id": "reported10",
@@ -7335,7 +7639,8 @@ const CONTENT = {
      "alt": [
       "The doctor told me to quit smoking",
       "The doctor told me to give up smoking"
-     ]
+     ],
+     "why": "Сказав кому — tell: told me to stop. Said me не кажуть."
     },
     {
      "id": "reported11",
@@ -7352,7 +7657,8 @@ const CONTENT = {
       "I asked how much it costs",
       "I asked how much that cost",
       "I asked how much this cost"
-     ]
+     ],
+     "why": "Переказане питання має звичайний порядок: how much it cost. Did уже не потрібне."
     },
     {
      "id": "reported12",
@@ -7371,7 +7677,8 @@ const CONTENT = {
       "He promised he would phone",
       "He promised he will call",
       "He promised that he will call"
-     ]
+     ],
+     "why": "Will у переказі стає would: «I will call» перетворюється на he would call."
     },
     {
      "id": "reported13",
@@ -7389,7 +7696,8 @@ const CONTENT = {
       "They asked us whether we were married",
       "They asked if we are married",
       "They asked whether we are married"
-     ]
+     ],
+     "why": "Час відступає: are стає were. We — кілька, тому were, а не was."
     }
    ]
   },
@@ -7513,7 +7821,8 @@ const CONTENT = {
       "If I had known then, I would have stayed",
       "I would have stayed if I had known then",
       "I would have stayed then if I had known"
-     ]
+     ],
+     "why": "Шкодуємо про минуле, якого не змінити: if I had + особлива форма. Know — known. Knew після had не ставлять."
     },
     {
      "id": "third1",
@@ -7531,7 +7840,8 @@ const CONTENT = {
       "If you had called then, I would have come",
       "I would have come if you had called then",
       "I would have come then if you had called"
-     ]
+     ],
+     "why": "«Прийшов би» (але вже ні) — would have + особлива форма: come. Come тут таке саме, як і просте."
     },
     {
      "id": "third2",
@@ -7548,7 +7858,8 @@ const CONTENT = {
       "I should have left sooner",
       "I had to leave earlier",
       "I needed to leave earlier"
-     ]
+     ],
+     "why": "«Треба було піти» — should have + особлива форма: left. Should left без have не буває."
     },
     {
      "id": "third3",
@@ -7578,7 +7889,8 @@ const CONTENT = {
       "If there had been no traffic jam then, we would have made it",
       "If there had not been a traffic jam, we would have made it then",
       "If there had not been a traffic jam then, we would have made it"
-     ]
+     ],
+     "why": "Після if про нездійснене минуле — had been. Would після if не ставлять."
     },
     {
      "id": "third4",
@@ -7592,7 +7904,8 @@ const CONTENT = {
      ],
      "alt": [
       "You might have told me"
-     ]
+     ],
+     "why": "Could have + особлива форма: tell — told. «Міг сказати, але не сказав»."
     },
     {
      "id": "third5",
@@ -7606,7 +7919,8 @@ const CONTENT = {
      ],
      "alt": [
       "She would not have agreed then"
-     ]
+     ],
+     "why": "Would not have + особлива форма: agreed."
     },
     {
      "id": "third6",
@@ -7630,7 +7944,8 @@ const CONTENT = {
       "What would you have done in my shoes then",
       "What would you have done if you were me then",
       "What would you have done then if you were me"
-     ]
+     ],
+     "why": "Would have + особлива форма: do — done. Did після have не ходить."
     },
     {
      "id": "third7",
@@ -7647,7 +7962,8 @@ const CONTENT = {
       "I should not have drunk that much coffee",
       "I should not have had that much coffee",
       "You should not have drunk so much coffee"
-     ]
+     ],
+     "why": "«Не треба було пити» — should not have + drunk. Drank — просте минуле, воно без have."
     },
     {
      "id": "third8",
@@ -7665,7 +7981,8 @@ const CONTENT = {
       "If he had slept more then, he would have won",
       "He would have won if he had slept more then",
       "He would have won then if he had slept more"
-     ]
+     ],
+     "why": "If he had + особлива форма: sleep — slept."
     },
     {
      "id": "third9",
@@ -7689,7 +8006,8 @@ const CONTENT = {
       "If I had had the money then, I would have bought it",
       "If I had had money, I would have bought it then",
       "If I had had money then, I would have bought it"
-     ]
+     ],
+     "why": "Would have + особлива форма: buy — bought."
     },
     {
      "id": "third10",
@@ -7703,7 +8021,8 @@ const CONTENT = {
      ],
      "alt": [
       "We should not have come here"
-     ]
+     ],
+     "why": "Should not have + особлива форма від come — теж come. Came після have не ставлять."
     },
     {
      "id": "third11",
@@ -7721,7 +8040,8 @@ const CONTENT = {
       "If I had not been late then, I would have met her",
       "I would have met her if I had not been late then",
       "I would have met her then if I had not been late"
-     ]
+     ],
+     "why": "Had not + особлива форма від «бути» — been. Was після had не буває."
     },
     {
      "id": "third12",
@@ -7737,7 +8057,8 @@ const CONTENT = {
       "He might have won",
       "He could have won then",
       "He might have won then"
-     ]
+     ],
+     "why": "Could have + особлива форма: win — won. «Міг виграти, але не виграв»."
     },
     {
      "id": "third13",
@@ -7761,7 +8082,8 @@ const CONTENT = {
       "If you had been listening then, you would have understood",
       "You would have understood if you had been listening then",
       "You would have understood then if you had been listening"
-     ]
+     ],
+     "why": "Would have + особлива форма: understand — understood."
     }
    ]
   },
@@ -7902,7 +8224,8 @@ const CONTENT = {
       "Never give up",
       "Do not give in",
       "Do not quit"
-     ]
+     ],
+     "why": "Give up — «здаватись». Маленьке слово міняє значення дії, тому вчи парою: give up. Give out — «роздавати»."
     },
     {
      "id": "phrasal1",
@@ -7918,7 +8241,8 @@ const CONTENT = {
       "Please turn it off",
       "Switch it off, please",
       "Please switch it off"
-     ]
+     ],
+     "why": "Turn off — «вимкнути». Turn on — навпаки, «ввімкнути». Turn up — «зробити гучніше»."
     },
     {
      "id": "phrasal2",
@@ -7937,7 +8261,8 @@ const CONTENT = {
       "I will pick you up at six o'clock.",
       "I am going to pick you up at six o'clock",
       "I will collect you at six o'clock"
-     ]
+     ],
+     "why": "Pick up — «забрати, заїхати по когось». Pick out — «вибрати»."
     },
     {
      "id": "phrasal3",
@@ -7954,7 +8279,8 @@ const CONTENT = {
       "We have found out the truth",
       "We learned the truth",
       "We discovered the truth"
-     ]
+     ],
+     "why": "Find out — «дізнатись». Просто find — «знайти річ»."
     },
     {
      "id": "phrasal4",
@@ -7970,7 +8296,8 @@ const CONTENT = {
       "He did not turn up",
       "He never showed up",
       "He did not appear"
-     ]
+     ],
+     "why": "Show up — «з'явитись, прийти». Show off — «хизуватись»."
     },
     {
      "id": "phrasal5",
@@ -7987,7 +8314,8 @@ const CONTENT = {
       "Keep going, do not stop",
       "Continue, do not stop",
       "Do not stop, go on"
-     ]
+     ],
+     "why": "Go on — «продовжувати». Go off — «спрацювати» (про будильник), go out — «вийти кудись»."
     },
     {
      "id": "phrasal6",
@@ -8004,7 +8332,8 @@ const CONTENT = {
       "I am looking forward to this",
       "I cannot wait for it",
       "I cannot wait"
-     ]
+     ],
+     "why": "Look forward to — «чекати з нетерпінням», дослівно «дивитись уперед». Look for — «шукати», look up — «знайти в довіднику»."
     },
     {
      "id": "phrasal7",
@@ -8022,7 +8351,8 @@ const CONTENT = {
       "Our time is up",
       "Our time has run out",
       "We have no time left"
-     ]
+     ],
+     "why": "Run out of — «закінчилось»: run out of time, час вийшов. Run away — «втекти»."
     },
     {
      "id": "phrasal8",
@@ -8043,7 +8373,8 @@ const CONTENT = {
       "Turn the lights on",
       "Put the light on",
       "Put on the light"
-     ]
+     ],
+     "why": "Turn on — «ввімкнути». Turn off — «вимкнути». On — працює, off — не працює."
     },
     {
      "id": "phrasal9",
@@ -8062,7 +8393,8 @@ const CONTENT = {
       "He dropped out of university",
       "He dropped out of college",
       "He quit his studies"
-     ]
+     ],
+     "why": "Drop out of — «кинути навчання», дослівно «випасти з». Drop off — «підвезти й висадити»."
     },
     {
      "id": "phrasal10",
@@ -8079,7 +8411,8 @@ const CONTENT = {
       "We postponed the meeting",
       "We have put off the meeting",
       "We have postponed the meeting"
-     ]
+     ],
+     "why": "Put off — «відкласти на потім». Put on — «вдягнути», put out — «загасити»."
     },
     {
      "id": "phrasal11",
@@ -8094,7 +8427,8 @@ const CONTENT = {
      "alt": [
       "Take care of yourself",
       "Take care"
-     ]
+     ],
+     "why": "Look after — «доглядати, берегти». Look for — «шукати», look at — «дивитись на»."
     },
     {
      "id": "phrasal12",
@@ -8109,7 +8443,8 @@ const CONTENT = {
      "alt": [
       "The plane left on time",
       "The flight took off on time"
-     ]
+     ],
+     "why": "Take off — «злетіти» про літак. Take on — «взятись», take out — «винести»."
     },
     {
      "id": "phrasal13",
@@ -8124,7 +8459,8 @@ const CONTENT = {
      "alt": [
       "I have to get rid of these things",
       "I must get rid of these things"
-     ]
+     ],
+     "why": "Get rid of — «позбутись». Rid само майже не вживають, вчи цілим."
     }
    ]
   }

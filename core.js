@@ -51,6 +51,31 @@ function heard(target, said) {
   return { ...best, ok: best.share >= 0.8 };
 }
 
+// що саме не так у написаному, крім головного місця речення (його пояснює ex.why)
+const LOST = { a: "перед одним предметом чи людиною, «якимось», потрібне a", an: "перед одним предметом потрібне a, а якщо далі голосний звук — an", the: "воно каже «той самий, зрозуміло який»",
+  am: "це «є» про себе, без нього речення не тримається", is: "це «є» про когось одного, без нього речення не тримається", are: "це «є» про кількох і про «ти», без нього речення не тримається",
+  was: "це «був», без нього речення не тримається", were: "це «були», без нього речення не тримається", be: "це «бути», найпростіша форма для am, is, are",
+  do: "помічник для питання або «не»", does: "помічник для питання або «не» про одного", did: "помічник для питання або «не» в минулому", not: "це саме «не»", to: "воно з'єднує слова, українською його не чути", will: "воно показує майбутнє", have: "без нього дія не складається", has: "без нього дія не складається" };
+function near(a, b) {
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) { const r = [i]; for (let j = 1; j <= b.length; j++) r[j] = Math.min(row[j] + 1, r[j - 1] + 1, row[j - 1] + (a[i - 1] !== b[j - 1])); row = r; }
+  return row[b.length];
+}
+function slips(mine, right, gap) {
+  const a = plain(mine).split(" ").filter(Boolean), b = plain(right).split(" "), main = plain(gap || "").split(" "), out = [], extra = a.slice(), lost = [];
+  if (!a.length) return out;
+  for (const w of b) { const i = extra.indexOf(w); if (i >= 0) extra.splice(i, 1); else lost.push(w); }
+  if (!lost.length && !extra.length) return a.join() === b.join() ? out : ["Слова всі правильні, а порядок не той. Порівняй із правильним реченням."];
+  for (const w of lost) {
+    if (main.includes(w)) continue;
+    const twin = LOST[w] ? -1 : extra.findIndex(x => near(x, w) <= (w.length < 4 ? 1 : 2));
+    if (twin >= 0) { const x = extra.splice(twin, 1)[0]; out.push(w === x + "s" || w === x + "es" ? /^(wants|looks|lives|goes|opens|has|does|comes|calls|plays)$/.test(w) ? `Загубилась s: ${w}. Вона каже, що дію робить хтось один.` : `Загубилась s: ${w}, бо їх кілька. ${x} — це один.` : x === w + "s" || x === w + "es" ? `Зайва s на кінці: ${w}, а не ${x}.` : `Не ${x}, а ${w}.`); }
+    else out.push(LOST[w] ? `Загубилось ${w}: ${LOST[w]}.` : `Нема слова ${w}.`);
+  }
+  if (!lost.length) out.push(`Зайве: ${extra.join(", ")}.`);
+  return out.slice(0, 3);
+}
+
 // ---- тест
 function grade(answers) {            // answers: [{level, topic, kind, ok, skip}]
   const by = {}, topics = {}, kinds = {};
