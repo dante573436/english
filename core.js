@@ -156,6 +156,7 @@ function lesson(p, short, now = Date.now()) {
   const words = newWords(p, short ? 4 : 6), steps = reviewSteps(shuffle(dueCards(p, now).slice(0, short ? 5 : 10)));
   if (words.length) steps.push(...wordSteps(words));
   steps.push(...topicSteps(main[0], !short, zero && p));
+  if (zero && (p.topics.be || {}).n) steps.push(...flipSteps(short ? 3 : 5));      // питання навиворіт, поки не стане звичкою
   if (short) return steps;
   if (zero) steps.push(...knownSteps(p, 8, new Set(steps.map(s => s.ex)))); else steps.push(...topicSteps(main[1], false));
   const talk = Object.keys(p.days).length % 2 === 0, x = oldest(p, talk ? CONTENT.talks : CONTENT.stories);

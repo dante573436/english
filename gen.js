@@ -103,11 +103,22 @@ function fixItem(ex) {
   if (after.length && /^[.,?!]+$/.test(after[0])) tail = after.shift();
   return { ...ex, bad, good: ex.gap, parts: [...before.map(text => ({ text })), { text: bad + tail, wrong: true }, ...after.map(text => ({ text }))], options: shuffle([ex.gap, ...ex.wrong.filter(x => x !== bad)]) };
 }
-const FREE_MODES = [{ id: "mix", name: "Усе підряд" }, { id: "words", name: "Слова" }, { id: "rules", name: "Правила" }, { id: "tasks", name: "Вправи" }, { id: "phrases", name: "Переклад фраз" }, { id: "fixes", name: "Виправки" }, { id: "talk", name: "Говоріння" }];
+// «Переверни»: звичайне речення → питання, ті самі слова в іншому порядку
+const FLIP_WHO = [["I", "am", "я", 0], ["you", "are", "ти", 0], ["he", "is", "він", 0], ["she", "is", "вона", 1], ["we", "are", "ми", 2], ["they", "are", "вони", 2], ["my brother", "is", "мій брат", 0], ["your sister", "is", "твоя сестра", 1], ["your friends", "are", "твої друзі", 2], ["these people", "are", "ці люди", 2]];
+const FLIP_HOW = [["tired", "втомлений", "втомлена", "втомлені"], ["ready", "готовий", "готова", "готові"], ["hungry", "голодний", "голодна", "голодні"], ["sad", "сумний", "сумна", "сумні"], ["busy", "зайнятий", "зайнята", "зайняті"], ["at home", "вдома", "вдома", "вдома"], ["upstairs", "нагорі", "нагорі", "нагорі"], ["here", "тут", "тут", "тут"]];
+function flipItem([s, be, u, g], how, why) {
+  const st = how[0], en = (why ? "Why " + be : cap(be)) + " " + s + " " + st + "?";
+  return { id: ["flip", s, st, why ? 1 : 0].join(":"), topic: "be", gen: true, flip: true, en, from: cap(s) + " " + be + " " + st + ".", uk: (why ? "Чому " + u : cap(u)) + " " + how[g + 1] + "?", gap: be, alt: st === "at home" ? [en.replace("at home", "home")] : [],
+    why: `Було ${s} ${be}, стало ${be} ${s}. Слова ті самі, лише помінялись місцями: так англійською питають.${why ? ` Why стає спереду, а після нього все одно ${be} ${s}.` : ""}` };
+}
+const FLIPS = FLIP_WHO.flatMap(w => FLIP_HOW.flatMap(h => [flipItem(w, h, false), flipItem(w, h, true)]));
+const flipSteps = n => shuffle(FLIPS).filter((x, i, a) => a.findIndex(y => y.from.split(" ")[0] === x.from.split(" ")[0]) === i).slice(0, n).map(item => ({ kind: "flip", item }));
+const FREE_MODES = [{ id: "mix", name: "Усе підряд" }, { id: "flip", name: "Переверни" }, { id: "words", name: "Слова" }, { id: "rules", name: "Правила" }, { id: "tasks", name: "Вправи" }, { id: "phrases", name: "Переклад фраз" }, { id: "fixes", name: "Виправки" }, { id: "talk", name: "Говоріння" }];
 // наступне завдання вільного режиму; last — id кількох останніх, щоб не повторювались поспіль
 function freeStep(p, mode, last = []) {
   const fresh = f => { let x; for (let i = 0; i < 30; i++) { x = f(); if (!last.includes(x.id)) break; } return x; }, topics = openTopics(p), course = () => rnd(rnd(topics).ex), any = () => Math.random() < 0.7 && genItem(p) || EX[course().id];
   if (mode === "mix") mode = rnd(["words", "tasks", "tasks", "phrases", "phrases", "fixes", "talk"]);
+  if (mode === "flip") return { kind: "flip", item: fresh(() => rnd(FLIPS)) };
   if (mode === "words") { const all = CONTENT.words.filter(w => rank(w) <= reach(p)).flatMap(w => w.ex), e = fresh(() => { const a = rnd(all), b = rnd(all), box = x => (p.cards[x.id] || { box: 0 }).box; return box(a) <= box(b) ? a : b; }); return { kind: rnd(["pick", "type"]), ex: e.id }; }
   if (mode === "fixes") { const e = fresh(any); return { kind: "fix", item: fixItem(e) }; }
   const kind = mode === "talk" ? rnd(["say", "echo", "say"]) : mode === "rules" ? "gap" : mode === "phrases" ? "type" : rnd(["gap", "build", "type", "hear"]);

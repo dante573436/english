@@ -8467,353 +8467,645 @@ const CONTENT = {
  ],
  "words": [
   {
-   "id": "w_home",
+   "id": "b_who",
    "level": "A1",
-   "name": "Дім",
+   "name": "Хто і чий",
    "ex": [
     {
-     "en": "kitchen",
-     "uk": "кухня",
-     "id": "w_home_0",
+     "en": "I",
+     "uk": "я",
+     "id": "b_who_0",
      "alt": []
     },
     {
-     "en": "bedroom",
-     "uk": "спальня",
-     "id": "w_home_1",
+     "en": "you",
+     "uk": "ти",
+     "id": "b_who_1",
      "alt": []
     },
     {
-     "en": "window",
-     "uk": "вікно",
-     "id": "w_home_2",
+     "en": "he",
+     "uk": "він",
+     "id": "b_who_2",
      "alt": []
     },
     {
-     "en": "floor",
-     "uk": "підлога",
-     "id": "w_home_3",
+     "en": "she",
+     "uk": "вона",
+     "id": "b_who_3",
      "alt": []
     },
     {
-     "en": "wall",
-     "uk": "стіна",
-     "id": "w_home_4",
+     "en": "we",
+     "uk": "ми",
+     "id": "b_who_4",
      "alt": []
     },
     {
-     "en": "key",
-     "uk": "ключ",
-     "id": "w_home_5",
+     "en": "they",
+     "uk": "вони",
+     "id": "b_who_5",
      "alt": []
     },
     {
-     "en": "neighbour",
-     "uk": "сусід",
-     "id": "w_home_6",
-     "alt": [
-      "neighbor"
-     ]
-    },
-    {
-     "en": "rent",
-     "uk": "оренда",
-     "id": "w_home_7",
-     "alt": [
-      "rental"
-     ]
-    },
-    {
-     "en": "furniture",
-     "uk": "меблі",
-     "id": "w_home_8",
+     "en": "it",
+     "uk": "воно",
+     "id": "b_who_6",
      "alt": []
     },
     {
-     "en": "upstairs",
-     "uk": "нагорі",
-     "id": "w_home_9",
+     "en": "my",
+     "uk": "мій",
+     "id": "b_who_7",
      "alt": []
     },
     {
-     "en": "noisy",
-     "uk": "галасливий",
-     "id": "w_home_10",
-     "alt": [
-      "loud"
-     ]
-    },
-    {
-     "en": "cosy",
-     "uk": "затишний",
-     "id": "w_home_11",
-     "alt": [
-      "cozy",
-      "comfortable"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "w_food",
-   "level": "A1",
-   "name": "Їжа",
-   "ex": [
-    {
-     "en": "bread",
-     "uk": "хліб",
-     "id": "w_food_0",
+     "en": "your",
+     "uk": "твій",
+     "id": "b_who_8",
      "alt": []
     },
     {
-     "en": "chicken",
-     "uk": "курка",
-     "id": "w_food_1",
-     "alt": [
-      "hen"
-     ]
-    },
-    {
-     "en": "rice",
-     "uk": "рис",
-     "id": "w_food_2",
+     "en": "his",
+     "uk": "його",
+     "id": "b_who_9",
      "alt": []
     },
     {
-     "en": "vegetables",
-     "uk": "овочі",
-     "id": "w_food_3",
-     "alt": [
-      "veggies"
-     ]
-    },
-    {
-     "en": "salt",
-     "uk": "сіль",
-     "id": "w_food_4",
+     "en": "her",
+     "uk": "її",
+     "id": "b_who_10",
      "alt": []
     },
     {
-     "en": "knife",
-     "uk": "ніж",
-     "id": "w_food_5",
-     "alt": []
-    },
-    {
-     "en": "breakfast",
-     "uk": "сніданок",
-     "id": "w_food_6",
-     "alt": []
-    },
-    {
-     "en": "bill",
-     "uk": "рахунок",
-     "id": "w_food_7",
-     "alt": [
-      "check"
-     ]
-    },
-    {
-     "en": "spicy",
-     "uk": "гострий",
-     "id": "w_food_8",
-     "alt": [
-      "hot"
-     ]
-    },
-    {
-     "en": "raw",
-     "uk": "сирий",
-     "id": "w_food_9",
-     "alt": [
-      "uncooked"
-     ]
-    },
-    {
-     "en": "delicious",
-     "uk": "дуже смачний",
-     "id": "w_food_10",
-     "alt": [
-      "very tasty",
-      "tasty"
-     ]
-    },
-    {
-     "en": "thirsty",
-     "uk": "спраглий",
-     "id": "w_food_11",
+     "en": "our",
+     "uk": "наш",
+     "id": "b_who_11",
      "alt": []
     }
    ]
   },
   {
-   "id": "w_people",
+   "id": "b_do",
    "level": "A1",
-   "name": "Люди",
+   "name": "Найперші дії",
    "ex": [
     {
-     "en": "friend",
-     "uk": "друг",
-     "id": "w_people_0",
-     "alt": []
-    },
-    {
-     "en": "brother",
-     "uk": "брат",
-     "id": "w_people_1",
-     "alt": []
-    },
-    {
-     "en": "wife",
-     "uk": "дружина",
-     "id": "w_people_2",
+     "en": "to be",
+     "uk": "бути",
+     "id": "b_do_0",
      "alt": [
-      "spouse"
+      "be"
      ]
     },
     {
-     "en": "child",
-     "uk": "дитина",
-     "id": "w_people_3",
+     "en": "to have",
+     "uk": "мати",
+     "id": "b_do_1",
      "alt": [
-      "kid"
+      "have"
      ]
     },
     {
-     "en": "guest",
-     "uk": "гість",
-     "id": "w_people_4",
+     "en": "to do",
+     "uk": "робити",
+     "id": "b_do_2",
      "alt": [
-      "visitor"
+      "do",
+      "to make",
+      "make"
      ]
     },
     {
-     "en": "stranger",
-     "uk": "незнайомець",
-     "id": "w_people_5",
-     "alt": []
-    },
-    {
-     "en": "kind",
-     "uk": "добрий",
-     "id": "w_people_6",
+     "en": "to want",
+     "uk": "хотіти",
+     "id": "b_do_3",
      "alt": [
-      "good",
-      "nice"
+      "want"
      ]
     },
     {
-     "en": "lazy",
-     "uk": "ледачий",
-     "id": "w_people_7",
-     "alt": []
-    },
-    {
-     "en": "honest",
-     "uk": "чесний",
-     "id": "w_people_8",
-     "alt": []
-    },
-    {
-     "en": "shy",
-     "uk": "сором'язливий",
-     "id": "w_people_9",
-     "alt": []
-    },
-    {
-     "en": "angry",
-     "uk": "злий",
-     "id": "w_people_10",
+     "en": "to know",
+     "uk": "знати",
+     "id": "b_do_4",
      "alt": [
-      "mad",
-      "evil"
+      "know"
      ]
     },
     {
-     "en": "funny",
-     "uk": "смішний",
-     "id": "w_people_11",
+     "en": "to say",
+     "uk": "казати",
+     "id": "b_do_5",
+     "alt": [
+      "say",
+      "to tell",
+      "tell",
+      "to speak",
+      "speak"
+     ]
+    },
+    {
+     "en": "to sleep",
+     "uk": "спати",
+     "id": "b_do_6",
+     "alt": [
+      "sleep"
+     ]
+    },
+    {
+     "en": "to live",
+     "uk": "жити",
+     "id": "b_do_7",
+     "alt": [
+      "live"
+     ]
+    },
+    {
+     "en": "to work",
+     "uk": "працювати",
+     "id": "b_do_8",
+     "alt": [
+      "work"
+     ]
+    },
+    {
+     "en": "to play",
+     "uk": "грати",
+     "id": "b_do_9",
+     "alt": [
+      "play"
+     ]
+    },
+    {
+     "en": "to love",
+     "uk": "кохати",
+     "id": "b_do_10",
+     "alt": [
+      "love",
+      "to adore",
+      "adore"
+     ]
+    },
+    {
+     "en": "to call",
+     "uk": "телефонувати",
+     "id": "b_do_11",
+     "alt": [
+      "call",
+      "to phone",
+      "phone",
+      "to ring",
+      "ring"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b_state",
+   "level": "A1",
+   "name": "Який",
+   "ex": [
+    {
+     "en": "good",
+     "uk": "хороший",
+     "id": "b_state_0",
+     "alt": [
+      "nice",
+      "fine"
+     ]
+    },
+    {
+     "en": "bad",
+     "uk": "поганий",
+     "id": "b_state_1",
+     "alt": []
+    },
+    {
+     "en": "happy",
+     "uk": "щасливий",
+     "id": "b_state_2",
+     "alt": [
+      "glad"
+     ]
+    },
+    {
+     "en": "sad",
+     "uk": "сумний",
+     "id": "b_state_3",
+     "alt": []
+    },
+    {
+     "en": "hungry",
+     "uk": "голодний",
+     "id": "b_state_4",
+     "alt": []
+    },
+    {
+     "en": "ready",
+     "uk": "готовий",
+     "id": "b_state_5",
+     "alt": []
+    },
+    {
+     "en": "sick",
+     "uk": "хворий",
+     "id": "b_state_6",
+     "alt": [
+      "ill"
+     ]
+    },
+    {
+     "en": "beautiful",
+     "uk": "красивий",
+     "id": "b_state_7",
+     "alt": [
+      "pretty"
+     ]
+    },
+    {
+     "en": "young",
+     "uk": "молодий",
+     "id": "b_state_8",
+     "alt": []
+    },
+    {
+     "en": "strong",
+     "uk": "сильний",
+     "id": "b_state_9",
+     "alt": []
+    },
+    {
+     "en": "free",
+     "uk": "вільний",
+     "id": "b_state_10",
+     "alt": []
+    },
+    {
+     "en": "important",
+     "uk": "важливий",
+     "id": "b_state_11",
      "alt": []
     }
    ]
   },
   {
-   "id": "w_day",
+   "id": "b_ask",
    "level": "A1",
-   "name": "Час і день",
+   "name": "Питання і зв'язки",
    "ex": [
     {
-     "en": "today",
-     "uk": "сьогодні",
-     "id": "w_day_0",
+     "en": "what",
+     "uk": "що",
+     "id": "b_ask_0",
      "alt": []
     },
     {
-     "en": "tomorrow",
-     "uk": "завтра",
-     "id": "w_day_1",
+     "en": "who",
+     "uk": "хто",
+     "id": "b_ask_1",
      "alt": []
     },
     {
-     "en": "week",
-     "uk": "тиждень",
-     "id": "w_day_2",
+     "en": "where",
+     "uk": "де",
+     "id": "b_ask_2",
      "alt": []
     },
     {
-     "en": "month",
-     "uk": "місяць",
-     "id": "w_day_3",
+     "en": "when",
+     "uk": "коли",
+     "id": "b_ask_3",
      "alt": []
     },
     {
-     "en": "early",
-     "uk": "рано",
-     "id": "w_day_4",
+     "en": "why",
+     "uk": "чому",
+     "id": "b_ask_4",
      "alt": []
     },
     {
-     "en": "late",
-     "uk": "пізно",
-     "id": "w_day_5",
+     "en": "how",
+     "uk": "як",
+     "id": "b_ask_5",
      "alt": []
     },
     {
-     "en": "always",
-     "uk": "завжди",
-     "id": "w_day_6",
-     "alt": []
-    },
-    {
-     "en": "sometimes",
-     "uk": "інколи",
-     "id": "w_day_7",
-     "alt": []
-    },
-    {
-     "en": "never",
-     "uk": "ніколи",
-     "id": "w_day_8",
-     "alt": []
-    },
-    {
-     "en": "soon",
-     "uk": "скоро",
-     "id": "w_day_9",
+     "en": "which",
+     "uk": "котрий",
+     "id": "b_ask_6",
      "alt": [
-      "shortly"
+      "what"
      ]
     },
     {
-     "en": "already",
-     "uk": "вже",
-     "id": "w_day_10",
+     "en": "because",
+     "uk": "тому що",
+     "id": "b_ask_7",
+     "alt": [
+      "since"
+     ]
+    },
+    {
+     "en": "and",
+     "uk": "і",
+     "id": "b_ask_8",
      "alt": []
     },
     {
-     "en": "again",
-     "uk": "знову",
-     "id": "w_day_11",
+     "en": "or",
+     "uk": "або",
+     "id": "b_ask_9",
+     "alt": []
+    },
+    {
+     "en": "but",
+     "uk": "але",
+     "id": "b_ask_10",
+     "alt": []
+    },
+    {
+     "en": "if",
+     "uk": "якщо",
+     "id": "b_ask_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "b_say",
+   "level": "A1",
+   "name": "Фрази на щодень",
+   "ex": [
+    {
+     "en": "hello",
+     "uk": "привіт",
+     "id": "b_say_0",
+     "alt": [
+      "hi",
+      "hey"
+     ]
+    },
+    {
+     "en": "thank you",
+     "uk": "дякую",
+     "id": "b_say_1",
+     "alt": [
+      "thanks"
+     ]
+    },
+    {
+     "en": "please",
+     "uk": "будь ласка",
+     "id": "b_say_2",
+     "alt": []
+    },
+    {
+     "en": "sorry",
+     "uk": "вибач",
+     "id": "b_say_3",
+     "alt": [
+      "excuse me",
+      "I am sorry"
+     ]
+    },
+    {
+     "en": "how are you",
+     "uk": "як справи",
+     "id": "b_say_4",
+     "alt": [
+      "how is it going",
+      "how are things"
+     ]
+    },
+    {
+     "en": "see you",
+     "uk": "побачимось",
+     "id": "b_say_5",
+     "alt": [
+      "see you later"
+     ]
+    },
+    {
+     "en": "good night",
+     "uk": "на добраніч",
+     "id": "b_say_6",
+     "alt": []
+    },
+    {
+     "en": "of course",
+     "uk": "звісно",
+     "id": "b_say_7",
+     "alt": [
+      "sure"
+     ]
+    },
+    {
+     "en": "let's go",
+     "uk": "ходімо",
+     "id": "b_say_8",
+     "alt": []
+    },
+    {
+     "en": "wait a minute",
+     "uk": "зачекай хвилинку",
+     "id": "b_say_9",
+     "alt": [
+      "wait a second",
+      "one minute",
+      "wait a moment",
+      "just a minute"
+     ]
+    },
+    {
+     "en": "I do not know",
+     "uk": "я не знаю",
+     "id": "b_say_10",
+     "alt": [
+      "I have no idea"
+     ]
+    },
+    {
+     "en": "I do not understand",
+     "uk": "я не розумію",
+     "id": "b_say_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "b_here",
+   "level": "A1",
+   "name": "Тут і зараз",
+   "ex": [
+    {
+     "en": "here",
+     "uk": "тут",
+     "id": "b_here_0",
+     "alt": []
+    },
+    {
+     "en": "there",
+     "uk": "там",
+     "id": "b_here_1",
+     "alt": [
+      "over there"
+     ]
+    },
+    {
+     "en": "now",
+     "uk": "зараз",
+     "id": "b_here_2",
+     "alt": []
+    },
+    {
+     "en": "this",
+     "uk": "цей",
+     "id": "b_here_3",
+     "alt": []
+    },
+    {
+     "en": "that",
+     "uk": "той",
+     "id": "b_here_4",
+     "alt": []
+    },
+    {
+     "en": "these",
+     "uk": "ці",
+     "id": "b_here_5",
+     "alt": []
+    },
+    {
+     "en": "those",
+     "uk": "ті",
+     "id": "b_here_6",
+     "alt": []
+    },
+    {
+     "en": "at home",
+     "uk": "вдома",
+     "id": "b_here_7",
+     "alt": [
+      "home"
+     ]
+    },
+    {
+     "en": "outside",
+     "uk": "надворі",
+     "id": "b_here_8",
+     "alt": [
+      "outdoors"
+     ]
+    },
+    {
+     "en": "near",
+     "uk": "біля",
+     "id": "b_here_9",
+     "alt": [
+      "by",
+      "next to"
+     ]
+    },
+    {
+     "en": "left",
+     "uk": "ліворуч",
+     "id": "b_here_10",
+     "alt": [
+      "on the left",
+      "to the left",
+      "the left"
+     ]
+    },
+    {
+     "en": "right",
+     "uk": "праворуч",
+     "id": "b_here_11",
+     "alt": [
+      "on the right",
+      "to the right",
+      "the right"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b_things",
+   "level": "A1",
+   "name": "Щодня поруч",
+   "ex": [
+    {
+     "en": "house",
+     "uk": "будинок",
+     "id": "b_things_0",
+     "alt": [
+      "home",
+      "building"
+     ]
+    },
+    {
+     "en": "room",
+     "uk": "кімната",
+     "id": "b_things_1",
+     "alt": []
+    },
+    {
+     "en": "table",
+     "uk": "стіл",
+     "id": "b_things_2",
+     "alt": []
+    },
+    {
+     "en": "door",
+     "uk": "двері",
+     "id": "b_things_3",
+     "alt": []
+    },
+    {
+     "en": "phone",
+     "uk": "телефон",
+     "id": "b_things_4",
+     "alt": []
+    },
+    {
+     "en": "car",
+     "uk": "машина",
+     "id": "b_things_5",
+     "alt": []
+    },
+    {
+     "en": "money",
+     "uk": "гроші",
+     "id": "b_things_6",
+     "alt": []
+    },
+    {
+     "en": "water",
+     "uk": "вода",
+     "id": "b_things_7",
+     "alt": []
+    },
+    {
+     "en": "coffee",
+     "uk": "кава",
+     "id": "b_things_8",
+     "alt": []
+    },
+    {
+     "en": "food",
+     "uk": "їжа",
+     "id": "b_things_9",
+     "alt": []
+    },
+    {
+     "en": "time",
+     "uk": "час",
+     "id": "b_things_10",
+     "alt": []
+    },
+    {
+     "en": "day",
+     "uk": "день",
+     "id": "b_things_11",
      "alt": []
     }
    ]
@@ -8928,6 +9220,260 @@ const CONTENT = {
    ]
   },
   {
+   "id": "w_day",
+   "level": "A1",
+   "name": "Час і день",
+   "ex": [
+    {
+     "en": "today",
+     "uk": "сьогодні",
+     "id": "w_day_0",
+     "alt": []
+    },
+    {
+     "en": "tomorrow",
+     "uk": "завтра",
+     "id": "w_day_1",
+     "alt": []
+    },
+    {
+     "en": "week",
+     "uk": "тиждень",
+     "id": "w_day_2",
+     "alt": []
+    },
+    {
+     "en": "month",
+     "uk": "місяць",
+     "id": "w_day_3",
+     "alt": []
+    },
+    {
+     "en": "early",
+     "uk": "рано",
+     "id": "w_day_4",
+     "alt": []
+    },
+    {
+     "en": "late",
+     "uk": "пізно",
+     "id": "w_day_5",
+     "alt": []
+    },
+    {
+     "en": "always",
+     "uk": "завжди",
+     "id": "w_day_6",
+     "alt": []
+    },
+    {
+     "en": "sometimes",
+     "uk": "інколи",
+     "id": "w_day_7",
+     "alt": []
+    },
+    {
+     "en": "never",
+     "uk": "ніколи",
+     "id": "w_day_8",
+     "alt": []
+    },
+    {
+     "en": "soon",
+     "uk": "скоро",
+     "id": "w_day_9",
+     "alt": [
+      "shortly"
+     ]
+    },
+    {
+     "en": "already",
+     "uk": "вже",
+     "id": "w_day_10",
+     "alt": []
+    },
+    {
+     "en": "again",
+     "uk": "знову",
+     "id": "w_day_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "b_family",
+   "level": "A1",
+   "name": "Рідні й інші",
+   "ex": [
+    {
+     "en": "mother",
+     "uk": "мама",
+     "id": "b_family_0",
+     "alt": [
+      "mom",
+      "mum"
+     ]
+    },
+    {
+     "en": "father",
+     "uk": "тато",
+     "id": "b_family_1",
+     "alt": [
+      "dad"
+     ]
+    },
+    {
+     "en": "sister",
+     "uk": "сестра",
+     "id": "b_family_2",
+     "alt": []
+    },
+    {
+     "en": "son",
+     "uk": "син",
+     "id": "b_family_3",
+     "alt": []
+    },
+    {
+     "en": "daughter",
+     "uk": "дочка",
+     "id": "b_family_4",
+     "alt": []
+    },
+    {
+     "en": "man",
+     "uk": "чоловік",
+     "id": "b_family_5",
+     "alt": [
+      "guy",
+      "husband"
+     ]
+    },
+    {
+     "en": "woman",
+     "uk": "жінка",
+     "id": "b_family_6",
+     "alt": []
+    },
+    {
+     "en": "people",
+     "uk": "люди",
+     "id": "b_family_7",
+     "alt": []
+    },
+    {
+     "en": "name",
+     "uk": "ім'я",
+     "id": "b_family_8",
+     "alt": []
+    },
+    {
+     "en": "dog",
+     "uk": "собака",
+     "id": "b_family_9",
+     "alt": [
+      "a dog"
+     ]
+    },
+    {
+     "en": "cat",
+     "uk": "кіт",
+     "id": "b_family_10",
+     "alt": []
+    },
+    {
+     "en": "city",
+     "uk": "місто",
+     "id": "b_family_11",
+     "alt": [
+      "town"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b_num",
+   "level": "A1",
+   "name": "Числа",
+   "ex": [
+    {
+     "en": "one",
+     "uk": "один",
+     "id": "b_num_0",
+     "alt": []
+    },
+    {
+     "en": "two",
+     "uk": "два",
+     "id": "b_num_1",
+     "alt": []
+    },
+    {
+     "en": "three",
+     "uk": "три",
+     "id": "b_num_2",
+     "alt": []
+    },
+    {
+     "en": "four",
+     "uk": "чотири",
+     "id": "b_num_3",
+     "alt": []
+    },
+    {
+     "en": "five",
+     "uk": "п'ять",
+     "id": "b_num_4",
+     "alt": []
+    },
+    {
+     "en": "six",
+     "uk": "шість",
+     "id": "b_num_5",
+     "alt": []
+    },
+    {
+     "en": "seven",
+     "uk": "сім",
+     "id": "b_num_6",
+     "alt": []
+    },
+    {
+     "en": "eight",
+     "uk": "вісім",
+     "id": "b_num_7",
+     "alt": []
+    },
+    {
+     "en": "nine",
+     "uk": "дев'ять",
+     "id": "b_num_8",
+     "alt": []
+    },
+    {
+     "en": "ten",
+     "uk": "десять",
+     "id": "b_num_9",
+     "alt": []
+    },
+    {
+     "en": "twenty",
+     "uk": "двадцять",
+     "id": "b_num_10",
+     "alt": []
+    },
+    {
+     "en": "hundred",
+     "uk": "сто",
+     "id": "b_num_11",
+     "alt": [
+      "one hundred",
+      "a hundred"
+     ]
+    }
+   ]
+  },
+  {
    "id": "w_verbs2",
    "level": "A1",
    "name": "Дії: ще",
@@ -9032,6 +9578,369 @@ const CONTENT = {
      "id": "w_verbs2_11",
      "alt": [
       "lose"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w_opposites",
+   "level": "A1",
+   "name": "Навпаки",
+   "ex": [
+    {
+     "en": "big",
+     "uk": "великий",
+     "id": "w_opposites_0",
+     "alt": [
+      "large"
+     ]
+    },
+    {
+     "en": "small",
+     "uk": "маленький",
+     "id": "w_opposites_1",
+     "alt": [
+      "little"
+     ]
+    },
+    {
+     "en": "long",
+     "uk": "довгий",
+     "id": "w_opposites_2",
+     "alt": []
+    },
+    {
+     "en": "short",
+     "uk": "короткий",
+     "id": "w_opposites_3",
+     "alt": []
+    },
+    {
+     "en": "old",
+     "uk": "старий",
+     "id": "w_opposites_4",
+     "alt": []
+    },
+    {
+     "en": "new",
+     "uk": "новий",
+     "id": "w_opposites_5",
+     "alt": []
+    },
+    {
+     "en": "easy",
+     "uk": "легкий",
+     "id": "w_opposites_6",
+     "alt": [
+      "simple",
+      "light"
+     ]
+    },
+    {
+     "en": "difficult",
+     "uk": "складний",
+     "id": "w_opposites_7",
+     "alt": [
+      "hard",
+      "complex",
+      "complicated"
+     ]
+    },
+    {
+     "en": "fast",
+     "uk": "швидкий",
+     "id": "w_opposites_8",
+     "alt": [
+      "quick"
+     ]
+    },
+    {
+     "en": "slow",
+     "uk": "повільний",
+     "id": "w_opposites_9",
+     "alt": []
+    },
+    {
+     "en": "full",
+     "uk": "повний",
+     "id": "w_opposites_10",
+     "alt": []
+    },
+    {
+     "en": "empty",
+     "uk": "порожній",
+     "id": "w_opposites_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "w_people",
+   "level": "A1",
+   "name": "Люди",
+   "ex": [
+    {
+     "en": "friend",
+     "uk": "друг",
+     "id": "w_people_0",
+     "alt": []
+    },
+    {
+     "en": "brother",
+     "uk": "брат",
+     "id": "w_people_1",
+     "alt": []
+    },
+    {
+     "en": "wife",
+     "uk": "дружина",
+     "id": "w_people_2",
+     "alt": [
+      "spouse"
+     ]
+    },
+    {
+     "en": "child",
+     "uk": "дитина",
+     "id": "w_people_3",
+     "alt": [
+      "kid"
+     ]
+    },
+    {
+     "en": "guest",
+     "uk": "гість",
+     "id": "w_people_4",
+     "alt": [
+      "visitor"
+     ]
+    },
+    {
+     "en": "stranger",
+     "uk": "незнайомець",
+     "id": "w_people_5",
+     "alt": []
+    },
+    {
+     "en": "kind",
+     "uk": "добрий",
+     "id": "w_people_6",
+     "alt": [
+      "good",
+      "nice"
+     ]
+    },
+    {
+     "en": "lazy",
+     "uk": "ледачий",
+     "id": "w_people_7",
+     "alt": []
+    },
+    {
+     "en": "honest",
+     "uk": "чесний",
+     "id": "w_people_8",
+     "alt": []
+    },
+    {
+     "en": "shy",
+     "uk": "сором'язливий",
+     "id": "w_people_9",
+     "alt": []
+    },
+    {
+     "en": "angry",
+     "uk": "злий",
+     "id": "w_people_10",
+     "alt": [
+      "mad",
+      "evil"
+     ]
+    },
+    {
+     "en": "funny",
+     "uk": "смішний",
+     "id": "w_people_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "w_food",
+   "level": "A1",
+   "name": "Їжа",
+   "ex": [
+    {
+     "en": "bread",
+     "uk": "хліб",
+     "id": "w_food_0",
+     "alt": []
+    },
+    {
+     "en": "chicken",
+     "uk": "курка",
+     "id": "w_food_1",
+     "alt": [
+      "hen"
+     ]
+    },
+    {
+     "en": "rice",
+     "uk": "рис",
+     "id": "w_food_2",
+     "alt": []
+    },
+    {
+     "en": "vegetables",
+     "uk": "овочі",
+     "id": "w_food_3",
+     "alt": [
+      "veggies"
+     ]
+    },
+    {
+     "en": "salt",
+     "uk": "сіль",
+     "id": "w_food_4",
+     "alt": []
+    },
+    {
+     "en": "knife",
+     "uk": "ніж",
+     "id": "w_food_5",
+     "alt": []
+    },
+    {
+     "en": "breakfast",
+     "uk": "сніданок",
+     "id": "w_food_6",
+     "alt": []
+    },
+    {
+     "en": "bill",
+     "uk": "рахунок",
+     "id": "w_food_7",
+     "alt": [
+      "check"
+     ]
+    },
+    {
+     "en": "spicy",
+     "uk": "гострий",
+     "id": "w_food_8",
+     "alt": [
+      "hot"
+     ]
+    },
+    {
+     "en": "raw",
+     "uk": "сирий",
+     "id": "w_food_9",
+     "alt": [
+      "uncooked"
+     ]
+    },
+    {
+     "en": "delicious",
+     "uk": "дуже смачний",
+     "id": "w_food_10",
+     "alt": [
+      "very tasty",
+      "tasty"
+     ]
+    },
+    {
+     "en": "thirsty",
+     "uk": "спраглий",
+     "id": "w_food_11",
+     "alt": []
+    }
+   ]
+  },
+  {
+   "id": "w_home",
+   "level": "A1",
+   "name": "Дім",
+   "ex": [
+    {
+     "en": "kitchen",
+     "uk": "кухня",
+     "id": "w_home_0",
+     "alt": []
+    },
+    {
+     "en": "bedroom",
+     "uk": "спальня",
+     "id": "w_home_1",
+     "alt": []
+    },
+    {
+     "en": "window",
+     "uk": "вікно",
+     "id": "w_home_2",
+     "alt": []
+    },
+    {
+     "en": "floor",
+     "uk": "підлога",
+     "id": "w_home_3",
+     "alt": []
+    },
+    {
+     "en": "wall",
+     "uk": "стіна",
+     "id": "w_home_4",
+     "alt": []
+    },
+    {
+     "en": "key",
+     "uk": "ключ",
+     "id": "w_home_5",
+     "alt": []
+    },
+    {
+     "en": "neighbour",
+     "uk": "сусід",
+     "id": "w_home_6",
+     "alt": [
+      "neighbor"
+     ]
+    },
+    {
+     "en": "rent",
+     "uk": "оренда",
+     "id": "w_home_7",
+     "alt": [
+      "rental"
+     ]
+    },
+    {
+     "en": "furniture",
+     "uk": "меблі",
+     "id": "w_home_8",
+     "alt": []
+    },
+    {
+     "en": "upstairs",
+     "uk": "нагорі",
+     "id": "w_home_9",
+     "alt": []
+    },
+    {
+     "en": "noisy",
+     "uk": "галасливий",
+     "id": "w_home_10",
+     "alt": [
+      "loud"
+     ]
+    },
+    {
+     "en": "cosy",
+     "uk": "затишний",
+     "id": "w_home_11",
+     "alt": [
+      "cozy",
+      "comfortable"
      ]
     }
    ]
@@ -9202,98 +10111,6 @@ const CONTENT = {
      "en": "dirty",
      "uk": "брудний",
      "id": "w_clothes_11",
-     "alt": []
-    }
-   ]
-  },
-  {
-   "id": "w_opposites",
-   "level": "A1",
-   "name": "Навпаки",
-   "ex": [
-    {
-     "en": "big",
-     "uk": "великий",
-     "id": "w_opposites_0",
-     "alt": [
-      "large"
-     ]
-    },
-    {
-     "en": "small",
-     "uk": "маленький",
-     "id": "w_opposites_1",
-     "alt": [
-      "little"
-     ]
-    },
-    {
-     "en": "long",
-     "uk": "довгий",
-     "id": "w_opposites_2",
-     "alt": []
-    },
-    {
-     "en": "short",
-     "uk": "короткий",
-     "id": "w_opposites_3",
-     "alt": []
-    },
-    {
-     "en": "old",
-     "uk": "старий",
-     "id": "w_opposites_4",
-     "alt": []
-    },
-    {
-     "en": "new",
-     "uk": "новий",
-     "id": "w_opposites_5",
-     "alt": []
-    },
-    {
-     "en": "easy",
-     "uk": "легкий",
-     "id": "w_opposites_6",
-     "alt": [
-      "simple",
-      "light"
-     ]
-    },
-    {
-     "en": "difficult",
-     "uk": "складний",
-     "id": "w_opposites_7",
-     "alt": [
-      "hard",
-      "complex",
-      "complicated"
-     ]
-    },
-    {
-     "en": "fast",
-     "uk": "швидкий",
-     "id": "w_opposites_8",
-     "alt": [
-      "quick"
-     ]
-    },
-    {
-     "en": "slow",
-     "uk": "повільний",
-     "id": "w_opposites_9",
-     "alt": []
-    },
-    {
-     "en": "full",
-     "uk": "повний",
-     "id": "w_opposites_10",
-     "alt": []
-    },
-    {
-     "en": "empty",
-     "uk": "порожній",
-     "id": "w_opposites_11",
      "alt": []
     }
    ]

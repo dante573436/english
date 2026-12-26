@@ -360,13 +360,14 @@ function task(step, pos, all, done, exam, free) {
       auto(text, 250);
     },
     type() { label("Переклади"); big(ex.uk); kind.input([dunno()]); },
+    flip() { label("Переверни в питання"); big(ex.from); lead.append(el("p", { cls: "uk" }, ex.uk)); kind.input([dunno()]); },
     input(more) {
       const i = el("input", { type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": "Відповідь англійською", lang: "en", placeholder: "Англійською" }), b = btn("main", "Перевірити");
       const go = () => { if (finished || !i.value.trim()) return; i.disabled = b.disabled = true; typed = i.value.trim(); end(step.kind === "hear" ? same(i.value, { en: ex.en }) : same(i.value, ex)); };
       spoil = (ok, right) => { if (ok) i.classList.add("good"); else if (i.value.trim()) i.replaceWith(el("p", { cls: "answer", lang: "en" }, fixed(i.value, right))); };
       b.onclick = go; i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); go(); } }; low.append(i);
       // переклад можна сказати: почуте лягає в поле, його видно й можна виправити до перевірки
-      const info = el("p", { cls: "dim info" }, "Напиши або скажи"), say = step.kind === "type" && mic.on && recorder(info, said => { i.value = said; info.textContent = "Глянь, чи так почув, і перевіряй"; i.focus({ preventScroll: true }); });
+      const info = el("p", { cls: "dim info" }, "Напиши або скажи"), say = ["type", "flip"].includes(step.kind) && mic.on && recorder(info, said => { i.value = said; info.textContent = "Глянь, чи так почув, і перевіряй"; i.focus({ preventScroll: true }); });
       side(null, ...more, say, say && info, b); i.focus({ preventScroll: true });
     },
     build() {
@@ -407,7 +408,7 @@ function task(step, pos, all, done, exam, free) {
 }
 
 // ---- вільний режим: вправи без кінця, день зараховує лише урок
-const FREE_TEXT = { mix: "Усього потроху", phrases: "Написати або сказати самому", words: "Нові й забуті", rules: "Правило, потім вправи на нього", tasks: "Вставити, скласти, записати", fixes: "Знайти помилку й виправити", talk: "Сказати й повторити вголос" };
+const FREE_TEXT = { mix: "Усього потроху", flip: "Зробити зі звичайного речення питання", phrases: "Написати або сказати самому", words: "Нові й забуті", rules: "Правило, потім вправи на нього", tasks: "Вставити, скласти, записати", fixes: "Знайти помилку й виправити", talk: "Сказати й повторити вголос" };
 function freeHome() {
   const d = P.days[dayKey()] || {};
   show(page("", [nav("Вільно"), el("section", { cls: "lead" }, title("Вільний режим"), el("p", { cls: "uk" }, "Вправи йдуть одна за одною, поки не вийдеш.")), el("div", { cls: "opts list modes" }, FREE_MODES.map(m => el("button", { onclick: () => freeRun(m.id) }, el("span", {}, m.name), el("span", { cls: "dim" }, FREE_TEXT[m.id] || ""))))], [el("div", { cls: "top" }, "Англійська"), run7(),

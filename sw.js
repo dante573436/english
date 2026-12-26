@@ -1,5 +1,5 @@
 // Для телефона: сторінка працює без інтернету, фрази зберігаються після першого прослуховування
-const SHELL = "shell-8b573aab50", VOICE = "voice-1";      // VERSION підставляє tools/publish.sh: нова версія ставиться цілком або ніяк
+const SHELL = "shell-ae4783f9a2", VOICE = "voice-1";      // VERSION підставляє tools/publish.sh: нова версія ставиться цілком або ніяк
 const FILES = ["./", "theme.css", "base.css", "content.js", "core.js", "gen.js", "sync.js", "app.js", "manifest.json", "icon-180.png", "fonts/Literata.woff2", "fonts/Literata-Italic.woff2", "voice/pack.json"];
 self.addEventListener("install", e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== SHELL && k !== VOICE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
