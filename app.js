@@ -16,6 +16,7 @@ async function api(path, body) {
   const r = await fetch("api/" + path, body === undefined ? { cache: "no-store" } : { method: "POST", body: JSON.stringify(body) });
   if (!r.ok) throw new Error(r.status); return r.json();
 }
+let IPHONE = /iP(hone|ad|od)/.test(navigator.userAgent);
 let HearNow = window.SpeechRecognition || window.webkitSpeechRecognition;      // розпізнавання самого телефона
 let hush = () => api("listen/stop", {}).catch(() => {});
 let failed = false, saving = null, dirty = false;
@@ -246,11 +247,11 @@ function task(step, pos, all, done, exam, free) {
   }
   const dunno = () => exam && btn("link", "Не знаю", () => { low.querySelectorAll("button,input").forEach(x => x.disabled = true); end(false); });
   // мікрофон: натиснув — говориш, натиснув ще раз — onText(почуте)
-  function recorder(info, onText) {
+  function recorder(info, onText, near) {
     const b = el("button", { cls: "mic", "aria-label": "Говорити" }, svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>', 36));
     const off = () => { listening = false; b.classList.remove("on"); b.setAttribute("aria-label", "Говорити"); };
     if (!mic.on) { info.textContent = mic.why; b.disabled = true; return b; }
-    if (mic.web) { b.onclick = () => webEar(b, info, off, onText); return b; }
+    if (mic.web) { b.onclick = () => webEar(b, info, off, onText, near); return b; }
     b.onclick = async () => {
       stopVoice(); b.disabled = true;
       try {
@@ -272,21 +273,38 @@ function task(step, pos, all, done, exam, free) {
     i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); go(); } };
     low.append(el("div", { cls: "keys" }, el("p", { cls: "dim" }, "Торкнись рядка, перемкни клавіатуру на англійську, натисни на ній мікрофон і скажи."), i, btn("side", "Готово", go)));
   }
-  function webEar(b, info, off, onText) {
+  // Айфон: якщо запис обірвати командою, наступні спроби глухнуть (помилка Safari). Тому там чекаємо, поки він закінчить сам,
+  // а перед записом пускаємо коротку беззвучну фразу. Обриваємо лише тоді, коли сам не закінчив.
+  const wake = go => {
+    if (!IPHONE || !window.speechSynthesis) return go();
+    let gone = false; const once = () => { if (!gone) { gone = true; go(); } }, u = new SpeechSynthesisUtterance("a"); u.volume = 0; u.rate = 2; u.lang = "en-US"; u.onend = u.onerror = once;
+    try { speechSynthesis.speak(u); } catch (e) { return once(); } setTimeout(once, 900);
+  };
+  // з кількох варіантів почутого береться найближчий до потрібного; без потрібного — перший
+  function pickHeard(results, near) {
+    let text = ""; for (const r of results) { const all = Array.from(r, x => (text + " " + x.transcript).replace(/\s+/g, " ").trim()); let best = all[0]; if (near) for (const t of all) if (near(t) > near(best)) best = t; text = best; }
+    return text;
+  }
+  function webEar(b, info, off, onText, near) {
     if (listening) return b.stopEar();
-    stopVoice(); let text = "", fail = "", over = false, begun = false; const ear = new HearNow(); ear.lang = "en-US"; ear.continuous = !/iP(hone|ad|od)/.test(navigator.userAgent); ear.interimResults = true;
-    let quiet; const finish = () => {
-      if (over) return; over = true; clearTimeout(quiet); clearTimeout(slow); if (me !== screenNo || finished) return;
-      off(); b.disabled = false; if (text.trim()) onText(text.trim()); else { info.textContent = EAR[fail] || (fail ? "Мікрофон не спрацював: " + fail : EAR["no-speech"]); if (fail && fail !== "no-speech") byKeys(onText); }
+    stopVoice(); let text = "", fail = "", over = false, begun = false, asked = false, quiet, deaf; const ear = new HearNow(); ear.lang = "en-US"; ear.continuous = !IPHONE; ear.interimResults = true; ear.maxAlternatives = 5;
+    const clear = () => [quiet, deaf, slow].forEach(clearTimeout), gone = () => me !== screenNo || finished;
+    const finish = () => {
+      if (over) return; over = true; clear(); if (gone()) return;
+      off(); b.classList.remove("wait"); b.disabled = false; if (text) return onText(text);
+      info.textContent = EAR[fail] || (fail ? "Мікрофон не спрацював: " + fail : EAR["no-speech"]); if (IPHONE || (fail && fail !== "no-speech")) byKeys(onText);
     };
-    const stop = () => { b.disabled = true; try { ear.stop(); } catch (e) { /* уже зупинився */ } setTimeout(finish, 1500); };
+    const cut = () => { try { ear.stop(); } catch (e) { /* уже зупинився */ } setTimeout(finish, 1500); };
+    const stop = () => { if (asked) return; asked = true; b.disabled = true; info.textContent = "Розбираю…"; clearTimeout(quiet); if (IPHONE && begun) quiet = setTimeout(cut, 3000); else cut(); };
     const slow = setTimeout(() => { if (!begun) { fail = fail || "телефон не відповів, спробуй ще раз"; try { ear.abort(); } catch (e) { /* не почався */ } finish(); } }, 30000);      // спершу людина читає вікно з дозволом, тож не поспішаємо
-    ear.onstart = () => { begun = true; };
-    ear.onresult = e => { begun = true; text = Array.from(e.results, x => x[0].transcript).join(" ").replace(/\s+/g, " "); clearTimeout(quiet); quiet = setTimeout(stop, 2500); };
+    // «Говори» лише тоді, коли мікрофон справді ввімкнувся, інакше губиться початок фрази
+    const ready = () => { if (begun || over || gone()) return; begun = true; b.classList.remove("wait"); b.classList.add("on"); info.textContent = "Говори! Договориш — просто замовкни"; deaf = setTimeout(() => { fail = "no-speech"; cut(); }, 12000); };
+    ear.onaudiostart = ready; ear.onstart = () => setTimeout(ready, 500);
+    ear.onresult = e => { ready(); clearTimeout(deaf); text = pickHeard(e.results, near); if (asked) return; clearTimeout(quiet); quiet = setTimeout(IPHONE ? cut : stop, IPHONE ? 5000 : 2500); };
     ear.onerror = e => { fail = e.error; }; ear.onend = finish;
-    hush = () => { over = true; clearTimeout(quiet); clearTimeout(slow); try { ear.abort(); } catch (e) { /* уже зупинився */ } }; b.stopEar = stop;
-    listening = true; b.classList.add("on"); b.setAttribute("aria-label", "Готово"); info.textContent = "Слухаю. Договориш — натисни або просто замовкни";
-    try { ear.start(); } catch (e) { fail = e.message; finish(); }
+    hush = () => { over = true; clear(); try { ear.abort(); } catch (e) { /* уже зупинився */ } }; b.stopEar = stop;
+    listening = true; b.classList.add("wait"); b.setAttribute("aria-label", "Готово"); info.textContent = "Секунду, вмикаю мікрофон…";
+    wake(() => { if (over || gone()) return; if (asked) return finish(); try { ear.start(); } catch (e) { fail = e.message; finish(); } });
   }
   const heardBox = (...kids) => low.replaceChildren(el("div", { cls: "answer", lang: "en" }, el("h2", { lang: "uk" }, "Почуто"), kids));
   const kind = {
@@ -367,7 +385,7 @@ function task(step, pos, all, done, exam, free) {
       spoil = (ok, right) => { if (ok) i.classList.add("good"); else if (i.value.trim()) i.replaceWith(el("p", { cls: "answer", lang: "en" }, fixed(i.value, right))); };
       b.onclick = go; i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); go(); } }; low.append(i);
       // переклад можна сказати: почуте лягає в поле, його видно й можна виправити до перевірки
-      const info = el("p", { cls: "dim info" }, "Напиши або скажи"), say = ["type", "flip"].includes(step.kind) && mic.on && recorder(info, said => { i.value = said; info.textContent = "Глянь, чи так почув, і перевіряй"; i.focus({ preventScroll: true }); });
+      const info = el("p", { cls: "dim info" }, "Напиши або скажи"), say = ["type", "flip"].includes(step.kind) && mic.on && recorder(info, said => { i.value = said; info.textContent = "Глянь, чи так почув, і перевіряй"; i.focus({ preventScroll: true }); }, said => same(said, ex) ? 1 : 0);
       side(null, ...more, say, say && info, b); i.focus({ preventScroll: true });
     },
     build() {
@@ -391,7 +409,7 @@ function task(step, pos, all, done, exam, free) {
         const h = heard(text, said); tries++; heardBox(fixed(said, text));
         if (h.ok || tries >= 3 || exam) return end(h.ok);
         if (hint) hint.click(); info.textContent = "Не все розібрав, спробуй ще раз";
-      });
+      }, said => heard(text, said).share);
       side(null, b, info, (blind || !strict) && btn("link", blind ? "Послухати ще раз" : "Послухати", () => listening || speak(text)), btn("link", "Зараз не можу говорити", () => end(false, null, true)), dunno());
     },
     free() {
